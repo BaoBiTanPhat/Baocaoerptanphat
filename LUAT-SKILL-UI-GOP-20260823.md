@@ -204,7 +204,7 @@ Kết quả tại mốc `<mã-nguồn-riêng>`: **toàn bộ XANH**.
    [x] ĐÃ GHI — mục #132 (va muc #131 phien truoc)
 
 5. PUSH BÁO CÁO CÔNG KHAI
-   [x] ĐÃ PUSH — kho Baocaoerptanphat · commit STAMP_COMMIT · file LUAT-SKILL-UI-GOP-20260823.md
+   [x] ĐÃ PUSH — kho Baocaoerptanphat · commit c27dd63 · file LUAT-SKILL-UI-GOP-20260823.md
    [x] Kho ma rieng tu: <mã-nguồn-riêng> · <mã-nguồn-riêng> · <mã-nguồn-riêng> — da push main
 
 6. CÒN SÓT / CHƯA LÀM
