@@ -473,12 +473,14 @@ Owner cho vai trò riêng đều cần biết chủ sở hữu.
        "pm2 not found", node_modules còn nguyên 388 gói, không tệp mã nào bị sửa.
 
 9. COMMIT/PUSH/DEPLOY
-   private SHA    : <mã-nguồn-riêng> (main, đã đẩy)
+   private SHA    : <mã-nguồn-riêng> = nội dung mã đã triển khai; commit chứa CHÍNH
+                    báo cáo này là lượt đẩy kế tiếp trên main (xem mục cuối)
    app version    : V1.00.357
    deployed SHA   : <mã-nguồn-riêng> (nội dung mã đang chạy trên máy vận hành)
    artifact       : <vân-tay-bản-dựng-đã-che>
    VPS Git HEAD   : <mã-nguồn-riêng> (cũ — bản kê tự khai điều này)
-   public report  : xem dòng cuối
+   public report  : kho Baocaoerptanphat · commit 7699432 · tệp
+                    M0-HYGIENE-TO-M3-20260827.md + DECISION-PACK-M0-D3-...md
    rollback anchor: CSDL <thư-mục-máy-vận-hành> ·
                     thư mục chạy <thư-mục-máy-vận-hành> ·
                     mã V1.00.356 = <mã-nguồn-riêng>
