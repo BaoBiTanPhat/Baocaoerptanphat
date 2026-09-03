@@ -312,7 +312,7 @@ giữ nguyên văn dòng cũ trong chú thích. **KHÔNG sửa CSDL cho khớp c
 | **Mã đã triển khai** | **`<mã-nguồn-riêng>`** |
 | Vân tay bản dựng | **`<vân-tay-bản-dựng-đã-che>`** |
 | Di trú / bước dữ liệu | **0 DDL**; bước nạp dữ liệu chạy đủ (`DATA_STEP=DA_NAP`) |
-| Sao lưu | CSDL `<thư-mục-máy-vận-hành>` (`SHA256 <vân-tay-bản-dựng-đã-che>…`) · thư mục chạy `<thư-mục-máy-vận-hành>` (122M) · bản kê cũ |
+| Sao lưu | CSDL ``<thư-mục-sao-lưu-máy-vận-hành>/<tên-tệp>`` (`SHA256 <vân-tay-bản-dựng-đã-che>…`) · thư mục chạy ``<thư-mục-sao-lưu-máy-vận-hành>/<tên-tệp>`` (122M) · bản kê cũ |
 | Đường lùi | bản kê `V1.00.357` / `<mã-nguồn-riêng>` / vân tay `<vân-tay-bản-dựng-đã-che>…` — đã kiểm đọc được |
 
 Chuỗi phát hành chạy đúng thứ tự `DEBT-129`:

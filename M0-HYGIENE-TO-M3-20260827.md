@@ -481,8 +481,8 @@ Owner cho vai trò riêng đều cần biết chủ sở hữu.
    VPS Git HEAD   : <mã-nguồn-riêng> (cũ — bản kê tự khai điều này)
    public report  : kho Baocaoerptanphat · commit 7699432 · tệp
                     M0-HYGIENE-TO-M3-20260827.md + DECISION-PACK-M0-D3-...md
-   rollback anchor: CSDL <thư-mục-máy-vận-hành> ·
-                    thư mục chạy <thư-mục-máy-vận-hành> ·
+   rollback anchor: CSDL `<thư-mục-sao-lưu-máy-vận-hành>/<tên-tệp>` ·
+                    thư mục chạy `<thư-mục-sao-lưu-máy-vận-hành>/<tên-tệp>` ·
                     mã V1.00.356 = <mã-nguồn-riêng>
 
 10. ĐANG CHỜ OWNER
