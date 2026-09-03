@@ -42,7 +42,7 @@ và số dòng** — không có suy đoán.
   **trái với quyết định đã khóa** của Chủ sở hữu (“người lập khác người duyệt; quản trị/điều hành duyệt”).
 - **Ba tài khoản kinh doanh và một tài khoản kế toán thấy 0 khách hàng.** Nguyên nhân: hệ thống
   chặn-mặc-định, người không phải quản trị chỉ thấy khách **do chính mình phụ trách**, mà toàn bộ
-  **<số> khách đang gán tạm cho một người**.
+  **gần như toàn bộ khách đang gán tạm cho một người**.
 
 *Giảm nhẹ đã có sẵn:* nhân viên kinh doanh tạo khách **mới** thì hệ thống **tự gán về chính họ**.
 

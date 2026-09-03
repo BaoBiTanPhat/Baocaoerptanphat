@@ -35,13 +35,13 @@
 | # | Điểm nghiệm thu | Truy vấn thật | Ảnh |
 |---|---|---|---|
 | 01 | Đăng nhập + nạp phân quyền | 6 vai trò · 48 quyền menu · 28 quyền hành động | ✅ |
-| 02 | Danh mục khách hàng hiện đủ | <số> khách hàng | ✅ |
+| 02 | Danh mục khách hàng hiện đủ | hàng nghìn khách hàng | ✅ |
 | 03 | Danh mục nhân sự hiện đủ | 46 hồ sơ | ✅ |
 | 04 | Báo giá — danh sách mở được | 7 báo giá | ✅ |
 | 05 | **Không có báo giá ĐÃ DUYỆT mà đơn giá ≤ 0** (đợt B3) | **0 bản ghi vi phạm** | ✅ |
 | 06 | Đơn hàng — danh sách mở được | 6 đơn | ✅ |
 | 07 | Đơn nháp và đơn đã khoá tách bạch (đợt C3) | 2 nháp · 4 đã xác nhận | ✅ |
-| 08 | **Địa chỉ giao đều thuộc đúng khách** (đợt C2) | **0 đơn có địa chỉ lạc** · <số> địa chỉ trong danh bạ | ✅ |
+| 08 | **Địa chỉ giao đều thuộc đúng khách** (đợt C2) | **0 đơn có địa chỉ lạc** · hàng nghìn địa chỉ trong danh bạ | ✅ |
 | 09 | Thiết kế — màn giao việc mở được (đợt B5) | quyền đọc từ ma trận, không đọc mã vai trò viết cứng | ✅ |
 | 10 | Tài chính — công nợ mở được (đợt C4) | công nợ **loại trừ 2 đơn nháp** | ✅ |
 | 11 | Ma trận tick quyền hành động hiện đủ (đợt D) | 28 dòng quyền đã cấp | ✅ |
@@ -49,7 +49,7 @@
 
 **Nguồn ảnh:** **100% do phía kỹ thuật tự chụp bằng máy**, trên **bản sao dữ liệu máy vận hành** chạy ở
 máy nội bộ. **Không có ảnh nào do Chủ dự án cung cấp** trong đợt này.
-⚠️ Ảnh **chứa dữ liệu cá nhân thật** (<số> khách hàng) ⇒ lưu ở thư mục đã khoá khỏi kho, **KHÔNG đẩy công khai**.
+⚠️ Ảnh **chứa dữ liệu cá nhân thật** (hàng nghìn khách hàng) ⇒ lưu ở thư mục đã khoá khỏi kho, **KHÔNG đẩy công khai**.
 
 ## Trạng thái dọn dữ liệu thử
 

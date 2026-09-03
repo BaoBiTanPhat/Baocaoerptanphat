@@ -75,7 +75,7 @@ Gói này thay bằng **`chu_so_huu_user_id INT(11)`** → `user_account.id`.
 | Nhánh · HEAD | `main` · `<mã-nguồn-riêng>` | CODE_PROVEN |
 | Remote `main` | `<mã-nguồn-riêng>` — trùng local | CODE_PROVEN |
 | Cây làm việc | **0 thay đổi · 0 tệp chưa theo dõi** | CODE_PROVEN |
-| Kho báo cáo | `91bc68d` · 0 thay đổi | CODE_PROVEN |
+| Kho báo cáo | `<mã-nguồn-riêng>` · 0 thay đổi | CODE_PROVEN |
 | Phiên bản mã nguồn | `V1.00.359` | CODE_PROVEN |
 | **Nội dung đã triển khai** | `<mã-nguồn-riêng>` · `V1.00.359` | REPORT_PROVEN |
 | VPS Git metadata HEAD | `<mã-nguồn-riêng>` | REPORT_PROVEN |
@@ -990,7 +990,7 @@ ghi rõ **ĐỀ XUẤT**) · trang lược đồ CSDL (**chưa** đổi — DDL 
    [x] ĐÃ GHI — mục #189
 
 5. PUSH BÁO CÁO CÔNG KHAI
-   [x] ĐÃ PUSH — kho Baocaoerptanphat · commit 0227e46 · tệp
+   [x] ĐÃ PUSH — kho Baocaoerptanphat · commit <mã-nguồn-riêng> · tệp
        DECISION-PACK-M0-D3-STABLE-ACCOUNT-OWNED-ROLE-20260828.md · raw HTTP 200
        (kho mã nguồn riêng: <mã-nguồn-riêng> — cổng kiểm chỉ xác minh mã của kho báo cáo)
 

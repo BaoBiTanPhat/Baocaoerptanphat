@@ -21,7 +21,7 @@
 | Triển khai | **NOT_DEPLOYED** — chưa lên máy vận hành |
 | Bằng chứng runtime máy vận hành | ⛔ **UNVERIFIED** — phiên này không được cấp kênh đo |
 
-**Mốc mã nguồn:** kho riêng `<mã-nguồn-riêng>` · kho công khai `fe3cdea`
+**Mốc mã nguồn:** kho riêng `<mã-nguồn-riêng>` · kho công khai `<mã-nguồn-riêng>`
 **Bộ kiểm toàn phiên:** `test:gov-gates` **18/18** · `test:m1-rbac` **111/0** · `test:kho-trai` **56/0** · `test:ledger-allocator` **20/20** · `tsc --noEmit` **EXIT=0**
 
 ---

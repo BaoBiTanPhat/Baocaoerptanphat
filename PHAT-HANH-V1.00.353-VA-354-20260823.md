@@ -19,8 +19,8 @@
 | Sau phát hành | `<mã-nguồn-riêng>` | bộ kiểm khói máy vận hành (bổ sung màn Biểu Mẫu) |
 
 **Báo cáo công khai trước đó của chuỗi này:**
-- `THI-CONG-GOLIVE-BAN-HANG-DOT-A-D-20260823.md` — commit `3ccee00`
-- `RA-BIEU-MAU-VA-TRANG-THAI-PHAT-HANH-20260823.md` — commit `e7b5254`
+- `THI-CONG-GOLIVE-BAN-HANG-DOT-A-D-20260823.md` — commit `<mã-nguồn-riêng>`
+- `RA-BIEU-MAU-VA-TRANG-THAI-PHAT-HANH-20260823.md` — commit `<mã-nguồn-riêng>`
 
 ---
 

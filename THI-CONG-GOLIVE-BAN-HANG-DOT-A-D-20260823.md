@@ -107,7 +107,7 @@ cho từng tài khoản, rồi so kết quả với bảng quyền mong muốn.
 | **C4** | **Tiền và công nợ** | Số liệu tổng hợp **loại trừ đơn còn nháp và đơn đã huỷ** — trước đây đơn nháp cũng bị tính vào công nợ |
 
 **Chốt chặn quan trọng ở C2:** chọn nhầm địa chỉ của **khách khác** thì hệ thống **từ chối thẳng**.
-Với gần **<số> khách hàng**, nhầm địa chỉ nghĩa là **giao hàng sai nơi**.
+Với gần **hàng nghìn khách hàng**, nhầm địa chỉ nghĩa là **giao hàng sai nơi**.
 
 **Dọn một nguồn sai lệch có sẵn:** trước đây có **hai đường tạo đơn khác nhau** (từ màn báo giá và từ màn
 đơn hàng), mỗi đường một cách xử lý. Nay **gộp về một đường duy nhất** — đây đúng loại gốc rễ mà lượt khảo

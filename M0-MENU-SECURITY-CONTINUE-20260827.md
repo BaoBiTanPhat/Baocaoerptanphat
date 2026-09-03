@@ -314,7 +314,7 @@ vì chính Owner đã khoá *«không được để hệ thống còn 0 ngườ
 
 5. PUSH BÁO CÁO CÔNG KHAI
    [x] ĐÃ PUSH — kho báo cáo công khai irissnss/Baocaoerptanphat
-       commit 7803e63 · nhánh main
+       commit <mã-nguồn-riêng> · nhánh main
        file: M0-MENU-SECURITY-CONTINUE-20260827.md
              WIREFRAME-DA-SUA-M0-20260827.md
        (Mã nguồn ở kho <kho-riêng> commit <mã-nguồn-riêng>, <mã-nguồn-riêng>..<mã-nguồn-riêng>,

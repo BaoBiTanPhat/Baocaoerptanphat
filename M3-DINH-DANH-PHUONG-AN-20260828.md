@@ -295,7 +295,7 @@ trạng thái **ĐANG XỬ LÝ**.
        Owner đã giao sẵn trong chỉ thị đó, KHÔNG phải chỉ thị mới)
 
 5. PUSH BÁO CÁO CÔNG KHAI
-   [x] ĐÃ PUSH — kho Baocaoerptanphat · commit d55414e · file
+   [x] ĐÃ PUSH — kho Baocaoerptanphat · commit <mã-nguồn-riêng> · file
        M3-DINH-DANH-PHUONG-AN-20260828.md
        (mã trong kho mã nguồn riêng: <mã-nguồn-riêng> — cổng kiểm chỉ xác minh mã của kho
         báo cáo nên ghi riêng ra đây, không đưa vào dòng trên)

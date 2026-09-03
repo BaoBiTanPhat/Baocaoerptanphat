@@ -16,7 +16,7 @@
 | Cây làm việc | **16 file đang thay đổi** (do phiên khác — phiên này KHÔNG đụng) |
 | `skills.yml` sửa cuối | `<mã-nguồn-riêng>` · `2026-08-23 14:56:58` |
 | `skills.yml` số dòng | `wc -l` = **4738** · `grep -c ''` = **4738** (khớp) |
-| `skills.yml` kích thước | 197.643 byte · `sha256` `<vân-tay-bản-dựng-đã-che>…` |
+| `skills.yml` kích thước | 197.643 byte · `sha256` `<mã-nguồn-riêng>…` |
 | `skills.yml` trạng thái git | `git status --porcelain` → **0** (sạch, đúng bản đã commit) |
 
 > ✅ **HEAD hiện tại CHÍNH LÀ `<mã-nguồn-riêng>`** — cùng mốc mà báo cáo audit đã đo. Không cần đo lại chéo.
@@ -397,7 +397,7 @@ Quyết định *"KHÔNG sửa"* của Owner ngày 30/07 dựa trên **ba tiền
 ════════════ BÁO CÁO KẾT THÚC ════════════
 1. ĐÃ LÀM
    - A0 do moc that: HEAD <mã-nguồn-riêng> (TRUNG mocc bao cao audit da do), skills.yml
-     4738 dong, sach, sha256 <vân-tay-bản-dựng-đã-che>
+     4738 dong, sach, sha256 <mã-nguồn-riêng>
    - A1 xac nhan V2 DA chay: 128/128 entry du 5 truong; 2 dong sai con nguyen
    - A2 truy nguon 2 dong: CA HAI do SCRIPT SINH, khong dong nao go tay
      (git blame -> <mã-nguồn-riêng>, commit sinh registry lan dau)
@@ -432,7 +432,7 @@ Quyết định *"KHÔNG sửa"* của Owner ngày 30/07 dựa trên **ba tiền
    git check-ignore speckit-erp-ssot-adapter -> KHONG chan ;
      git ls-files -> 1 file DANG THEO DOI ;
      git log --diff-filter=A -> <mã-nguồn-riêng> (20/08), 0 commit truoc 31/07 -> CODE_PROVEN
-   sha256 x5 file luat -> 1 ma duy nhat <vân-tay-bản-dựng-đã-che> -> FILE_PROVEN
+   sha256 x5 file luat -> 1 ma duy nhat <mã-nguồn-riêng> -> FILE_PROVEN
 
 4. GHI SỔ YÊU CẦU OWNER
    [ ] ĐÃ GHI

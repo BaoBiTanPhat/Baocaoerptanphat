@@ -34,7 +34,7 @@
 | 1 | Đo lại HEAD | `<mã-nguồn-riêng>` |
 | 2 | HEAD vẫn là `<mã-nguồn-riêng>` | ✅ **đúng, không delta** |
 | 3 | Không phiên khác mutation | ✅ `0/0` so remote, không rebase/merge dang dở |
-| 4 | Đúng 2 report untracked đã kiểm kê | ✅ `PHA-A-…` `<vân-tay-bản-dựng-đã-che>…` · `PHA-B-STOP-B1-…` `<vân-tay-bản-dựng-đã-che>…`; **không có file thứ ba** |
+| 4 | Đúng 2 report untracked đã kiểm kê | ✅ `PHA-A-…` `<mã-nguồn-riêng>…` · `PHA-B-STOP-B1-…` `<mã-nguồn-riêng>…`; **không có file thứ ba** |
 | 5 | Không đụng `.git/REBASE_HEAD` | ✅ mtime vẫn `2026-03-04 16:47:33` |
 | 6 | Không sửa worktree trước khi có candidate evidence | ✅ B2A chỉ áp SAU khi candidate diff sạch; B2B **chưa áp** |
 
@@ -61,7 +61,7 @@ Vùng cách ly đặt **NGOÀI repo** (thư mục tạm hệ điều hành). Gen
 | Entry | Field | Before | After | Bằng chứng nguồn | Duyệt? |
 |---|---|---|---|---|---|
 | `dependency-relationship-scan` | `trap_seen_before` | `"Verify: graph.json tồn tại; rule graphify.mdc alwaysApply; AGENTS.md cấm API routes/fetch."` | `"NONE_RECORDED"` | `SKILL.md:388`, nằm trong `## Changelog` › `### v1.1.0` (bản đã bị `v1.2.0` 30/07 thay thế). Đây là dòng **duy nhất** trong 391 dòng khớp mẫu cảnh báo | ✅ **B2.5 mục A** |
-| *(meta)* | `content_sha256` | `<vân-tay-bản-dựng-đã-che>…` | `<vân-tay-bản-dựng-đã-che>…` | Generator bắt buộc sinh lại | ✅ **B2.5 mục D** |
+| *(meta)* | `content_sha256` | `<mã-nguồn-riêng>…` | `<mã-nguồn-riêng>…` | Generator bắt buộc sinh lại | ✅ **B2.5 mục D** |
 
 **KHÔNG entry nào khác đổi.** `quality_gate` không đổi ở bất kỳ đâu — khớp đúng phép đo B1 (`root-directory-verification` có lệnh đó ở **7 dòng thuộc mục hiện hành**, nên bỏ mục lịch sử không làm đổi giá trị).
 
@@ -101,13 +101,13 @@ Khôi phục candidate → **8/8 PASS** trở lại.
 
 | # | Bước | Kết quả |
 |---|---|---|
-| 1 | `--check` trên baseline | ✅ `sha=<vân-tay-bản-dựng-đã-che>` · 128 skill |
+| 1 | `--check` trên baseline | ✅ `sha=<mã-nguồn-riêng>` · 128 skill |
 | 2 | Áp patch (chép **đúng file đã kiểm chứng**, không viết lại) | ✅ |
-| 3 | `--check` trước khi sinh lại | ✅ `sha=<vân-tay-bản-dựng-đã-che>` — **trùng khít** bản cách ly |
+| 3 | `--check` trước khi sinh lại | ✅ `sha=<mã-nguồn-riêng>` — **trùng khít** bản cách ly |
 | 4 | Xác nhận FAIL chỉ vì diff đã duyệt | ✅ field diff = **đúng 1 dòng** `trap_seen_before` |
 | 5 | Có diff khác không? | ✅ **không** → không rollback |
 | 6 | Chạy writer **đúng một lần** | ✅ |
-| 7 | `--check` lại | ✅ `sha=<vân-tay-bản-dựng-đã-che>` |
+| 7 | `--check` lại | ✅ `sha=<mã-nguồn-riêng>` |
 | 8 | `test:skills-registry` | ✅ **PASS (0 vấn đề)** |
 | 9 | Bộ kiểm hồi quy | ✅ **8/8** |
 | 10 | Field diff cuối vs candidate | ✅ **KHỚP TUYỆT ĐỐI, 0 dòng khác** |
@@ -278,7 +278,7 @@ Em **không tự quyết** áp một nửa. Tiền đề *"hai lệnh ma cùng m
    B2B        : CHUA ap vao worktree (grep chuanHoaLenh -> 0)
 
 3. BẰNG CHỨNG
-   --check baseline sha=<vân-tay-bản-dựng-đã-che> -> sau patch sha=<vân-tay-bản-dựng-đã-che>,
+   --check baseline sha=<mã-nguồn-riêng> -> sau patch sha=<mã-nguồn-riêng>,
      TRUNG KHIT ban cach ly -> RUNTIME_PROVEN
    diff BASELINE<->AFTER = 4 dong = 2 thay doi da duyet -> FILE_PROVEN
    diff worktree<->candidate = 0 dong khac -> FILE_PROVEN

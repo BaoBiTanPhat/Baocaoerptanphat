@@ -26,7 +26,7 @@ một bước chắc chắn hỏng và **dừng chuỗi trước khi kích hoạ
 | Local working-tree HEAD | `<mã-nguồn-riêng>` (0 thay đổi, 0 tệp chưa theo dõi) |
 | Remote private `main` | `<mã-nguồn-riêng>` — **trùng local** |
 | **VPS Git working-copy HEAD** | **`<mã-nguồn-riêng>`** — cũ, do triển khai bằng tệp nén |
-| **Deployed content identity** | `DEPLOYED_SHA.txt` = `<mã-nguồn-riêng>` · `PATCH = 356` · tiến trình nạp `.standalone-run` · vân tay bản dựng `<vân-tay-bản-dựng-đã-che>` |
+| **Deployed content identity** | `DEPLOYED_SHA.txt` = `<mã-nguồn-riêng>` · `PATCH = 356` · tiến trình nạp `.standalone-run` · vân tay bản dựng `<mã-nguồn-riêng>` |
 
 `<mã-nguồn-riêng> → <mã-nguồn-riêng>` chỉ có **một commit tài liệu**; `git diff` trên `src/ scripts/ migrations/ package.json`
 **rỗng** ⇒ nội dung mã đã triển khai **bằng** mã trên `main`.
@@ -180,7 +180,7 @@ NẠP DỮ LIỆU ĐẠT — đã ghi dấu .release-data-ok
 APP_VERSION=V1.00.357
 BUILD_TIMESTAMP=2026-08-28 00:08:40
 DEPLOY_TIMESTAMP=2026-08-27T17:08:44Z
-ARTIFACT_FINGERPRINT=<vân-tay-bản-dựng-đã-che>
+ARTIFACT_FINGERPRINT=<mã-nguồn-riêng>
 ENVIRONMENT=production
 DATA_STEP=DA_NAP
 GIT_WORKTREE_HEAD=<mã-nguồn-riêng>
@@ -477,7 +477,7 @@ Owner cho vai trò riêng đều cần biết chủ sở hữu.
                     báo cáo này là lượt đẩy kế tiếp trên main (xem mục cuối)
    app version    : V1.00.357
    deployed SHA   : <mã-nguồn-riêng> (nội dung mã đang chạy trên máy vận hành)
-   artifact       : <vân-tay-bản-dựng-đã-che>
+   artifact       : <mã-nguồn-riêng>
    VPS Git HEAD   : <mã-nguồn-riêng> (cũ — bản kê tự khai điều này)
    public report  : kho Baocaoerptanphat · commit 7699432 · tệp
                     M0-HYGIENE-TO-M3-20260827.md + DECISION-PACK-M0-D3-...md

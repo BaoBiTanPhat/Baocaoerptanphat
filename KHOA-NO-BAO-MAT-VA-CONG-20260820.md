@@ -2,7 +2,7 @@
 
 > **Loại:** KHOÁ NỢ + TOOLING · **Ngày:** 20/08/2026 · **Owner:** TanPhatERP
 > **Actor:** Agent IDE · **Nhánh:** `gov/2026-08-18-rules-ui-standard-upgrade` · **Gốc phiên:** `<mã-nguồn-riêng>` · **HEAD:** `<mã-nguồn-riêng>`
-> **Doc Version:** giữ nguyên **2.5** · **Parity 5 file:** `<vân-tay-bản-dựng-đã-che>…` **KHÔNG ĐỔI** (không đụng luật)
+> **Doc Version:** giữ nguyên **2.5** · **Parity 5 file:** `<mã-nguồn-riêng>…` **KHÔNG ĐỔI** (không đụng luật)
 > **Căn cứ:** Owner chốt 4/4 lúc 21:59 20/08 — *"ok 4 quyết định theo khuyến nghị anh chốt"*
 
 ---
@@ -177,7 +177,7 @@ Ghi bằng **quyền mặc định** của `GOV-SESSION-DECISION-001` §F1b mụ
 
 | # | Cổng | Kết quả | Số đo |
 |---|---|---|---|
-| **T1** | Parity 5 file | ✅ **PASS** | `<vân-tay-bản-dựng-đã-che>…` **KHÔNG ĐỔI** → chứng minh không đụng luật |
+| **T1** | Parity 5 file | ✅ **PASS** | `<mã-nguồn-riêng>…` **KHÔNG ĐỔI** → chứng minh không đụng luật |
 | **T2** | `clause-count` | ✅ **PASS** | **388**, không đổi; ĐK1a ✅ ĐK1b ✅ ĐK2 ✅ parity ✅ |
 | **T3** | `ref-exists` | ✅ **PASS** | 53 đạt / **0 hỏng** |
 | **T4** | `skills-registry` | ✅ **PASS** | 4/4 điều kiện |
@@ -219,13 +219,13 @@ Ghi bằng **quyền mặc định** của `GOV-SESSION-DECISION-001` §F1b mụ
              scripts/tests/pii-scan-gate.test.mjs (chỉ thông báo) ·
              docs/OWNER-REQUEST-LEDGER.md (#90–#93) ·
              .governance/registry/tech-debt.md (DEBT-031 đóng, DEBT-032 mới)
-   KHÔNG ĐỤNG: 5 file luật? KHÔNG (parity <vân-tay-bản-dựng-đã-che> không đổi) · src/? KHÔNG ·
+   KHÔNG ĐỤNG: 5 file luật? KHÔNG (parity <mã-nguồn-riêng> không đổi) · src/? KHÔNG ·
              DB/schema? KHÔNG · deploy? KHÔNG · SSOT nội dung? KHÔNG · Notion? KHÔNG ·
              nạp dữ liệu? KHÔNG · nội dung 2 file email? KHÔNG · git history? KHÔNG ·
              force-push? KHÔNG
 
 3. BẰNG CHỨNG
-   sha256sum CLAUDE.md → <vân-tay-bản-dựng-đã-che> (bằng mốc đầu phiên)              → FILE_PROVEN
+   sha256sum CLAUDE.md → <mã-nguồn-riêng> (bằng mốc đầu phiên)              → FILE_PROVEN
    đếm email 2 file → 16 và 56, tên miền THẬT = 0/0                 → FILE_PROVEN
    test:pii-scan → 0 vi phạm; gieo email tên miền thật → FAIL ×16   → RUNTIME_PROVEN
    quét 5 giá trị khoá trên cây làm việc → 0 file HOẠT ĐỘNG         → FILE_PROVEN
@@ -245,7 +245,7 @@ Ghi bằng **quyền mặc định** của `GOV-SESSION-DECISION-001` §F1b mụ
    Ghi bằng quyền mặc định GOV-SESSION-DECISION-001 §F1b mục 3.
 
 5. PUSH BÁO CÁO CÔNG KHAI
-   [x] ĐÃ PUSH — kho Baocaoerptanphat · commit 968f7ea
+   [x] ĐÃ PUSH — kho Baocaoerptanphat · commit <mã-nguồn-riêng>
        · file KHOA-NO-BAO-MAT-VA-CONG-20260820.md
    Không nêu giá trị nhạy cảm, không nêu địa chỉ máy chủ.
 

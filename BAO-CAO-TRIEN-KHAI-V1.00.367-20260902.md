@@ -12,7 +12,7 @@
 |---|---|---|
 | Phiên bản | `V1.00.366` | **`V1.00.367`** |
 | Mã nguồn trên máy vận hành | `<mã-nguồn-riêng>` | **`<mã-nguồn-riêng>`** — khớp `origin/main` |
-| Dấu vân tay bản dựng | `<vân-tay-bản-dựng-đã-che>…` | **`<vân-tay-bản-dựng-đã-che>`** |
+| Dấu vân tay bản dựng | `<mã-nguồn-riêng>…` | **``<vân-tay-bản-dựng — giữ ở sổ riêng>``** |
 | Thời điểm dựng | — | 02/09/2026 23:17:54 |
 | Thời điểm triển khai | — | 02/09/2026 16:17:56 UTC |
 | Tiến trình | online | **online**, khởi động lại 0 lần |
@@ -111,7 +111,7 @@ Diễn tập phục hồi ban đầu **không chạy được** trên máy vận
 | Tám tuyến chính | tất cả trả về đúng (chuyển hướng đăng nhập) |
 | Cookie giả mạo | bị chặn |
 | Lộ lỗi thô / mật khẩu ra trang | **0** |
-| Dữ liệu thật | khách **<số>** · nhân sự **46** · quyền **148/67** — **nguyên vẹn** |
+| Dữ liệu thật | khách **hàng nghìn** · nhân sự **46** · quyền **148/67** — **nguyên vẹn** |
 | Dư lượng tài khoản thử | **0** |
 
 **Về 9 dòng lỗi trong nhật ký:** đều là *"Failed to find Server Action"* — xảy ra khi trình duyệt còn mở trang của bản cũ rồi gửi lệnh sang bản mới. **Bình thường sau mỗi lần triển khai**, tự hết khi người dùng tải lại trang. Không phải lỗi của bản này.

@@ -33,7 +33,7 @@ chờ**; Agent phải tự xử theo hướng Owner đã chỉ.
 | Cây làm việc | sạch | sạch | 0 ahead/0 behind | — | ✅ |
 | Phiên bản | — | V1.00.366 | V1.00.366 | **V1.00.366** | 🔴 **ĐỤNG ĐỘ ĐỊNH DANH** |
 | Mã nguồn triển khai | — | `<mã-nguồn-riêng>` | — | `<mã-nguồn-riêng>` | ⚠️ lệch **11 commit · 42 tệp** |
-| Vân tay bản dựng | — | — | — | `<vân-tay-bản-dựng-đã-che>…` | ✅ có ghi trong bản kê |
+| Vân tay bản dựng | — | — | — | `<mã-nguồn-riêng>…` | ✅ có ghi trong bản kê |
 | Tiến trình dịch vụ | chạy | — | — | **online 12h · 0 restart** | ✅ |
 | Tuyến trọng yếu | lành | — | — | `/auth/login` **200** · các tuyến bảo vệ **307** | ✅ |
 | MariaDB | 10.11 LTS | 10.11.10 | — | **10.11.10** | ✅ |
@@ -312,7 +312,7 @@ diện:
    [x] ĐÃ GHI — mục #207 (gói việc WP-ERP-SEP01, 13 quyết định khoá)
 
 5. PUSH BÁO CÁO CÔNG KHAI
-   [x] ĐÃ PUSH — kho Baocaoerptanphat · nhánh main · commit 77a5b77 ·
+   [x] ĐÃ PUSH — kho Baocaoerptanphat · nhánh main · commit <mã-nguồn-riêng> ·
        báo cáo lượt hai TONG-LUC-LUOT-HAI-01-09-2026-XU-LY-DUT-DIEM.md
    Báo cáo này (tệp thứ ba) đẩy ngay sau khi ghi khối này.
    Mã commit KHO MÃ NGUỒN nằm ở trường 3 — không để lẫn vào đây.

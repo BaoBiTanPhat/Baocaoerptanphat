@@ -12,9 +12,9 @@
 | Trường | Giá trị |
 |---|---|
 | Phiên bản ứng dụng | **`V1.00.367`** |
-| Mã nguồn đang chạy trên máy vận hành | **`<mã-nguồn-riêng>`** |
-| `origin/main` hiện tại | `<mã-nguồn-riêng>` |
-| Dấu vân tay bản dựng | `<vân-tay-bản-dựng-đã-che>` |
+| Mã nguồn đang chạy trên máy vận hành | **`<mã-nguồn-riêng — giữ ở sổ riêng>`** |
+| `origin/main` hiện tại | `<mã-nguồn-riêng — giữ ở sổ riêng>` |
+| Dấu vân tay bản dựng | ``<vân-tay-bản-dựng — giữ ở sổ riêng>`` |
 | Thời điểm dựng | 2026-09-02 23:17:54 (giờ máy chủ) |
 | Thời điểm triển khai | 2026-09-02T16:17:56Z |
 | Mốc quay về | `<mã-nguồn-riêng>` / `V1.00.366` |

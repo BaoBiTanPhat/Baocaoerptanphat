@@ -3,7 +3,7 @@
 > **Loại:** AUDIT · CHỈ ĐỌC — không sửa file luật / mã / cấu hình.
 > **Actor:** Agent IDE · **Lớp được phép:** Local / Code / Git (READ ONLY).
 > **Ngày lập:** 18/08/2026 · **Nguồn bằng chứng:** git local · `docs/OWNER-REQUEST-LEDGER.md` · bản ghi phiên Claude Code · kho báo cáo công khai · 5 file quản trị · `.governance/`.
-> **Kiểm parity 5 file trước khi bắt đầu:** SHA-256 `<vân-tay-bản-dựng-đã-che>…89ecd7` — **5/5 KHỚP** → không kích hoạt điều kiện dừng.
+> **Kiểm parity 5 file trước khi bắt đầu:** SHA-256 `<mã-nguồn-riêng>…89ecd7` — **5/5 KHỚP** → không kích hoạt điều kiện dừng.
 
 ---
 
@@ -13,7 +13,7 @@ Ba dữ kiện được giao là điểm xuất phát, nhưng bằng chứng cho
 
 | Dữ kiện | Giao | Thực tế đo được | Bằng chứng |
 |---|---|---|---|
-| **DK-2** | Kho báo cáo công khai **KHÔNG CÓ** mục nào về phiên UI | **SAI.** Có **11 mục** (V1.00.339 → V1.00.349) | `Baocaoerptanphat/GOVERNANCE-LOG.md:89–199`; commit `d050cd3`, `cba7158`, `436c9fb`, `4d0c0c5`, `c9e5f1f`, `ca599f0`, `10b736d`, `e6a9df4`, `1c1a173`, `0681150`, `10bf5c0` |
+| **DK-2** | Kho báo cáo công khai **KHÔNG CÓ** mục nào về phiên UI | **SAI.** Có **11 mục** (V1.00.339 → V1.00.349) | `Baocaoerptanphat/GOVERNANCE-LOG.md:89–199`; commit `<mã-nguồn-riêng>`, `<mã-nguồn-riêng>`, `<mã-nguồn-riêng>`, `<mã-nguồn-riêng>`, `<mã-nguồn-riêng>`, `<mã-nguồn-riêng>`, `<mã-nguồn-riêng>`, `<mã-nguồn-riêng>`, `<mã-nguồn-riêng>`, `0681150`, `<mã-nguồn-riêng>` |
 | **DK-5** | Công cụ lái trình duyệt **CHƯA ĐƯỢC CÀI** | **SAI.** `playwright-core@^1.61.1` đã cài; script chụp ảnh trong `scripts/` chạy được, đã sinh 72 ảnh | `package.json:153`; `node_modules/playwright-core`; `docs/anh-kiem-thu/` (72 file) |
 | **DK-8** | 4–5 lượt làm lại | **THIẾU.** **12 gói việc UI** (OIL #65, #67–#77), **9 lượt Owner bác liên tiếp** trên riêng trang giao hàng | `docs/OWNER-REQUEST-LEDGER.md:247–279`; git `<mã-nguồn-riêng>`→`<mã-nguồn-riêng>` |
 
@@ -222,7 +222,7 @@ Sổ Yêu Cầu Owner mục #78 ghi lại sự kiện này là: *"Owner đổi h
 
 ## 4. DÒNG THỜI GIAN + TÀI LIỆU TỪNG LƯỢT ĐÃ ĐỌC
 
-Nguồn: git local (giờ VN, +07) + `docs/OWNER-REQUEST-LEDGER.md` + bản ghi phiên `<vân-tay-bản-dựng-đã-che>….jsonl` (mốc UTC, đã quy đổi sang giờ VN).
+Nguồn: git local (giờ VN, +07) + `docs/OWNER-REQUEST-LEDGER.md` + bản ghi phiên `<mã-nguồn-riêng>….jsonl` (mốc UTC, đã quy đổi sang giờ VN).
 
 ### 4.1 Dòng thời gian
 
@@ -248,7 +248,7 @@ Nguồn: git local (giờ VN, +07) + `docs/OWNER-REQUEST-LEDGER.md` + bản ghi 
 
 ### 4.2 Điểm nén — **đo trực tiếp, không suy đoán**
 
-Phiên `<vân-tay-bản-dựng-đã-che>-a5be-4f94-9adf-<vân-tay-bản-dựng-đã-che>.jsonl` — **một phiên duy nhất, 10/08 → 18/08, 11.919 dòng, 56 MB**. Đếm mốc nén:
+Phiên `<mã-nguồn-riêng>-a5be-4f94-9adf-<mã-nguồn-riêng>.jsonl` — **một phiên duy nhất, 10/08 → 18/08, 11.919 dòng, 56 MB**. Đếm mốc nén:
 
 ```
 grep -c '"subtype":"compact_boundary"'  →  5
@@ -644,7 +644,7 @@ Owner đã chốt 09/08 "chỉ dùng Cursor", nhưng ca này chạy trên Claude
 ```
 ════════════ BÁO CÁO KẾT THÚC ════════════
 1. ĐÃ LÀM
-   - Kiểm parity 5 file quản trị: SHA-256 <vân-tay-bản-dựng-đã-che>…89ecd7, 5/5 KHỚP (không kích hoạt điều kiện dừng).
+   - Kiểm parity 5 file quản trị: SHA-256 <mã-nguồn-riêng>…89ecd7, 5/5 KHỚP (không kích hoạt điều kiện dừng).
    - Định vị 10 nguồn chuẩn giao diện trong repo (đề bài nêu 5) + lập bảng hoà giải 19 hạng mục.
    - Chứng minh docs/UI-STANDARD.md TỰ MÂU THUẪN (:41 vs :95/:166/:170) và truy được chuỗi
      nhân quả tới lượt Owner bác #75 (commit <mã-nguồn-riêng> tự thú "V345 lam sai").
@@ -670,8 +670,8 @@ Owner đã chốt 09/08 "chỉ dùng Cursor", nhưng ca này chạy trên Claude
 
 3. BẰNG CHỨNG
    sha256sum .cursorrules .antigravityrules AGENTS.md CLAUDE.md GEMINI.md
-     → 5 hash giống hệt <vân-tay-bản-dựng-đã-che>…89ecd7 → FILE_PROVEN
-   grep -c '"subtype":"compact_boundary"' <vân-tay-bản-dựng-đã-che>….jsonl → 5 → FILE_PROVEN
+     → 5 hash giống hệt <mã-nguồn-riêng>…89ecd7 → FILE_PROVEN
+   grep -c '"subtype":"compact_boundary"' <mã-nguồn-riêng>….jsonl → 5 → FILE_PROVEN
    phân tích tool_use trong .jsonl → 12 lần mở tài liệu/trang mẫu, mọi lần có offset/limit → FILE_PROVEN
    grep -c -i "acceptance checklist" .jsonl → 0 ; "visual regression" → 0 → FILE_PROVEN
    git show <mã-nguồn-riêng> --stat → docs/UI-STANDARD.md | 5 +++-- (§6/§15 không được vá) → CODE_PROVEN

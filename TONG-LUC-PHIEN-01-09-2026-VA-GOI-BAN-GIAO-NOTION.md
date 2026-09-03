@@ -407,9 +407,9 @@ loại được phép theo `GOV-PUBLIC-SAFE-001` §J1.*
    bàn giao Notion 2 lần.
 
 5. PUSH BÁO CÁO CÔNG KHAI
-   [x] ĐÃ PUSH — kho Baocaoerptanphat · nhánh main · commit e8aa43e ·
+   [x] ĐÃ PUSH — kho Baocaoerptanphat · nhánh main · commit <mã-nguồn-riêng> ·
        file TONG-LUC-PHIEN-01-09-2026-VA-GOI-BAN-GIAO-NOTION.md
-   (e8aa43e là bản đầu; chính dòng ghi mã này được bổ sung ở commit ngay
+   (<mã-nguồn-riêng> là bản đầu; chính dòng ghi mã này được bổ sung ở commit ngay
     sau đó — mã commit chỉ tồn tại SAU khi commit, không tự trích trước được.
     Mã commit của KHO MÃ NGUỒN nằm ở trường 3, không để lẫn vào đây: trường
     này chỉ nói về kho báo cáo công khai.)

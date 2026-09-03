@@ -2,7 +2,7 @@
 
 > **Ngày:** 23/08/2026 · **Loại:** DOC-ONLY 100% — **0 dòng mã ứng dụng bị sửa**
 > **Actor:** Agent IDE · **Lớp:** `docs/` · `.governance/registry/` — chỉ tài liệu
-> **Căn cứ:** Owner duyệt **11:13 23/08/2026**, quyết định `D-C1` → `D-D2` (15 quyết định), sau audit tổng lực `UI-AUDIT-TONG-LUC-20260823.md` (commit `0437aa5`)
+> **Căn cứ:** Owner duyệt **11:13 23/08/2026**, quyết định `D-C1` → `D-D2` (15 quyết định), sau audit tổng lực `UI-AUDIT-TONG-LUC-20260823.md` (commit `<mã-nguồn-riêng>`)
 > **Bàn giao:** Owner đọc → TanPhatAI đối chiếu 2 tầng
 
 ---
@@ -188,7 +188,7 @@ Dấu thời gian 11:38 / 11:49 / 11:52 — đây là **ĐỢT D (ma trận tick
 
 | Kiểm | Kết quả |
 |---|---|
-| 5 file governance **không đổi** | ✅ hash trước = sau = `<vân-tay-bản-dựng-đã-che>` (cả 5 file, 1 hash duy nhất) |
+| 5 file governance **không đổi** | ✅ hash trước = sau = `<mã-nguồn-riêng>` (cả 5 file, 1 hash duy nhất) |
 | File đã chạm **100% trong `docs/` hoặc `.governance/registry/`** | ✅ đúng 5 file |
 | **0 file `src/`** trong commit | ✅ `git diff --cached --name-only \| grep "^src/"` → 0 |
 | 13 chuỗi quyết định mới tồn tại trong SSOT | ✅ `D-Q1(c)` `D-Q2(b)` `D-Q3(b)` `D-Q7` `D-Q8(a)` `D-Q9(a)` `D-T1` `D-T2` `D-T3` `20.7-B` `20.7-C` `OPEN-N2` `M9 slate→gray` — đều ≥1 |
@@ -219,7 +219,7 @@ Dấu thời gian 11:38 / 11:49 / 11:52 — đây là **ĐỢT D (ma trận tick
 
 **3. BẰNG CHỨNG**
 
-- `git hash-object` × 5 file governance, trước và sau → **cùng `<vân-tay-bản-dựng-đã-che>`** → `FILE_PROVEN`.
+- `git hash-object` × 5 file governance, trước và sau → **cùng `<mã-nguồn-riêng>`** → `FILE_PROVEN`.
 - `git diff --cached --name-only` → đúng 5 file; `grep -E "^src/|^package.json|^scripts/|^migrations/"` → **0 kết quả** → `FILE_PROVEN`.
 - `git diff --numstat .governance/registry/tech-debt.md` → **9 thêm / 0 xoá** (6 của tôi + 3 của phiên khác, **không mất dòng nào**) → `FILE_PROVEN`.
 - `git grep -n "mx-auto" <mã-nguồn-riêng> -- 'src/app/**client*.tsx'` → 23 dòng, **phân loại thủ công 23/23**: 3 vi phạm thật + 20 hợp lệ → `CODE_PROVEN`.
@@ -234,7 +234,7 @@ Dấu thời gian 11:38 / 11:49 / 11:52 — đây là **ĐỢT D (ma trận tick
 
 **5. PUSH BÁO CÁO CÔNG KHAI**
 
-- ✅ **ĐÃ PUSH** — kho `Baocaoerptanphat` · nhánh `main` · file `UI-DOC-CHOT-CHUAN-20260823.md` · commit **`ae9eb13e106c0a93333fe52360453e51af24e0e6`** (`ae9eb13`).
+- ✅ **ĐÃ PUSH** — kho `Baocaoerptanphat` · nhánh `main` · file `UI-DOC-CHOT-CHUAN-20260823.md` · commit **`<mã-nguồn-riêng>`** (`<mã-nguồn-riêng>`).
 - *(Bản này là lượt đẩy thứ hai, chỉ điền mã commit thật vào trường 5 — nội dung báo cáo không đổi.)*
 - **Commit trong kho mã (docs-only):** `<mã-nguồn-riêng>` (chính) và `<mã-nguồn-riêng>` (vá bảo toàn §10). Cả hai đã push, `local = origin/main`.
 

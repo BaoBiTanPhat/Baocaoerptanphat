@@ -317,7 +317,7 @@ lệch dữ liệu máy vận hành (3 vai trò · 28 menu · ~100 dòng quyền
 
 5. PUSH BÁO CÁO CÔNG KHAI
    [x] ĐÃ PUSH — kho báo cáo công khai irissnss/Baocaoerptanphat
-       commit deb01ee · nhánh main
+       commit <mã-nguồn-riêng> · nhánh main
        file: M0-ROLLING-CLOSEOUT-DEPLOY-20260827.md
              DEBT-128-GOI-DI-TRU-20260827.md
              WIREFRAME-CUOI-M0-20260827.md

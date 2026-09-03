@@ -204,7 +204,7 @@ Kết quả tại mốc `<mã-nguồn-riêng>`: **toàn bộ XANH**.
    [x] ĐÃ GHI — mục #132 (va muc #131 phien truoc)
 
 5. PUSH BÁO CÁO CÔNG KHAI
-   [x] ĐÃ PUSH — kho Baocaoerptanphat · commit c27dd63 · file LUAT-SKILL-UI-GOP-20260823.md
+   [x] ĐÃ PUSH — kho Baocaoerptanphat · commit <mã-nguồn-riêng> · file LUAT-SKILL-UI-GOP-20260823.md
    [x] Kho ma rieng tu: <mã-nguồn-riêng> · <mã-nguồn-riêng> · <mã-nguồn-riêng> — da push main
 
 6. CÒN SÓT / CHƯA LÀM
@@ -239,7 +239,7 @@ Kết quả tại mốc `<mã-nguồn-riêng>`: **toàn bộ XANH**.
 11. NÉN PHIÊN & ĐỌC LẠI THAM CHIẾU
    Phien co bi nen: CO
    Da doc lai sau nen (BUOC 0 do moc truoc khi doc):
-   docs/UI-STANDARD.md (453 dong, sha <vân-tay-bản-dựng-đã-che>) · docs/UI-ACCEPTANCE-CHECKLIST.md
+   docs/UI-STANDARD.md (453 dong, sha <mã-nguồn-riêng>) · docs/UI-ACCEPTANCE-CHECKLIST.md
    · .governance/registry/{skills.yml,ui-standard-sources.md,tech-debt.md}
    · docs/OWNER-REQUEST-LEDGER.md · CLAUDE.md §L2 §G7.1 §G7.10 §V §W
    · scripts/pre-commit-hook.sh · scripts/tests/{pii-scan,secret-scan,path-audit,

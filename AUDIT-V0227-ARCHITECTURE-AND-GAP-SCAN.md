@@ -153,7 +153,7 @@ grep "content.*marketing|blog|campaign|seo|social|post|article" mc-client.tsx �
 
 | Item | Value |
 |------|-------|
-| Latest commit | `b44f383` (V0.226B Final guard) |
+| Latest commit | `<mã-nguồn-riêng>` (V0.226B Final guard) |
 | README version | V0.226B |
 
 ### Drift analysis

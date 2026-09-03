@@ -349,7 +349,7 @@ số dòng) là loại được phép theo `GOV-PUBLIC-SAFE-001` §J1.*
    quyền "tự quyết thay Owner việc chưa rõ" (GOV-OWNER-AUTHORITY-001 §C1).
 
 5. PUSH BÁO CÁO CÔNG KHAI
-   [x] ĐÃ PUSH — kho Baocaoerptanphat · nhánh main · commit f851489 ·
+   [x] ĐÃ PUSH — kho Baocaoerptanphat · nhánh main · commit <mã-nguồn-riêng> ·
        báo cáo lượt một TONG-LUC-PHIEN-01-09-2026-VA-GOI-BAN-GIAO-NOTION.md
    Báo cáo lượt hai (tệp này) đẩy ngay sau khi ghi khối này.
    KHÔNG force-push, KHÔNG viết lại lịch sử.

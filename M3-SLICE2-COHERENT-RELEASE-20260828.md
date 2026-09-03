@@ -35,7 +35,7 @@ chứng minh đã thu đủ tiền**; không có chứng từ thì **từ chối
 | **VPS Git working-copy HEAD** | `<mã-nguồn-riêng>` · **759 tệp lệch** | ✅ đúng như dự kiến (triển khai bằng tệp nén) |
 | **Deployed content SHA** | `<mã-nguồn-riêng>` | ✅ |
 | App version | `V1.00.357` | ✅ |
-| Artifact fingerprint | `<vân-tay-bản-dựng-đã-che>` | ✅ |
+| Artifact fingerprint | `<mã-nguồn-riêng>` | ✅ |
 | Tiến trình | online · **0 lần khởi động lại** · `cwd = .standalone-run` | ✅ |
 | Sổ di trú | **10 dòng** | ✅ |
 | Huỷ đơn | chỉ còn `SALES=0` — **không vai trò nghiệp vụ nào được cấp** | ✅ |
@@ -226,7 +226,7 @@ Mọi tệp **khôi phục nguyên trạng** trong `finally`; xác minh lại b�
 
 | Bước | Kết quả |
 |---|---|
-| Sao lưu | `504K` · gzip đọc được · **101 bảng** · `SHA256 <vân-tay-bản-dựng-đã-che>…` |
+| Sao lưu | `504K` · gzip đọc được · **101 bảng** · `SHA256 <mã-nguồn-riêng>…` |
 | Tải về, đối chiếu vân tay | **khớp từng ký tự** |
 | Phục hồi lên MariaDB 10.11 | 101 bảng · **1695 KH** · 7 báo giá · 6 đơn · 148/67/4 · 10 di trú · 3 quản trị |
 | Chạy trọn bộ kiểm M3 trên bản sao | 8/9 cổng xanh (xem ghi chú) |
@@ -310,10 +310,10 @@ giữ nguyên văn dòng cũ trong chú thích. **KHÔNG sửa CSDL cho khớp c
 | Phiên bản | `V1.00.357` → **`V1.00.359`** |
 | Mã nguồn (private) | `<mã-nguồn-riêng>` (358) → `<mã-nguồn-riêng>` (359) → `<mã-nguồn-riêng>` (bộ kiểm) |
 | **Mã đã triển khai** | **`<mã-nguồn-riêng>`** |
-| Vân tay bản dựng | **`<vân-tay-bản-dựng-đã-che>`** |
+| Vân tay bản dựng | **`<mã-nguồn-riêng>`** |
 | Di trú / bước dữ liệu | **0 DDL**; bước nạp dữ liệu chạy đủ (`DATA_STEP=DA_NAP`) |
-| Sao lưu | CSDL ``<thư-mục-sao-lưu-máy-vận-hành>/<tên-tệp>`` (`SHA256 <vân-tay-bản-dựng-đã-che>…`) · thư mục chạy ``<thư-mục-sao-lưu-máy-vận-hành>/<tên-tệp>`` (122M) · bản kê cũ |
-| Đường lùi | bản kê `V1.00.357` / `<mã-nguồn-riêng>` / vân tay `<vân-tay-bản-dựng-đã-che>…` — đã kiểm đọc được |
+| Sao lưu | CSDL ``<thư-mục-sao-lưu-máy-vận-hành>/<tên-tệp>`` (`SHA256 <mã-nguồn-riêng>…`) · thư mục chạy ``<thư-mục-sao-lưu-máy-vận-hành>/<tên-tệp>`` (122M) · bản kê cũ |
+| Đường lùi | bản kê `V1.00.357` / `<mã-nguồn-riêng>` / vân tay `<mã-nguồn-riêng>…` — đã kiểm đọc được |
 
 Chuỗi phát hành chạy đúng thứ tự `DEBT-129`:
 **dựng → tiền kiểm → nạp dữ liệu bắt buộc → cổng chặn → kích hoạt**.
@@ -363,7 +363,7 @@ Ghi `DEBT-135`.
 |---|---|---|---|---|
 | Mã nguồn (HEAD) | `<mã-nguồn-riêng>` | `<mã-nguồn-riêng>` | `<mã-nguồn-riêng>` (đã triển khai) | ✅ vận hành đi sau đúng **1 commit chỉ đụng bộ kiểm** |
 | App version | `V1.00.359` | `V1.00.359` | `V1.00.359` | ✅ |
-| Vân tay bản dựng | — | — | `<vân-tay-bản-dựng-đã-che>…` | ✅ |
+| Vân tay bản dựng | — | — | `<mã-nguồn-riêng>…` | ✅ |
 | **Băm 7 tệp nguồn** (chuẩn hoá xuống dòng) | — | — | — | ✅ **7/7 trùng khít** |
 | MariaDB | `10.11.10` | — | `10.11.10-log` | ✅ khác hậu tố bản dựng |
 | Số bảng | 101 | — | 101 | ✅ |
@@ -420,7 +420,7 @@ Owner chọn A/B từ bản cũ.
 | | |
 |---|---|
 | Tệp | `M3-SLICE2-COHERENT-RELEASE-20260828.md` |
-| Kho báo cáo công khai | `Baocaoerptanphat` · commit **`fe6c27d`** |
+| Kho báo cáo công khai | `Baocaoerptanphat` · commit **`<mã-nguồn-riêng>`** |
 | Tệp raw | **HTTP 200** · 28.341 byte |
 | Kho mã nguồn riêng | `<mã-nguồn-riêng>` (báo cáo + sổ) · `<mã-nguồn-riêng>` (bộ kiểm) · `<mã-nguồn-riêng>` (**mã đã triển khai**) |
 
@@ -483,7 +483,7 @@ khoá, chi tiết SSH nhạy cảm, bản kết xuất dữ liệu, dữ liệu 
    [x] ĐÃ GHI — mục #188
 
 5. PUSH BÁO CÁO CÔNG KHAI
-   [x] ĐÃ PUSH — kho Baocaoerptanphat · commit fe6c27d · tệp
+   [x] ĐÃ PUSH — kho Baocaoerptanphat · commit <mã-nguồn-riêng> · tệp
        M3-SLICE2-COHERENT-RELEASE-20260828.md · raw HTTP 200
        (mã kho mã nguồn riêng ghi riêng ở mục 13 — cổng kiểm chỉ xác minh mã
         của kho báo cáo)

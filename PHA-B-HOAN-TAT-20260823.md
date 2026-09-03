@@ -44,9 +44,9 @@ Vá **gốc** của hai lỗi Pha A tìm ra, cộng **ba lỗi mới tự phát 
 
 | Tiền đề | Pha A (`<mã-nguồn-riêng>`) | HEAD (`<mã-nguồn-riêng>`) | Kết luận |
 |---|---|---|---|
-| `skills.yml` dòng · sha · entry | 4738 · `<vân-tay-bản-dựng-đã-che>…` · 128 | **giống hệt** | ✅ |
+| `skills.yml` dòng · sha · entry | 4738 · `<mã-nguồn-riêng>…` · 128 | **giống hệt** | ✅ |
 | Dòng `:795` · `:3642` | có, sai | **nguyên văn** | ✅ |
-| `dependency-relationship-scan/SKILL.md` | 391 dòng | `<vân-tay-bản-dựng-đã-che>…` | ✅ |
+| `dependency-relationship-scan/SKILL.md` | 391 dòng | `<mã-nguồn-riêng>…` | ✅ |
 | `speckit-erp-ssot-adapter/SKILL.md` | sửa cuối `<mã-nguồn-riêng>` | **vẫn `<mã-nguồn-riêng>`** | ✅ không bị sửa sau Pha A |
 | `graphify.mdc:3` | `alwaysApply: false` | **y hệt** | ✅ |
 | Generator | 535 dòng · 1 lần `writeFileSync` | **y hệt** | ✅ |
@@ -212,8 +212,8 @@ TECHNICAL_FINAL_SHA  : <mã-nguồn-riêng>   (mốc hoàn tất Pha B — đã 
   ├─ HEAD lúc soạn báo cáo : <mã-nguồn-riêng>  (cha trực tiếp của <mã-nguồn-riêng>)
   └─ dải <mã-nguồn-riêng>..<mã-nguồn-riêng>  : 7 commit = 5 mốc + ghi sổ + báo cáo
 
-PUBLICATION_COMMIT   : acfd850   (kho báo cáo — lượt công bố bản công khai)
-REPORT_STAMP_COMMIT  : ddee6b3   (kho báo cáo — đóng dấu mã commit vào trường 5)
+PUBLICATION_COMMIT   : <mã-nguồn-riêng>   (kho báo cáo — lượt công bố bản công khai)
+REPORT_STAMP_COMMIT  : <mã-nguồn-riêng>   (kho báo cáo — đóng dấu mã commit vào trường 5)
 ```
 Không force push. Không rebase. Không pull. Không viết lại lịch sử.
 
@@ -244,7 +244,7 @@ Mỗi checkpoint độc lập, revert được riêng. Sau mỗi lần revert ph
 
 | Lớp | Đụng? | Bằng chứng |
 |---|---|---|
-| Luật (5 file) | ✅ thêm §G7.15, parity `<vân-tay-bản-dựng-đã-che>` | 1 mã duy nhất |
+| Luật (5 file) | ✅ thêm §G7.15, parity `<mã-nguồn-riêng>` | 1 mã duy nhất |
 | Registry (T3) | ✅ `skills.yml` · `tools.yml` · `skill-content-status.yml` · `tech-debt.md` | 5 mốc công việc |
 | Rule công cụ | ✅ `graphify.mdc` — thêm điều kiện độ mới | `alwaysApply` vẫn `false` |
 | Cổng/mã kiểm | ✅ 1 sửa + 3 mới | 13/13 PASS |
@@ -360,7 +360,7 @@ Mỗi checkpoint độc lập, revert được riêng. Sau mỗi lần revert ph
    diff BASELINE<->CANDIDATE tung luot = dung phan duoc duyet -> FILE_PROVEN
    worktree KHOP TUYET DOI ban cach ly (0 dong khac) x3 luot -> FILE_PROVEN
    git diff <mã-nguồn-riêng>..HEAD -- .cursor/skills/ -> 0 file -> CODE_PROVEN
-   sha256 x5 file luat -> 1 ma <vân-tay-bản-dựng-đã-che> -> FILE_PROVEN
+   sha256 x5 file luat -> 1 ma <mã-nguồn-riêng> -> FILE_PROVEN
    16 cap previous_result map 16/16 ve tai lieu + commit cu the -> FILE_PROVEN
    .cursor/mcp.json = {"mcpServers":{}} ; grep graphify-mcp -> 0 -> FILE_PROVEN
    graph built-from <mã-nguồn-riêng> vs HEAD -> 253 commit / 473 file -> CODE_PROVEN
@@ -370,7 +370,7 @@ Mỗi checkpoint độc lập, revert được riêng. Sau mỗi lần revert ph
        Kem: muc #132 cua phien nay cap lai thanh #140. DEBT-097 ghi ca hai.
 
 5. PUSH BÁO CÁO CÔNG KHAI
-   [x] ĐÃ PUSH — kho `irissnss/Baocaoerptanphat` · commit `acfd850`
+   [x] ĐÃ PUSH — kho `irissnss/Baocaoerptanphat` · commit `<mã-nguồn-riêng>`
        · file `PHA-B-HOAN-TAT-20260823.md`
        Công bố trong Pha C ngày 24/08/2026, sau khi qua PUBLIC_REPORT_SAFETY_GATE.
    [ ] CHƯA PUSH

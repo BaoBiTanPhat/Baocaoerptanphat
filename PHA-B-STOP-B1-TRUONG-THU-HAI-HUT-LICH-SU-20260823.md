@@ -65,15 +65,15 @@ Nhưng **B1.1 bắt đo TẤT CẢ trường quét toàn thân file, không riê
 | Finding / tiền đề | Evidence Pha A (`<mã-nguồn-riêng>`) | Evidence HEAD (`<mã-nguồn-riêng>`) | Kết luận | Được xử lý? |
 |---|---|---|---|---|
 | `skills.yml` số dòng | 4738 | **4738** | ✅ MATCH | — |
-| `skills.yml` sha256 | `<vân-tay-bản-dựng-đã-che>…` | **`<vân-tay-bản-dựng-đã-che>…`** | ✅ MATCH | — |
+| `skills.yml` sha256 | `<mã-nguồn-riêng>…` | **`<mã-nguồn-riêng>…`** | ✅ MATCH | — |
 | `skills.yml` số entry | 128 | **128** | ✅ MATCH | — |
 | Dòng `:795` `trap_seen_before` | có, sai | **có, sai, nguyên văn** | ✅ MATCH | 🛑 chờ Owner |
 | Dòng `:3642` `description` | có | **có, nguyên văn** | ✅ MATCH | 🛑 chờ Owner |
-| `dependency-relationship-scan/SKILL.md` | 391 dòng | hash `f21d080ed2693a49…` | ✅ MATCH | — |
-| `speckit-erp-ssot-adapter/SKILL.md` | sửa cuối `<mã-nguồn-riêng>` (20/08) | hash `9d8e58b6dac32d35…` · **sửa cuối vẫn `<mã-nguồn-riêng>`** | ✅ MATCH — **KHÔNG bị sửa sau Pha A** | 🛑 STOP#8 không kích |
+| `dependency-relationship-scan/SKILL.md` | 391 dòng | hash `<mã-nguồn-riêng>…` | ✅ MATCH | — |
+| `speckit-erp-ssot-adapter/SKILL.md` | sửa cuối `<mã-nguồn-riêng>` (20/08) | hash `<mã-nguồn-riêng>…` · **sửa cuối vẫn `<mã-nguồn-riêng>`** | ✅ MATCH — **KHÔNG bị sửa sau Pha A** | 🛑 STOP#8 không kích |
 | `graphify.mdc:3` | `alwaysApply: false` | **`alwaysApply: false`** | ✅ MATCH | — |
 | Generator | 535 dòng · 1 lần `writeFileSync(OUT` | **535 dòng · 1 lần** | ✅ MATCH | — |
-| 5 file quản trị parity | 1 mã | **1 mã `<vân-tay-bản-dựng-đã-che>…`** | ✅ MATCH | — |
+| 5 file quản trị parity | 1 mã | **1 mã `<mã-nguồn-riêng>…`** | ✅ MATCH | — |
 | Danh tính 5 file | replica byte-identical | `AGENTS.md:7` khai **BYTE-IDENTICAL**, `:2010` *"5 FILES = 5 BYTE-IDENTICAL REPLICAS"* | ✅ hợp lệ | — |
 
 **Kết luận B0.3: 11/11 tiền đề MATCH. Không dùng kết luận cũ một cách mù quáng — mọi số đều đo lại.**
@@ -240,10 +240,10 @@ Trong lúc đo tác động điểm #2, phát hiện `quality_gate` chứa **l�
 
 | File | Bằng chứng không đổi |
 |---|---|
-| `.cursor/skills/speckit-erp-ssot-adapter/SKILL.md` | sha256 `<vân-tay-bản-dựng-đã-che>…` · `git log -1` vẫn `<mã-nguồn-riêng>` (20/08) |
-| `.governance/registry/skills.yml` | sha256 `<vân-tay-bản-dựng-đã-che>…` **y hệt Pha A** |
+| `.cursor/skills/speckit-erp-ssot-adapter/SKILL.md` | sha256 `<mã-nguồn-riêng>…` · `git log -1` vẫn `<mã-nguồn-riêng>` (20/08) |
+| `.governance/registry/skills.yml` | sha256 `<mã-nguồn-riêng>…` **y hệt Pha A** |
 | `scripts/tests/skills-registry-build.mjs` | 535 dòng, không sửa |
-| 5 file quản trị | 1 hash duy nhất `<vân-tay-bản-dựng-đã-che>…`, không sửa |
+| 5 file quản trị | 1 hash duy nhất `<mã-nguồn-riêng>…`, không sửa |
 | `.specify/` | **không đọc để sửa, không đụng** |
 | `graphify-out/` | **không xoá, không di chuyển, không refresh** — `mtime graph.json` vẫn `2026-07-30 16:25:37` |
 | `.cursor/mcp.json` | vẫn `{ "mcpServers": {} }` |
@@ -352,9 +352,9 @@ RECOMMENDED_NEXT_STEP
    git rev-list --left-right --count HEAD...@{u} -> "0 0" -> FILE_PROVEN
    git log <mã-nguồn-riêng>..HEAD -> 1 commit; diff pham vi Pha A -> chi package.json
      (+2 script cua DOT H) -> CODE_PROVEN
-   sha256 skills.yml -> <vân-tay-bản-dựng-đã-che>... y het Pha A -> FILE_PROVEN
-   sha256 speckit SKILL.md -> <vân-tay-bản-dựng-đã-che>...; git log -1 -> <mã-nguồn-riêng> (20/08) -> FILE_PROVEN
-   sha256 x5 file quan tri -> 1 ma duy nhat <vân-tay-bản-dựng-đã-che> -> FILE_PROVEN
+   sha256 skills.yml -> <mã-nguồn-riêng>... y het Pha A -> FILE_PROVEN
+   sha256 speckit SKILL.md -> <mã-nguồn-riêng>...; git log -1 -> <mã-nguồn-riêng> (20/08) -> FILE_PROVEN
+   sha256 x5 file quan tri -> 1 ma duy nhat <mã-nguồn-riêng> -> FILE_PROVEN
    .cursor/mcp.json -> {"mcpServers":{}} ; grep graphify-mcp -> 0 file -> FILE_PROVEN
    GRAPH_REPORT.md:13 Built from <mã-nguồn-riêng> ; git rev-list --count -> 253 ;
      git diff --name-only | wc -l -> 473 -> CODE_PROVEN

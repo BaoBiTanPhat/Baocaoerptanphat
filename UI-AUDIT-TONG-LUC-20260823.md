@@ -115,7 +115,7 @@ Claim: *"đã gộp 11 kỹ năng vào SSOT"*. Kiểm chứng đọc toàn văn 
 
 | Mục | Kết quả | Bằng chứng |
 |---|---|---|
-| Đồng bộ 5 bản luật (`GOV-FIVE-REPLICA-SYNC-001`) | ✅ **PASS** | `git hash-object` × 5 → cùng `<vân-tay-bản-dựng-đã-che>…`; `sha256sum` × 5 → cùng `<vân-tay-bản-dựng-đã-che>…`; 92.538 byte / 2.075 dòng mỗi bản |
+| Đồng bộ 5 bản luật (`GOV-FIVE-REPLICA-SYNC-001`) | ✅ **PASS** | `git hash-object` × 5 → cùng `<mã-nguồn-riêng>…`; `sha256sum` × 5 → cùng `<mã-nguồn-riêng>…`; 92.538 byte / 2.075 dòng mỗi bản |
 | 18 đường dẫn tham chiếu bắt buộc | ✅ **18/18 tồn tại thật** | `ls` từng đường dẫn |
 | Tiền đề của S8 (*Claude Code không đọc được `.cursor/skills/`*) | ✅ **Vẫn đúng hôm nay** | `ls -a .claude` → chỉ có `settings.local.json` |
 | Sổ nợ kỹ thuật | 87 dòng nợ / **82 mã duy nhất** | **⚠️ 5 mã bị cấp trùng: `DEBT-030` `DEBT-031` `DEBT-032` `DEBT-066` `DEBT-067`** |
@@ -533,7 +533,7 @@ FAILURE:     DEGRADE_TO_PROVISIONAL
 **3. BẰNG CHỨNG**
 - `git rev-parse HEAD` · `git log --follow --date=iso -20 -- docs/UI-STANDARD.md` · `git merge-base --is-ancestor` · `git show <sha>:docs/UI-STANDARD.md | wc -l` cho 7 mốc → **FILE_PROVEN** (chuỗi thời gian của SSOT).
 - `git rev-list --all --objects | grep -i METRONIC` trên **456 commit / 7.591 đối tượng** + `find` toàn ổ D: và `C:\Users\<người-dùng>` (đã xác minh cả hai mount đọc được) → **FILE_PROVEN** (file chưa từng tồn tại).
-- `git hash-object` × 5 → `<vân-tay-bản-dựng-đã-che>…`; `sha256sum` × 5 → `<vân-tay-bản-dựng-đã-che>…` → **FILE_PROVEN** (parity 5 bản luật PASS).
+- `git hash-object` × 5 → `<mã-nguồn-riêng>…`; `sha256sum` × 5 → `<mã-nguồn-riêng>…` → **FILE_PROVEN** (parity 5 bản luật PASS).
 - `grep -rn`/`grep -rln`/`grep -c` trên `src/app`, `src/components`, `.cursor/skills`, `.governance/registry` → **CODE_PROVEN** (mọi số đo nợ mã, kèm lệnh trong bảng B1/B2).
 - Đọc toàn phần: `docs/UI-STANDARD.md` 371/371 · `CLAUDE.md` 2075/2075 · `ARCHIVE-LEGACY-RULESET.md` 2785/2785 · `OWNER-REQUEST-LEDGER.md` 387/387 · `tech-debt.md` 136/136 · 16 SKILL.md · 4 trang mẫu · 7 doc mẫu · token + component nền → **FILE_PROVEN**.
 - ⚠️ **KHÔNG có `UI_PROVEN` và KHÔNG có `RUNTIME_PROVEN`** — phiên read-only, không chạy ứng dụng, không chụp ảnh. Mọi kết luận về "hiển thị thật" đều **chưa được kiểm bằng mắt**.
@@ -543,7 +543,7 @@ FAILURE:     DEGRADE_TO_PROVISIONAL
 - ⛔ **Cần ghi ngay ở phiên sau** (đã soạn sẵn nội dung): (a) Owner chốt 06:15 23/08 về nguyên tắc "chuẩn chỉnh trước"; (b) kết quả phân xử hai chuỗi bằng chứng §A; (c) 9 câu hỏi Q1–Q9 và 3 điểm chặn C1–C3.
 
 **5. PUSH BÁO CÁO CÔNG KHAI**
-- **ĐÃ PUSH** — kho `Baocaoerptanphat` · nhánh `main` · file `UI-AUDIT-TONG-LUC-20260823.md` · commit **`0437aa515b5da2a593baab01b3ccb83c02e1d0bb`** (`0437aa5`).
+- **ĐÃ PUSH** — kho `Baocaoerptanphat` · nhánh `main` · file `UI-AUDIT-TONG-LUC-20260823.md` · commit **`<mã-nguồn-riêng>`** (`<mã-nguồn-riêng>`).
 - *(Bản này là lượt đẩy thứ hai, chỉ điền mã commit thật vào trường 5 — nội dung audit không đổi.)*
 
 **6. CÒN SÓT / CHƯA LÀM**
