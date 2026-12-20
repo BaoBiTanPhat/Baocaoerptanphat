@@ -123,7 +123,7 @@ pm2 resurrect  →  pm2 save  →  pm2 startup systemd
    [x] ĐÃ GHI — mục #258 · #259 · #260 · #261
 
 5. PUSH BÁO CÁO CÔNG KHAI
-   [x] ĐÃ PUSH — kho báo cáo công khai **Baocaoerptanphat** · commit **566a9d3** · tệp `KHOI-PHUC-MAY-VAN-HANH-VA-LICH-SU-20261123.md` (kèm cập nhật trang bìa). Kho riêng: đã đẩy (mã commit kho riêng chỉ ghi ở bản nội bộ — cổng an toàn công khai cấm lộ). Dòng này điền SAU khi đẩy xong — không ghi ĐÃ PUSH khi chưa có mã thật (§G5).
+   [x] ĐÃ PUSH — kho báo cáo công khai **Baocaoerptanphat** · commit **0e97979** · tệp `KHOI-PHUC-MAY-VAN-HANH-VA-LICH-SU-20261123.md` (kèm cập nhật trang bìa). Kho riêng: đã đẩy (mã commit kho riêng chỉ ghi ở bản nội bộ — cổng an toàn công khai cấm lộ). Dòng này điền SAU khi đẩy xong — không ghi ĐÃ PUSH khi chưa có mã thật (§G5).
 
 6. CÒN SÓT / CHƯA LÀM
    - DEBT-200 (a): chưa khôi phục được các tệp lịch sử đã bị xoá — hai lệnh kiểm bản sao

@@ -7,13 +7,13 @@
  "upstream": [
   {
    "role": "AUDIT-004 report",
-   "commit": "bdde7f2f573b2e1df3117bf326b375128a0c7861",
+   "commit": "34c8a0515b89d0e175b16416c0953ad749b8093a",
    "json_sha256": "65663abb759aa606c935dbbec97375d1bd7dcda9ed4a3c9016be5ad188d000d6",
    "verified": true
   },
   {
    "role": "AUDIT-002 catalog",
-   "commit": "850a8943811d72300a377dfee8e5a7b839ae896f",
+   "commit": "a81b7ac95faa4efb8ad5e69255ba6640cbf8e030",
    "json_sha256": "4867cbff3608490a324bb6d8eb862b21db3753204c64aa4b67f5618a6ed19a39",
    "verified": true
   }

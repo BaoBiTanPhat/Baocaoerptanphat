@@ -8,14 +8,14 @@
   {
    "role": "catalog report AUDIT-002",
    "file": "SKILL-CATALOG-ERP-20260904.json",
-   "commit": "850a8943811d72300a377dfee8e5a7b839ae896f",
+   "commit": "a81b7ac95faa4efb8ad5e69255ba6640cbf8e030",
    "checksum_sha256": "4867cbff3608490a324bb6d8eb862b21db3753204c64aa4b67f5618a6ed19a39",
    "checksum_verified_from_git_bytes": true
   },
   {
    "role": "prior trigger audit AUDIT-001",
    "file": "AUDIT-KHA-NANG-KICH-HOAT-KY-NANG-20260903.md",
-   "commit": "6f05fec9c04160ca64a57619482be7d89fe6ca5e"
+   "commit": "3cf88659ae1717fa5679601bcadebb4e1470bbd1"
   }
  ],
  "private_source_checkpoint": "REDACTED_PUBLIC_SAFETY",

@@ -137,7 +137,7 @@ Nguyên văn: *«dự án sử dụng nhiều công cụ antigravity, cursos, vs
    [x] ĐÃ GHI — mục #262
 
 5. PUSH BÁO CÁO CÔNG KHAI
-   [x] ĐÃ PUSH — kho Baocaoerptanphat · commit d255bee · file
+   [x] ĐÃ PUSH — kho Baocaoerptanphat · commit 6df205c · file
        SIET-LUAT-MOT-NGUON-DA-CONG-CU-20261220.md
        Kho riêng: đã đẩy (mã commit kho riêng chỉ ghi ở bản nội bộ — cổng an toàn công khai cấm lộ).
 

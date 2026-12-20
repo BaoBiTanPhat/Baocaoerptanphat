@@ -1,5 +1,7 @@
 # 📜 SNAPSHOT TÀI LIỆU QUẢN TRỊ (GOVERNANCE) — 20/08/2026
 
+> 🔤 **ĐỔI TÊN 20/12/2026:** tệp `CLAUDE.md` trong thư mục này nay là **`CLAUDE.md.anh-chup.txt`** — nội dung **không đổi một byte**. Lý do: một số công cụ AI tự nạp tệp tên `CLAUDE.md` ở thư mục con như *luật đang hiệu lực*; đây chỉ là **ảnh chụp lịch sử**. Mọi chỗ bên dưới nhắc `CLAUDE.md` là nói tới tệp này.
+
 > 🕰️ **BẢN CHỤP LỊCH SỬ — DOC 2.4. ĐÃ CÓ BẢN MỚI HƠN.**
 >
 > Bộ luật trong kho riêng tư đã được mở rộng lên **Doc 2.7** trong **Pha B ngày 23/08/2026**

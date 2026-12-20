@@ -1,5 +1,7 @@
 # 📜 SNAPSHOT TÀI LIỆU QUẢN TRỊ (GOVERNANCE) — 19/08/2026
 
+> 🔤 **ĐỔI TÊN 20/12/2026:** tệp `CLAUDE.md` trong thư mục này nay là **`CLAUDE.md.anh-chup.txt`** — nội dung **không đổi một byte**. Lý do: một số công cụ AI tự nạp tệp tên `CLAUDE.md` ở thư mục con như *luật đang hiệu lực*; đây chỉ là **ảnh chụp lịch sử**. Mọi chỗ bên dưới nhắc `CLAUDE.md` là nói tới tệp này.
+
 > ⬆️ **ĐÃ CÓ BẢN MỚI HƠN: [`LUAT-QUAN-TRI-20260820/`](../LUAT-QUAN-TRI-20260820/) (Doc 2.4).**
 > Bản 20/08 bổ sung `skills.yml` và vá lỗ hổng §L2 (luật bắt tra danh mục skill nhưng danh mục không tồn tại).
 > Bản 19/08 dưới đây **giữ nguyên làm lịch sử**, KHÔNG xoá (`GOV-EDIT-PRESERVE-001`) — nhưng **KHÔNG còn là bản mới nhất**.

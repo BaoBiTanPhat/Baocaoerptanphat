@@ -51,7 +51,7 @@ phương án trên báo giá đã duyệt thì **vẫn bị chặn**, đúng thi
 
 | | Giá trị |
 |---|---|
-| Kho | `BaoBiTanPhat/erptanphat` · nhánh `main` |
+| Kho | kho mã nguồn riêng tư (tên kho không công khai) · nhánh `main` |
 | Phiên bản | **`V1.00.371`** *(số chưa từng dùng — đã tra toàn bộ lịch sử: 346→370 đều đã dùng)* |
 | Mã nguồn ứng viên | **`«mã nguồn ứng viên — ghi ở kho riêng»`** |
 | Mã nguồn dựng bộ bản in | **cùng một mã** — xem chứng minh ở mục ⑥ |

@@ -479,7 +479,7 @@ Owner cho vai trò riêng đều cần biết chủ sở hữu.
    deployed SHA   : <mã-nguồn-riêng> (nội dung mã đang chạy trên máy vận hành)
    artifact       : <mã-nguồn-riêng>
    VPS Git HEAD   : <mã-nguồn-riêng> (cũ — bản kê tự khai điều này)
-   public report  : kho Baocaoerptanphat · commit 7699432 · tệp
+   public report  : kho Baocaoerptanphat · commit 864fa02 · tệp
                     M0-HYGIENE-TO-M3-20260827.md + DECISION-PACK-M0-D3-...md
    rollback anchor: CSDL `<thư-mục-sao-lưu-máy-vận-hành>/<tên-tệp>` ·
                     thư mục chạy `<thư-mục-sao-lưu-máy-vận-hành>/<tên-tệp>` ·

@@ -3,6 +3,10 @@
 > **Repo công khai** để Notion và các công cụ AI có thể đọc, hỗ trợ Owner quản lý dự án ERP Tân Phát.
 >
 > ⚠️ **CHỈ chứa báo cáo** — KHÔNG chứa source code, schema, credentials, hay dữ liệu nhạy cảm.
+>
+> 📋 **BẢNG KIỂM SOÁT CÔNG KHAI:** [`BANG-KIEM-SOAT-CONG-KHAI.md`](BANG-KIEM-SOAT-CONG-KHAI.md) — mọi tệp đang công khai đã được quét an toàn chưa (mật khẩu · khoá · API · dữ liệu cá nhân · hạ tầng), và báo cáo nội bộ nào **chưa** công khai, vì sao. Tệp sinh tự động, cổng an toàn đỏ khi bảng lệch.
+>
+> 🔁 **20/12/2026 — LỊCH SỬ KHO NÀY ĐÃ ĐƯỢC VIẾT LẠI** để gỡ thông tin nhạy cảm còn sót trong các commit cũ (quyết định Owner). **Mọi mã commit trước ngày này đã đổi**; chỗ nào trong báo cáo trích mã commit đều đã cập nhật sang mã mới. Ai đang giữ bản sao cũ của kho này: **xoá và tải lại** (`git clone`), **không** đẩy bản cũ lên lại.
 
 ---
 
@@ -1666,12 +1670,13 @@ trúc dữ liệu, không đổi dữ liệu thật, không đổi phân quyền
 | **[CHANGELOG-ARCHIVE.md](CHANGELOG-ARCHIVE.md)** | Changelog archive V0.99 → V0.00 (cũ hơn) |
 | **[MODULE-PROGRESS.md](MODULE-PROGRESS.md)** | Tiến độ chi tiết từng module + chức năng |
 | **[GOVERNANCE-LOG.md](GOVERNANCE-LOG.md)** | Lịch sử governance, skills, architecture decisions |
+| **[BANG-KIEM-SOAT-CONG-KHAI.md](BANG-KIEM-SOAT-CONG-KHAI.md)** | Bảng kiểm soát công khai — tệp nào đã quét an toàn, báo cáo nội bộ nào chưa công khai (sinh tự động, 20/12/2026) |
 
 ---
 
 ## 🔗 Liên Kết
 
-- **Main repo (private):** `BaoBiTanPhat/erptanphat`
+- **Main repo (private):** kho mã nguồn riêng tư của tổ chức — tên kho không công khai (gỡ 20/12/2026)
 - **Báo cáo này (public):** [`BaoBiTanPhat/Baocaoerptanphat`](https://github.com/BaoBiTanPhat/Baocaoerptanphat)
 - ℹ️ *Chủ kho đã đổi 06/09/2026: tài khoản cá nhân `irissnss` → tổ chức `BaoBiTanPhat`.*
 - **Notion workspace:** tài liệu quản trị nội bộ

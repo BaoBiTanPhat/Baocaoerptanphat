@@ -304,7 +304,7 @@ trên máy thật vì không tạo thêm tài khoản).
 
 5. PUSH BÁO CÁO CÔNG KHAI
    [x] ĐÃ PUSH — kho báo cáo công khai irissnss/Baocaoerptanphat
-       commit 328476b · nhánh main
+       commit 2e99ff5 · nhánh main
        file: M0-CONVERGENCE-RELEASE-LIVE-20260827.md
              M0-CONVERGENCE-INVENTORY-20260827.md
        (Mã nguồn: kho <kho-riêng> commit <mã-nguồn-riêng> — cũng là mã đã

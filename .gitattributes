@@ -1,0 +1,5 @@
+# Anh chup luat lich su (20/12/2026): giu NGUYEN TUNG BYTE tren moi may
+*.anh-chup.txt -text
+# Tep co dau bam di kem (.json + .sha256) va trang in: giu NGUYEN TUNG BYTE, khong doi xuong dong
+*.json -text
+*.sha256 -text

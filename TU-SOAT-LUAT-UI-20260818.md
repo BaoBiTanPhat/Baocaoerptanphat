@@ -13,7 +13,7 @@ Ba dữ kiện được giao là điểm xuất phát, nhưng bằng chứng cho
 
 | Dữ kiện | Giao | Thực tế đo được | Bằng chứng |
 |---|---|---|---|
-| **DK-2** | Kho báo cáo công khai **KHÔNG CÓ** mục nào về phiên UI | **SAI.** Có **11 mục** (V1.00.339 → V1.00.349) | `Baocaoerptanphat/GOVERNANCE-LOG.md:89–199`; commit `<mã-nguồn-riêng>`, `<mã-nguồn-riêng>`, `<mã-nguồn-riêng>`, `<mã-nguồn-riêng>`, `<mã-nguồn-riêng>`, `<mã-nguồn-riêng>`, `<mã-nguồn-riêng>`, `<mã-nguồn-riêng>`, `<mã-nguồn-riêng>`, `0681150`, `<mã-nguồn-riêng>` |
+| **DK-2** | Kho báo cáo công khai **KHÔNG CÓ** mục nào về phiên UI | **SAI.** Có **11 mục** (V1.00.339 → V1.00.349) | `Baocaoerptanphat/GOVERNANCE-LOG.md:89–199`; commit `<mã-nguồn-riêng>`, `<mã-nguồn-riêng>`, `<mã-nguồn-riêng>`, `<mã-nguồn-riêng>`, `<mã-nguồn-riêng>`, `<mã-nguồn-riêng>`, `<mã-nguồn-riêng>`, `<mã-nguồn-riêng>`, `<mã-nguồn-riêng>`, `50e2ed7`, `<mã-nguồn-riêng>` |
 | **DK-5** | Công cụ lái trình duyệt **CHƯA ĐƯỢC CÀI** | **SAI.** `playwright-core@^1.61.1` đã cài; script chụp ảnh trong `scripts/` chạy được, đã sinh 72 ảnh | `package.json:153`; `node_modules/playwright-core`; `docs/anh-kiem-thu/` (72 file) |
 | **DK-8** | 4–5 lượt làm lại | **THIẾU.** **12 gói việc UI** (OIL #65, #67–#77), **9 lượt Owner bác liên tiếp** trên riêng trang giao hàng | `docs/OWNER-REQUEST-LEDGER.md:247–279`; git `<mã-nguồn-riêng>`→`<mã-nguồn-riêng>` |
 
