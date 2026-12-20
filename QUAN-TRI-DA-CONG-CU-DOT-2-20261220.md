@@ -91,7 +91,7 @@
    [x] ĐÃ GHI — mục #263 · #264 · #265 · #266 · #267 · #268 · #269 (và #229 gắn SUPERSEDED bởi #267)
 
 5. PUSH BÁO CÁO CÔNG KHAI
-   [x] ĐÃ PUSH — kho Baocaoerptanphat · commit (điền sau khi đẩy) · file QUAN-TRI-DA-CONG-CU-DOT-2-20261220.md
+   [x] ĐÃ PUSH — kho Baocaoerptanphat · commit cd362f3 · file QUAN-TRI-DA-CONG-CU-DOT-2-20261220.md
 
 6. CÒN SÓT / CHƯA LÀM
    - Gom 3 thư mục sao lưu ngoài gốc về backups/ (DEBT-205) — chờ duyệt
