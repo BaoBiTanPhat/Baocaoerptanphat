@@ -1,87 +1,80 @@
-# BỘ DUYỆT THÂN BẢNG BẢN IN BÁO GIÁ — 20/12/2026 (làm lại theo ý Anh)
+# BỘ DUYỆT BẢN IN BÁO GIÁ — LƯỢT 2 — 20/12/2026
 
-> **Để làm gì:** Anh xem ảnh rồi duyệt **thân bảng mới**. Duyệt xong mới đưa lên máy vận hành và làm tiếp mẫu in Đơn Hàng.
-> **Vì sao làm lại:** Ngày 20/12, Anh bác thân bảng bộ 11/09 (Sổ Owner `#274`, lần thứ nhất). Anh chấm đầu trang và chân trang là «ổn».
-> **Bộ dựng:** `npx tsx scripts/dung-ban-xem-thu-bao-gia.mjs --dot=ban-in-bao-gia-20261220`. Bộ dựng gọi **đúng hàm** mà ứng dụng dùng khi in thật (`generateBaoGiaPrintHtml`), không chép lại.
-> **Trạng thái:** đã sửa trên máy phát triển, **CHƯA** đưa lên máy vận hành. Bộ 11/09 ở thư mục `ban-in-bao-gia-20260911/` giữ nguyên để Anh so.
+> **Để làm gì:** Anh xem ảnh và duyệt bản in mới. Duyệt xong mới đưa lên máy vận hành và làm tiếp mẫu in Đơn Hàng.
+> **Đây là lượt 2** của cùng một yêu cầu (Sổ Owner `#274`). Lượt 1 Anh khen **bố cục thân bảng**, rồi góp ý 5 điểm (Sổ `#277`–`#281`).
+> **Cách dựng:** `npx tsx scripts/dung-ban-xem-thu-bao-gia.mjs --dot=ban-in-bao-gia-20261220`. Lệnh này gọi **đúng hàm** ứng dụng dùng khi in thật (`generateBaoGiaPrintHtml`), không chép lại.
+> **Trạng thái:** đã sửa trên máy phát triển, **CHƯA** đưa lên máy vận hành. Bộ 11/09 vẫn giữ ở `ban-in-bao-gia-20260911/` để Anh so.
 
 ---
 
-## Anh dặn gì — bản mới làm thế nào
-
-> *«phần nội dung tiêu đề san phẩm 1 quy cách chung 1 ô gộp với option số lượng phía sau từng ô tương ứng với ô đơn giá và giá tiền ô đơn vị tính»*
+## Anh góp ý gì — bản mới làm thế nào
 
 | Anh dặn | Bản mới |
 |---|---|
-| Tên sản phẩm + **một quy cách chung** trong **một ô gộp** | Cột «Tên Sản Phẩm / Quy Cách» gộp dọc theo số mức số lượng. Tên in đậm, dưới tên là dòng «Quy cách: …» |
-| **Các mức số lượng** nằm phía sau ô gộp | Mỗi mức số lượng một dòng riêng, nằm bên phải ô gộp |
-| Mỗi dòng có ô **ĐVT · Đơn giá · Thành tiền** | Mỗi dòng đủ 4 ô: ĐVT · Số Lượng · Đơn Giá · Thành Tiền, thẳng cột |
-| Đầu trang, chân trang giữ nguyên | **Không đổi một chi tiết nào**: logo, công ty, khối khách, tổng tiền, ghi chú, khối ký, chân trang |
-
-Cột hẹp «Chọn» ở cuối mỗi dòng vẫn giữ, vì chân báo giá có câu mời khách đánh dấu phương án rồi ký.
+| *«Cột chọn thay bằng ghi chú hợp lý hơn… chọn stick như thế chưa đúng»* | Bỏ hẳn khái niệm «chọn»: **không** còn cột Chọn, ô đánh dấu, dòng tô «đã chọn», hay câu mời đánh dấu. Cột cuối nay là **«Ghi Chú»**, in ghi chú của từng mức số lượng. Ghi chú chung của sản phẩm in trong ô tên sản phẩm. Phụ đề ô ký khách đổi thành «Đại diện khách hàng». |
+| *«Dòng tiêu đề radian cam đậm hơn nữa»* | Hàng tiêu đề bảng là **dải cam chuyển sắc ĐẬM**, đi từ cam cháy `#C2410C` sang cam `#F97316`. Tệp PDF vẫn nhẹ: bản 20 dòng nặng **292 KB** (dải chuyển sắc kiểu cũ làm phình lên 1.339 KB). |
+| *«phân tách giữa các dòng trắng và cam nhạt như thế dễ đọc rồi»* | Giữ **sọc trắng xen cam nhạt**: dòng 2, 4… của mỗi sản phẩm tô cam nhạt. In trắng đen vẫn thấy sọc: xem ảnh **số 6**. |
+| *«logo cty sử dụng hình ảnh gốc được cung cấp để sắc nét hơn»* | Logo đầu trang là **logo ngang gốc** (3362×1119 điểm ảnh, cùng họ logo hợp đồng mẫu). Ảnh xem trước chụp nét gấp đôi. |
+| *«một logo cty mờ toàn trang in giống như hợp đồng mẫu»* | **Hình túi mờ giữa mọi trang**, lấy đúng ảnh trong **bộ biểu mẫu Tân Phát 2.0** (`BM-KD-08` hợp đồng và `BM-KD-01` báo giá, bản màu). Hình nằm **dưới** chữ nên không che chữ nào. |
 
 ---
 
 ## Mở cái nào trước
 
-**Xem nhanh:** mở tệp `.png` (ảnh liền một khổ, chụp ở chế độ in). **Xem đúng như in ra giấy, có chỗ ngắt trang:** mở tệp `.pdf` (A4, lề 1,5 cm).
+**Xem nhanh:** mở tệp `.png` (ảnh liền một khổ, chụp ở chế độ in).
+**Xem đúng như in ra giấy, có chỗ ngắt trang:** mở tệp `.pdf` (A4, lề 1,5 cm).
 
 | # | Bản | Ảnh | PDF | Số trang | Cỡ PDF |
 |---|---|---|---|---|---|
-| 1 | **1 dòng** — báo giá ngắn nhất | [ảnh](01-minh-hoa-01-dong.png) | [PDF](01-minh-hoa-01-dong.pdf) | 1 | 259 KB |
-| 2 | **5 dòng** — cỡ hay gặp, **xem bản này trước** | [ảnh](02-minh-hoa-05-dong.png) | [PDF](02-minh-hoa-05-dong.pdf) | 2 | 266 KB |
-| 3 | **20 dòng** — soi chỗ ngắt trang | [ảnh](03-minh-hoa-20-dong.png) | [PDF](03-minh-hoa-20-dong.pdf) | 3 | 282 KB |
-| 4 | **30 dòng** — báo giá dài | [ảnh](04-minh-hoa-30-dong.png) | [PDF](04-minh-hoa-30-dong.pdf) | 4 | 292 KB |
-| 5 | **Bản NHÁP** — có dấu chống gửi nhầm | [ảnh](05-minh-hoa-ban-nhap-co-dau-chim.png) | [PDF](05-minh-hoa-ban-nhap-co-dau-chim.pdf) | 2 | 279 KB |
+| 1 | **1 dòng**: báo giá ngắn nhất | [ảnh](01-minh-hoa-01-dong.png) | [PDF](01-minh-hoa-01-dong.pdf) | 1 | 273 KB |
+| 2 | **5 dòng**: cỡ hay gặp, **xem bản này trước** | [ảnh](02-minh-hoa-05-dong.png) | [PDF](02-minh-hoa-05-dong.pdf) | 2 | 280 KB |
+| 3 | **20 dòng**: soi chỗ ngắt trang | [ảnh](03-minh-hoa-20-dong.png) | [PDF](03-minh-hoa-20-dong.pdf) | 3 | 292 KB |
+| 4 | **30 dòng**: báo giá dài | [ảnh](04-minh-hoa-30-dong.png) | [PDF](04-minh-hoa-30-dong.pdf) | 4 | 297 KB |
+| 5 | **Bản NHÁP**: có dấu chống gửi nhầm | [ảnh](05-minh-hoa-ban-nhap-co-dau-chim.png) | [PDF](05-minh-hoa-ban-nhap-co-dau-chim.pdf) | 2 | 293 KB |
+| 6 | **Xem khi in trắng đen**: bản 5 dòng chuyển sang thang xám | [ảnh](06-xem-in-trang-den-05-dong.png) | — | — | — |
 
-> ⚠️ **Năm bản này dùng DỮ LIỆU BỊA, có dán nhãn** (dải vàng *«DỮ LIỆU MINH HOẠ — KHÔNG PHẢI BÁO GIÁ THẬT»*). Dữ liệu bịa nay **giống hình dạng dữ liệu thật**:
-> - mỗi sản phẩm có 1 đến 4 mức số lượng (1.000 · 2.000 · 5.000 · 10.000);
-> - có sản phẩm chưa nhập quy cách;
-> - có quy cách chép lại tên sản phẩm ở đầu;
-> - dòng cuối là một tên **rất dài** (106 ký tự).
+> ⚠️ **Năm bản này dùng DỮ LIỆU BỊA, có dán nhãn** (dải vàng *«DỮ LIỆU MINH HOẠ — KHÔNG PHẢI BÁO GIÁ THẬT»*).
+> - Dữ liệu bịa giống hình dạng dữ liệu thật: 1 đến 4 mức số lượng mỗi sản phẩm, có sản phẩm chưa nhập quy cách, dòng cuối là một tên rất dài.
+> - Ghi chú trong cột Ghi Chú («Giao làm 2 đợt», «Giá tốt nhất / Đặt cọc 30%», «Mẫu duyệt màu trước khi in hàng loạt») cũng là **câu chữ bịa**. Lý do: trong dữ liệu hiện có, chưa sản phẩm và mức số lượng nào nhập ghi chú.
 >
-> Bản dựng từ **dữ liệu thật** chứa tên và điện thoại khách nên **không** để ở đây. Bản đó chỉ nằm ở thư mục nội bộ trên máy phát triển, git bỏ qua.
+> Bản dựng từ **dữ liệu thật** nằm ở `docs/anh-kiem-thu/ban-in-bao-gia-20261220/` (git bỏ qua). Bản đó vừa **1 trang**.
 
 ---
 
-## Số trang khi in đúng chế độ in — so với bộ 11/09
+## Agent tự soát từng trang PDF trước khi trình (Sổ `#276`)
 
-| Bản | 11/09 | 20/12 | Ghi chú |
-|---|---|---|---|
-| 1 dòng | 1 | 1 | |
-| 5 dòng | 2 | 2 | Trang 2 chỉ còn khối ký: quy tắc «không cắt đôi khối ký» làm đúng việc |
-| 20 dòng | 4 | **3** | Bộ mới có NHIỀU dòng giá hơn: trung bình 2,6 mức/sản phẩm so với 2 phương án trước đây |
-| 30 dòng | 6 | **4** | |
-| Bản nháp | 2 | 2 | |
+Agent xem ảnh liền khổ, rồi **xem từng trang PDF** ở cả bản màu lẫn bản xám. Lượt này tìm ra **4 lỗi mà ảnh chụp màn hình không lộ**, đã sửa cả 4:
+
+1. **Hình túi mờ che mất chữ giữa trang.** Bản nháp đầu đặt hình đè lên chữ với chế độ hoà trộn: ảnh chụp trông đẹp, nhưng khi xuất PDF, Chrome bỏ chế độ đó nên nền trắng của hình che chữ. Nay hình nằm dưới chữ, và màu sọc trong suốt để hình hiện qua.
+2. **Tên công ty và địa chỉ nhà máy bị xuống dòng**, vì logo ngang rộng hơn logo cũ. Nay ô «Mẫu số» nằm ở góc phải trên, khối chữ dùng hết bề ngang: tên công ty 1 dòng, địa chỉ 4 dòng, như lượt 1.
+3. **Bảng tổng tiền bị cắt đôi**: dòng «TỔNG CỘNG» rơi một mình sang trang sau. Nay bảng tổng luôn nằm trọn trên một trang.
+4. **Dòng chân trang rơi một mình sang trang mới**, tốn một tờ giấy chỉ để in một dòng. Lỗi này có từ bộ 11/09. Nay khối ký và chân trang luôn đi cùng nhau.
+
+Kèm theo, Agent sửa một lỗi có từ 11/09: chữ chéo «BẢN NHÁP — KHÔNG GỬI KHÁCH» bị cụt mép trái, đọc thành «ẢN NHÁP». Nay đọc đủ cả cụm.
 
 ---
 
-## Agent đã tự xem bằng hình trước khi trình (Sổ `#276`)
+## Một câu cần Anh quyết
 
-Agent mở và xem từng ảnh: ảnh liền khổ bản 5 dòng; **ảnh từng trang PDF** của bản 5, 20, 30 dòng, bản nháp, bản 1 dòng; và bản dữ liệu thật (chỉ xem trên máy nội bộ). Agent cũng đặt ảnh mới cạnh ảnh 11/09.
+Khối tổng tiền vẫn ghi **«Tổng tiền hàng (phương án đã chọn)»** và cộng theo mức số lượng đang đánh dấu trong hệ thống. Trên giấy đã bỏ khái niệm «chọn», nên khi một sản phẩm có nhiều mức số lượng, dòng này dễ làm khách hiểu nhầm. Bỏ hay đổi dòng này là quyết định kinh doanh, nên em chưa tự đổi.
 
-Trong lúc xem, Agent tìm ra và sửa **3 chỗ** mà bài kiểm tự động không bắt được:
-
-1. **Tiêu đề cột không lặp lại ở trang 2, 3.** Nguyên nhân: công cụ dựng bản xem thử ép chế độ «màn hình». Lỗi này có từ bộ 11/09: cả 5 tệp PDF minh hoạ 11/09 đều lọt nút «In Báo Giá». Đã sửa công cụ. Nay tiêu đề lặp lại ở 3/3 trang (20 dòng) và 4/4 trang (30 dòng). Lệnh in thật trong ứng dụng **không** bị lỗi này, vì trình duyệt luôn in ở chế độ in.
-2. **Chữ «CHỌN» chạm sát viền phải.** Đã nới cột Chọn 6% → 7% (lấy 1% từ cột tên).
-3. **Ô gộp tên sản phẩm che mất dấu chìm «BẢN NHÁP».** Đã bỏ nền trắng của ô gộp.
-
-## Một điểm CỐ Ý lệch chuẩn — cần Anh gật
-
-Chuẩn giao diện **màn hình** (§2) tô hàng tiêu đề bảng bằng **dải màu cam chuyển sắc**. Bản in này dùng **màu cam đặc** `#F97316`. Lý do đo được trên bản 20 dòng: khi xuất PDF, Chrome biến dải chuyển sắc thành **ảnh chụp cho từng ô**, làm tệp phình từ **283 KB lên 1.420 KB**. Gửi báo giá qua Zalo hay email thì tệp nhẹ quan trọng hơn; trên giấy hai cách gần như không phân biệt được. Anh muốn dải chuyển sắc thì em đổi lại được trong một dòng.
+---
 
 ## Ghi nhận — có sẵn từ trước, ngoài phạm vi lần này
 
-- Chữ dấu chìm «BẢN NHÁP — KHÔNG GỬI KHÁCH» bị cụt ở hai mép giấy. Ảnh 11/09 cũng cụt y hệt.
-- Tên khách rất dài làm «Mã KH» xuống dòng trong bản PDF (khối khách — Anh đã chấm «ổn», không đụng).
-- Ký hiệu tiền in `₫` thay vì `đ` như chuẩn §17.2 (có từ trước).
+- Tên khách rất dài làm ô «Mã KH» xuống dòng. Đây là khối khách, Anh đã chấm «ổn» nên em không đụng.
+- Ký hiệu tiền in `₫`, trong khi chuẩn §17.2 dùng `đ` (có từ trước).
 
 ---
 
 ## Bài kiểm tự động
 
-`npm run test:ban-in-bao-gia` — **77/77 đạt**: 60 điều kiện cũ còn nguyên, cộng 17 điều kiện mới nhóm `[15]` cho thân bảng mới.
+`npm run test:ban-in-bao-gia`: **98/98 đạt**.
 
-**Kiểm ngược:** chạy chính bài kiểm mới lên mã 11/09 thì **12 điều kiện `[15]` báo đỏ**, đúng những chỗ Anh bác. Như vậy bài kiểm bắt được bố cục sai thật, không đạt suông.
+**Kiểm ngược:** cho bài kiểm chạy trên mã cũ để chắc nó bắt được lỗi thật, không đạt suông.
+- Chạy trên mã lượt 1: **19 điều kiện báo đỏ**, đúng những điểm Anh góp ý.
+- Chạy trên bản nháp lượt 2 (trước 4 sửa ở trên): **5 điều kiện báo đỏ**.
 
-Bảng tiêu chí nghiệm thu: `UI-CHECKLIST-ban-in-bao-gia-20261220.md` (ở kho riêng).
+Bảng tiêu chí nghiệm thu: `docs/reports/UI-CHECKLIST-ban-in-bao-gia-20261220.md` (lượt 2 đạt 10/10).
+
+**Bộ lượt 1:** bản README lượt 1 (các bảng, số trang, lý do dùng màu cam đặc…) tra lịch sử git của chính tệp này. Lượt 1 dùng màu cam đặc vì dải chuyển sắc làm PDF phình to. Lượt 2 vẫn có dải chuyển sắc mà PDF vẫn nhẹ, nhờ vẽ dải màu bằng ảnh SVG.
