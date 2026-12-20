@@ -127,7 +127,7 @@ Gom thư mục sao lưu ngoài gốc · xoá 3 thư mục rỗng · chọn một
    [x] ĐÃ GHI — mục #270 · #271 · #272
 
 5. PUSH BÁO CÁO CÔNG KHAI
-   [x] ĐÃ PUSH — kho Baocaoerptanphat · file SAN-SANG-CODE-ERP-20261220.md (mã commit ở kho riêng, mục 5 bản đầy đủ)
+   [x] ĐÃ PUSH — kho Baocaoerptanphat · commit d5d1277 · file SAN-SANG-CODE-ERP-20261220.md
 
 6. CÒN SÓT / CHƯA LÀM
    - Các việc trên máy vận hành — gộp lần triển khai kế tiếp

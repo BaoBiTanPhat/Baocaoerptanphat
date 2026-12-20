@@ -129,7 +129,7 @@ Khi xuất PDF, Chrome biến dải chuyển sắc thành **ảnh cho từng ô*
    [x] ĐÃ GHI — mục #273 · #274 · #275 · #276
 
 5. PUSH BÁO CÁO CÔNG KHAI
-   [x] ĐÃ PUSH — kho Baocaoerptanphat · file BAN-IN-BAO-GIA-THAN-BANG-20261220.md (mã commit ở kho riêng, mục 5 bản đầy đủ)
+   [x] ĐÃ PUSH — kho Baocaoerptanphat · commit 1a72263 · file BAN-IN-BAO-GIA-THAN-BANG-20261220.md
 
 6. CÒN SÓT / CHƯA LÀM
    - Bố cục mới chưa được Owner duyệt ⇒ chưa triển khai máy vận hành
