@@ -57,7 +57,7 @@ Nguyên nhân: **Docker Desktop không chạy** ⇒ không có CSDL.
 
 **Nguyên nhân gốc:** bước `pm2 startup` — đăng ký dịch vụ để ứng dụng tự bật lại sau khi máy chủ khởi động lại — **chưa bao giờ được cài** từ đầu. Máy chủ reboot ngày 08/11, ứng dụng nằm im, web chết **15 ngày** mà không có gì báo.
 
-**Không mất gì:** mã nguồn, bản dựng `.standalone-run/` (07/09) và danh sách tiến trình đã lưu `<thư-mục-máy-vận-hành>` đều còn nguyên ⇒ **không cần build lại, không cần di trú, không đụng CSDL**.
+**Không mất gì:** mã nguồn, bản dựng `.standalone-run/` (07/09) và danh sách tiến trình PM2 đã lưu đều còn nguyên ⇒ **không cần build lại, không cần di trú, không đụng CSDL**.
 
 ### Cách xử lý và cổng duyệt
 
@@ -76,7 +76,7 @@ pm2 resurrect  →  pm2 save  →  pm2 startup systemd
 | `pm2 list` | `tanphat-erp` **online**, **0** lần tự khởi động lại |
 | Cổng 3000 | **LISTEN** (next-server) |
 | `systemctl is-enabled pm2-root` | **enabled** — đã tạo symlink vào `multi-user.target.wants` |
-| `<thư-mục-máy-vận-hành>` | lưu lại **23/11 14:04**, có chứa `tanphat-erp` ⇒ **lần sau reboot web tự lên** |
+| Danh sách tiến trình PM2 đã lưu | lưu lại **23/11 14:04**, có chứa `tanphat-erp` ⇒ **lần sau reboot web tự lên** |
 | Ngoài internet — `/auth/login` | **200** |
 | Ngoài internet — `/` · `/m1/san-pham` · `/m1/khach-hang` · `/m5/kho-thanh-pham` | **307** về đăng nhập (đúng với phiên chưa đăng nhập; **không còn 404/502**) |
 
@@ -114,7 +114,7 @@ pm2 resurrect  →  pm2 save  →  pm2 startup systemd
 3. BẰNG CHỨNG
    ensure-db.ps1 + npm run go → CSDL 3308 UP (101 bảng) · App 3000 UP → RUNTIME_PROVEN
    ssh ... uptime/pm2/ss/systemctl → reboot 08/11 01:23 · PM2 rỗng · cổng 3000 trống → RUNTIME_PROVEN
-   sau xử lý: pm2 list online · 3000 LISTEN · pm2-root enabled · dump<thư-mục-máy-vận-hành> 23/11 14:04 → RUNTIME_PROVEN
+   sau xử lý: pm2 list online · 3000 LISTEN · pm2-root enabled · danh sách PM2 lưu lại 23/11 14:04 → RUNTIME_PROVEN
    curl ngoài internet: /auth/login 200 · 4 tuyến = 307 về đăng nhập → RUNTIME_PROVEN
    .last-cleanup = 2026-11-23T04:17:35Z · settings.json thiếu cleanupPeriodDays → FILE_PROVEN
    npm run test:secret-scan → PASS (0 vi phạm) · npm run test:pii-scan → PASS (0 vi phạm)
@@ -123,7 +123,7 @@ pm2 resurrect  →  pm2 save  →  pm2 startup systemd
    [x] ĐÃ GHI — mục #258 · #259 · #260 · #261
 
 5. PUSH BÁO CÁO CÔNG KHAI
-   [x] ĐÃ PUSH — kho báo cáo công khai **Baocaoerptanphat** · commit **566a9d3** · tệp `KHOI-PHUC-MAY-VAN-HANH-VA-LICH-SU-20261123.md` (kèm cập nhật trang bìa). Kho riêng: commit **<mã-nguồn-riêng>** (sổ Owner + sổ nợ + bản báo cáo). Dòng này điền SAU khi đẩy xong — không ghi ĐÃ PUSH khi chưa có mã thật (§G5).
+   [x] ĐÃ PUSH — kho báo cáo công khai **Baocaoerptanphat** · commit **566a9d3** · tệp `KHOI-PHUC-MAY-VAN-HANH-VA-LICH-SU-20261123.md` (kèm cập nhật trang bìa). Kho riêng: đã đẩy (mã commit kho riêng chỉ ghi ở bản nội bộ — cổng an toàn công khai cấm lộ). Dòng này điền SAU khi đẩy xong — không ghi ĐÃ PUSH khi chưa có mã thật (§G5).
 
 6. CÒN SÓT / CHƯA LÀM
    - DEBT-200 (a): chưa khôi phục được các tệp lịch sử đã bị xoá — hai lệnh kiểm bản sao
