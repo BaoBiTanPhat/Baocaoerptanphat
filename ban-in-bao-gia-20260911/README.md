@@ -1,5 +1,8 @@
 # BỘ DUYỆT BỐ CỤC BẢN IN BÁO GIÁ — 11/09/2026
 
+> ⛔ **THÊM 20/12/2026 — BỘ NÀY ĐÃ BỊ OWNER BÁC THÂN BẢNG.** Bộ thay thế: `ban-in-bao-gia-20261220/`. Bộ này giữ nguyên làm lịch sử, không xoá dòng nào.
+> ⚠️ **Đính chính dòng ✅ «Không có nút bấm… lọt vào bản in» bên dưới:** đúng với **ảnh PNG**, nhưng **SAI với 5/5 tệp PDF minh hoạ** (đo bằng đọc chữ PDF ngày 20/12). Nguyên nhân: công cụ dựng ép chế độ màn hình từ tệp thứ hai trở đi. Lệnh in thật trong ứng dụng không bị. Công cụ đã sửa. Cũng vì lỗi đó, dòng «Đầu bảng lặp lại khi sang trang» **chưa từng được kiểm** trên PDF in đúng chế độ.
+> 🔒 **THÊM 20/12/2026 — ĐÃ THAY «NV phụ trách» VÀ «Người liên hệ» TRONG 5 BẢN MINH HOẠ** bằng giá trị chắc chắn bịa: «Nhân Viên Minh Hoạ» và «Chị Minh Hoạ - 0000 000 001». PDF và PNG được dựng lại **đúng quy trình cũ** để giữ nguyên bằng chứng: đối chiếu xong thì số trang giống nhau, nút bấm vẫn lọt PDF như cũ, và chữ chỉ khác đúng ba giá trị đã thay. Ảnh PNG có lệch rất nhỏ ở nét chữ vì trình duyệt đã lên phiên bản mới.
 > **Để làm gì:** Owner nhìn trực tiếp rồi chốt bố cục, trước khi khoá bản phát hành.
 > **Sinh từ:** mã nguồn của **bản phát hành ứng viên** (mã ghi ở kho riêng) · phiên bản `V1.00.371`
 > **Dựng lại lúc:** 11/09/2026, ngay sau khi chốt bản phát hành — bộ cũ (dựng ở bản trước,

@@ -8,13 +8,13 @@
 
 | Mục | Số |
 |---|---|
-| Tệp đang công khai trong kho này (không tính trang bìa và chính bảng này) | **193** |
-| — trong đó có bản nội bộ tương ứng trong `docs/` | 71 |
-| — trong đó viết riêng cho kho công khai | 122 |
+| Tệp đang công khai trong kho này (không tính trang bìa và chính bảng này) | **210** |
+| — trong đó có bản nội bộ tương ứng trong `docs/` | 72 |
+| — trong đó viết riêng cho kho công khai | 138 |
 | Tệp công khai **TRƯỢT** quét máy | **0** ✅ |
-| Ảnh / PDF (máy không đọc được chữ trong ảnh — **phải rà tay**) | 10 |
-| Báo cáo trong `docs/` của kho riêng | 200 |
-| — giữ **CHỈ NỘI BỘ** (chưa có bản công khai) | 129 |
+| Ảnh / PDF (máy không đọc được chữ trong ảnh — **phải rà tay**) | 20 |
+| Báo cáo trong `docs/` của kho riêng | 203 |
+| — giữ **CHỈ NỘI BỘ** (chưa có bản công khai) | 131 |
 
 ## Cách đọc
 
@@ -23,339 +23,358 @@
 - **Lý do giữ nội bộ:** `NB-MA-NGUON` mã commit/tên kho mã nguồn riêng · `NB-HA-TANG` địa chỉ/đường dẫn máy · `NB-CA-NHAN` dữ liệu cá nhân · `NB-DU-LIEU-KD` số liệu kinh doanh · `NB-BI-MAT` dạng thông tin đăng nhập. Báo cáo nội bộ thường được **viết lại bản công khai riêng** (đã che), không đẩy nguyên văn.
 - Tiêu đề chứa chi tiết hạ tầng/cá nhân được **che** trước khi hiện ở đây.
 
-## A. ĐÃ CÔNG KHAI — có bản nội bộ tương ứng (71)
+## A. ĐÃ CÔNG KHAI — có bản nội bộ tương ứng (72)
 
 | # | Ngày | Tệp công khai | Loại | Tiêu đề | Bản nội bộ | Rà máy | Dấu băm |
 |---|---|---|---|---|---|---|---|
 | 1 | 20/12/2026 | [`QUAN-TRI-DA-CONG-CU-DOT-2-20261220.md`](QUAN-TRI-DA-CONG-CU-DOT-2-20261220.md) | báo cáo | QUẢN TRỊ ĐA CÔNG CỤ — ĐỢT 2: BẢNG KIỂM SOÁT CÔNG KHAI · XOÁ LỊCH SỬ LỘ · RANH GIỚI GỐC — 20/12/2026 | `docs/reports/QUAN-TRI-DA-CONG-CU-DOT-2-20261220.md` | SẠCH | sha256:3b219baf |
-| 2 | 20/12/2026 | [`SIET-LUAT-MOT-NGUON-DA-CONG-CU-20261220.md`](SIET-LUAT-MOT-NGUON-DA-CONG-CU-20261220.md) | báo cáo | SIẾT LUẬT: MỘT NGUỒN LUẬT CHO MỌI CÔNG CỤ — 20/12/2026 | `docs/reports/SIET-LUAT-MOT-NGUON-DA-CONG-CU-20261220.md` | SẠCH | sha256:5ae2b446 |
-| 3 | 23/11/2026 | [`KHOI-PHUC-MAY-VAN-HANH-VA-LICH-SU-20261123.md`](KHOI-PHUC-MAY-VAN-HANH-VA-LICH-SU-20261123.md) | báo cáo | KHÔI PHỤC MÁY VẬN HÀNH + TRUY NGUYÊN MẤT LỊCH SỬ PHIÊN — 23/11/2026 | `docs/reports/KHOI-PHUC-MAY-VAN-HANH-VA-LICH-SU-20261123.md` | SẠCH | sha256:881a0cd1 |
-| 4 | 11/09/2026 | [`BUSINESS-PILOT-M1-M3-20260911.md`](BUSINESS-PILOT-M1-M3-20260911.md) | báo cáo | GÓI BUSINESS PILOT M1→M3 — BÁO CÁO | `docs/reports/BUSINESS-PILOT-M1-M3-20260911.md` | SẠCH | sha256:95d8a813 |
-| 5 | 06/09/2026 | [`GOLIVE-PLAN.md`](GOLIVE-PLAN.md) | báo cáo | 🚀 Kế Hoạch Go-Live — Phân Quyền NV Kinh Doanh & Thiết Kế | `docs/golive/GOLIVE-PLAN.md` | SẠCH | sha256:31b26af9 |
-| 6 | 03/09/2026 | [`BAO-CAO-WP-SEP03-KHEP-M0-MO-M1-20260903.md`](BAO-CAO-WP-SEP03-KHEP-M0-MO-M1-20260903.md) | báo cáo | KHÉP M0 · MỞ M1 · PHÁT HÀNH 'V1.00.368' — 03/09/2026 | `docs/BAO-CAO-WP-SEP03-KHEP-M0-MO-M1-20260903.md` | SẠCH | sha256:1619ac6b |
-| 7 | 03/09/2026 | [`DO-TRANG-THAI-M1-20260903.md`](DO-TRANG-THAI-M1-20260903.md) | báo cáo | ĐO TRẠNG THÁI M1 — TRÌNH ANH QUYẾT ĐỊNH | `docs/DO-TRANG-THAI-M1-20260903.md` | SẠCH | sha256:95973f60 |
-| 8 | 03/09/2026 | [`GOI-BAN-GIAO-NOTION-SAU-397DDC.md`](GOI-BAN-GIAO-NOTION-SAU-397DDC.md) | báo cáo | GÓI BÀN GIAO CHO AGENT NOTION — DELTA SAU CHECKPOINT '397ddc' | `docs/GOI-BAN-GIAO-NOTION-SAU-397DDC.md` | SẠCH | sha256:2e93507c |
-| 9 | 02/09/2026 | [`BAO-CAO-DON-DU-LIEU-TEST-20260902.md`](BAO-CAO-DON-DU-LIEU-TEST-20260902.md) | báo cáo | ĐÃ DỌN DỮ LIỆU TEST TRÊN MÁY VẬN HÀNH — 02/09/2026 | `docs/BAO-CAO-DON-DU-LIEU-TEST-20260902.md` | SẠCH | sha256:5d759ba0 |
-| 10 | 02/09/2026 | [`BAO-CAO-TRIEN-KHAI-V1.00.367-20260902.md`](BAO-CAO-TRIEN-KHAI-V1.00.367-20260902.md) | báo cáo | ĐÃ TRIỂN KHAI 'V1.00.367' LÊN MÁY VẬN HÀNH — 02/09/2026 | `docs/BAO-CAO-TRIEN-KHAI-V1.00.367-20260902.md` | SẠCH | sha256:26329cae |
-| 11 | 02/09/2026 | [`DE-XUAT-XU-LY-DON-TRUNG-20260902.md`](DE-XUAT-XU-LY-DON-TRUNG-20260902.md) | báo cáo | BẢN ĐỀ XUẤT — XỬ LÝ 6 ĐƠN HÀNG TRÙNG TRÊN MÁY VẬN HÀNH | `docs/DE-XUAT-XU-LY-DON-TRUNG-20260902.md` | SẠCH | sha256:7ae08eaa |
-| 12 | 02/09/2026 | [`PHA-VI-PHAN-DINH-8-CONG-TRINH-DUYET-20260902.md`](PHA-VI-PHAN-DINH-8-CONG-TRINH-DUYET-20260902.md) | báo cáo | PHA VI — PHÂN ĐỊNH 8/8 CỔNG TRÌNH DUYỆT ('DEBT-168') | `docs/reports/PHA-VI-PHAN-DINH-8-CONG-TRINH-DUYET-20260902.md` | SẠCH | sha256:53bed397 |
-| 13 | 02/09/2026 | [`PHONG-BI-PHAT-HANH-SEP01.md`](PHONG-BI-PHAT-HANH-SEP01.md) | báo cáo | PHONG BÌ PHÁT HÀNH — 'WP-ERP-SEP01' §VIII | `docs/PHONG-BI-PHAT-HANH-SEP01.md` | SẠCH | sha256:95422902 |
-| 14 | 29/08/2026 | [`M0-UX-PHAN-QUYEN-CLOSEOUT-20260829.md`](M0-UX-PHAN-QUYEN-CLOSEOUT-20260829.md) | báo cáo | BÁO CÁO — LÀM LẠI MÀN PHÂN QUYỀN: NĂM BƯỚC THÀNH BA PHA | `docs/reports/M0-UX-PHAN-QUYEN-CLOSEOUT-20260829.md` | SẠCH | sha256:b8ff9aeb |
-| 15 | 28/08/2026 | [`DECISION-PACK-M0-D3-STABLE-ACCOUNT-OWNED-ROLE-20260828.md`](DECISION-PACK-M0-D3-STABLE-ACCOUNT-OWNED-ROLE-20260828.md) | báo cáo | GÓI QUYẾT ĐỊNH — 'D3': VAI TRÒ RIÊNG BÁM ĐỊNH DANH TÀI KHOẢN ỔN ĐỊNH | `docs/reports/DECISION-PACK-M0-D3-STABLE-ACCOUNT-OWNED-ROLE-20260828.md` | SẠCH | sha256:a28c3c0e |
-| 16 | 28/08/2026 | [`M0-D3-VAI-TRO-RIENG-DINH-DANH-ON-DINH-20260828.md`](M0-D3-VAI-TRO-RIENG-DINH-DANH-ON-DINH-20260828.md) | báo cáo | BÁO CÁO — D3: VAI TRÒ RIÊNG BÁM ĐỊNH DANH TÀI KHOẢN ỔN ĐỊNH | `docs/reports/M0-D3-VAI-TRO-RIENG-DINH-DANH-ON-DINH-20260828.md` | SẠCH | sha256:61423ba5 |
-| 17 | 28/08/2026 | [`M3-DINH-DANH-PHUONG-AN-20260828.md`](M3-DINH-DANH-PHUONG-AN-20260828.md) | báo cáo | BÁO CÁO — M3 LÁT CẮT 1: ĐỊNH DANH PHƯƠNG ÁN ỔN ĐỊNH + CHỐNG GHI ĐÈ | `docs/reports/M3-DINH-DANH-PHUONG-AN-20260828.md` | SẠCH | sha256:a126540b |
-| 18 | 28/08/2026 | [`M3-SLICE2-COHERENT-RELEASE-20260828.md`](M3-SLICE2-COHERENT-RELEASE-20260828.md) | báo cáo | BÁO CÁO — M3 GỘP: NĂM CỔNG AN TOÀN LÁT CẮT 1 + 'delivered' KHÁC 'closed' | `docs/reports/M3-SLICE2-COHERENT-RELEASE-20260828.md` | SẠCH | sha256:24fb7ae4 |
-| 19 | 27/08/2026 | [`DEBT-128-GOI-DI-TRU-20260827.md`](DEBT-128-GOI-DI-TRU-20260827.md) | báo cáo | GÓI DI TRÚ — 'DEBT-128' · ĐỊNH DANH NGƯỜI DÙNG ỔN ĐỊNH | `docs/reports/DEBT-128-GOI-DI-TRU-20260827.md` | SẠCH | sha256:8f598894 |
-| 20 | 27/08/2026 | [`DECISION-PACK-M0-D3-VAI-TRO-RIENG-20260827.md`](DECISION-PACK-M0-D3-VAI-TRO-RIENG-20260827.md) | báo cáo | GÓI QUYẾT ĐỊNH — VAI TRÒ RIÊNG CHO TỪNG NGƯỜI ('D3') | `docs/reports/DECISION-PACK-M0-D3-VAI-TRO-RIENG-20260827.md` | SẠCH | sha256:adad01f4 |
-| 21 | 27/08/2026 | [`EMERGENCY-API-HOTFIX-DEPLOY-20260827.md`](EMERGENCY-API-HOTFIX-DEPLOY-20260827.md) | báo cáo | BẢN VÁ KHẨN CẤP — TẦNG API ĐÒI ĐĂNG NHẬP | `docs/reports/EMERGENCY-API-HOTFIX-DEPLOY-20260827.md` | SẠCH | sha256:13bb7718 |
-| 22 | 27/08/2026 | [`M0-CONVERGENCE-INVENTORY-20260827.md`](M0-CONVERGENCE-INVENTORY-20260827.md) | báo cáo | KIỂM KÊ BẢN PHÁT HÀNH HỘI TỤ — 71 COMMIT VÀ MỌI BẢN DI TRÚ | `docs/reports/M0-CONVERGENCE-INVENTORY-20260827.md` | SẠCH | sha256:ad3c4bad |
-| 23 | 27/08/2026 | [`M0-CONVERGENCE-RELEASE-LIVE-20260827.md`](M0-CONVERGENCE-RELEASE-LIVE-20260827.md) | báo cáo | BÁO CÁO — BẢN PHÁT HÀNH HỘI TỤ M0 · ĐÃ LÊN MÁY VẬN HÀNH | `docs/reports/M0-CONVERGENCE-RELEASE-LIVE-20260827.md` | SẠCH | sha256:96c3871e |
-| 24 | 27/08/2026 | [`M0-HYGIENE-TO-M3-20260827.md`](M0-HYGIENE-TO-M3-20260827.md) | báo cáo | BÁO CÁO — XÁC MINH HỘI TỤ · DỌN RỦI RO TRIỂN KHAI · ĐÓNG M0 · MỞ M3 | `docs/reports/M0-HYGIENE-TO-M3-20260827.md` | SẠCH | sha256:d4aa4fb4 |
-| 25 | 27/08/2026 | [`M0-MENU-SECURITY-CONTINUE-20260827.md`](M0-MENU-SECURITY-CONTINUE-20260827.md) | báo cáo | BÁO CÁO — VÁ LỖI THANH BÊN + TẠM NGƯNG ÁP MẪU QUYỀN + RÀ SOÁT M0 | `docs/reports/M0-MENU-SECURITY-CONTINUE-20260827.md` | SẠCH | sha256:412c165a |
-| 26 | 27/08/2026 | [`M0-ROLLING-CLOSEOUT-DEPLOY-20260827.md`](M0-ROLLING-CLOSEOUT-DEPLOY-20260827.md) | báo cáo | BÁO CÁO — ĐÓNG CUỐN CHIẾU M0 · VÀ VÌ SAO VIỆC TRIỂN KHAI ĐANG MỆT MỎI | `docs/reports/M0-ROLLING-CLOSEOUT-DEPLOY-20260827.md` | SẠCH | sha256:d071c086 |
-| 27 | 27/08/2026 | [`WIREFRAME-CUOI-M0-20260827.md`](WIREFRAME-CUOI-M0-20260827.md) | báo cáo | WIREFRAME CUỐI — GOM ĐIỀU HƯỚNG TÀI CHÍNH + TRUNG TÂM PHÂN QUYỀN | `docs/reports/WIREFRAME-CUOI-M0-20260827.md` | SẠCH | sha256:c92600e3 |
-| 28 | 27/08/2026 | [`WIREFRAME-DA-SUA-M0-20260827.md`](WIREFRAME-DA-SUA-M0-20260827.md) | báo cáo | WIREFRAME ĐÃ SỬA — THANH BÊN + TRUNG TÂM PHÂN QUYỀN | `docs/reports/WIREFRAME-DA-SUA-M0-20260827.md` | SẠCH | sha256:5c6f2a6f |
-| 29 | 26/08/2026 | [`GOI-QUYET-DINH-OWNER-LUOT-SAU-20260826.md`](GOI-QUYET-DINH-OWNER-LUOT-SAU-20260826.md) | báo cáo | GÓI QUYẾT ĐỊNH CHỦ DỰ ÁN — LƯỢT SAU · 26/08/2026 | `docs/reports/OWNER-DECISION-PACK-NEXT-20260826.md` | SẠCH | sha256:1a433c85 |
-| 30 | 26/08/2026 | [`KHEP-VONG-DEBT-116-119-20260826.md`](KHEP-VONG-DEBT-116-119-20260826.md) | báo cáo | KHÉP VÒNG 'DEBT-119' + 'DEBT-116' — THI HÀNH QUYẾT ĐỊNH OWNER 26/08/2026 | `docs/reports/KHEP-VONG-DEBT-116-119-20260826.md` | SẠCH | sha256:7523fa26 |
-| 31 | 26/08/2026 | [`KHEP-VONG-LUAT-SKILL-TOOL-20260826.md`](KHEP-VONG-LUAT-SKILL-TOOL-20260826.md) | báo cáo | KHÉP VÒNG LUẬT · KỸ NĂNG · CÔNG CỤ · MẶT PHẲNG ĐIỀU KHIỂN | `docs/reports/KHEP-VONG-LUAT-SKILL-TOOL-20260826.md` | SẠCH | sha256:e7ec101a |
-| 32 | 26/08/2026 | [`PHASE1-BATCH1-M0-RBAC-MENU-20260826.md`](PHASE1-BATCH1-M0-RBAC-MENU-20260826.md) | báo cáo | PHASE 1 · BATCH 1 — M0: TRUY CẬP, PHÂN QUYỀN VÀ MENU | `docs/reports/PHASE1-BATCH1-M0-RBAC-MENU-20260826.md` | SẠCH | sha256:db4ce31e |
-| 33 | 25/08/2026 | [`BAO-CAO-TONG-LUC-VA-KE-HOACH-HOP-NHAT-20260825.md`](BAO-CAO-TONG-LUC-VA-KE-HOACH-HOP-NHAT-20260825.md) | báo cáo | BÁO CÁO TỔNG LỰC HỢP NHẤT + KẾ HOẠCH TỔNG LỰC — 25/08/2026 (bản công khai đã lọc) | `docs/reports/BAO-CAO-TONG-LUC-VA-KE-HOACH-HOP-NHAT-20260825.md` | SẠCH | sha256:cd678744 |
-| 34 | 25/08/2026 | [`GOI-BAN-GIAO-NOTION-20260825.md`](GOI-BAN-GIAO-NOTION-20260825.md) | báo cáo | GÓI BÀN GIAO NOTION — PHIÊN 25/08/2026 | `docs/GOI-BAN-GIAO-NOTION-20260825.md` | SẠCH | sha256:46dd4573 |
-| 35 | 25/08/2026 | [`GOI-QUYET-DINH-PHA4-PHA5-20260825.md`](GOI-QUYET-DINH-PHA4-PHA5-20260825.md) | báo cáo | GÓI QUYẾT ĐỊNH PHA 4 + PHA 5 — 25/08/2026 | `docs/reports/GOI-QUYET-DINH-PHA4-PHA5-20260825.md` | SẠCH | sha256:e25c426f |
-| 36 | 25/08/2026 | [`KE-HOACH-HOP-NHAT-10-PHIEN-20260825.md`](KE-HOACH-HOP-NHAT-10-PHIEN-20260825.md) | báo cáo | KẾ HOẠCH HỢP NHẤT 10 PHIÊN CLAUDE CODE — 25/08/2026 (bản công khai đã lọc) | `docs/reports/KE-HOACH-HOP-NHAT-10-PHIEN-20260825.md` | SẠCH | sha256:5fe8348f |
-| 37 | 25/08/2026 | [`KHO-TRAI-CONG-THUC-THAT-TAN-PHAT-20260825.md`](KHO-TRAI-CONG-THUC-THAT-TAN-PHAT-20260825.md) | báo cáo | CÔNG THỨC KHỔ TRẢI THẬT CỦA TÂN PHÁT — RÚT TỪ TÀI LIỆU CHỦ DỰ ÁN CHỈ | `docs/reports/KHO-TRAI-CONG-THUC-THAT-TAN-PHAT-20260825.md` | SẠCH | sha256:c0585ad9 |
-| 38 | 25/08/2026 | [`PHA-C3-1-DONG-CHUAN-NGUON-SU-THAT-20260825.md`](PHA-C3-1-DONG-CHUAN-NGUON-SU-THAT-20260825.md) | báo cáo | PHA C3.1 — ĐÓNG CHUẨN NGUỒN SỰ THẬT · CHÍNH SÁCH CSDL · 101 BẢNG · BÀN GIAO NOTION | `docs/reports/PHA-C3-1-DONG-CHUAN-NGUON-SU-THAT-20260825.md` | SẠCH | sha256:0c28133b |
-| 39 | 25/08/2026 | [`PLAN-TINH-GIA-20260825.md`](PLAN-TINH-GIA-20260825.md) | báo cáo | PLAN — HẠNG MỤC TÍNH GIÁ · 'PL-ERP-TINH-GIA-20260825' | `docs/PLAN-TINH-GIA.md` | SẠCH | sha256:c0f40998 |
-| 40 | 24/08/2026 | [`PHA-C3-AUDIT-TRANG-THAI-HIEN-HANH-20260824.md`](PHA-C3-AUDIT-TRANG-THAI-HIEN-HANH-20260824.md) | báo cáo | PHA C3 — AUDIT SỰ THẬT HIỆN HÀNH · XỬ LÝ CUỐN CHIẾU | `docs/reports/PHA-C3-CURRENT-STATE-AUDIT-20260824.md` | SẠCH | sha256:5fe97254 |
-| 41 | 23/08/2026 | [`CHUOI-LUAT-SKILL-UI-20260823.md`](CHUOI-LUAT-SKILL-UI-20260823.md) | báo cáo | CHUỖI LUẬT → SKILL → GIAO DIỆN — CHỖ ĐỨT, SỐ ĐO, KẾ HOẠCH | `docs/reports/CHUOI-LUAT-SKILL-UI-20260823.md` | SẠCH | sha256:32f03e74 |
-| 42 | 23/08/2026 | [`HOP-NHAT-TONG-HOP-SKILL-VA-PHIEN-LUAT-20260823.md`](HOP-NHAT-TONG-HOP-SKILL-VA-PHIEN-LUAT-20260823.md) | báo cáo | HỢP NHẤT NGỮ CẢNH — PHIÊN "TỔNG HỢP SKILL" ↔ PHIÊN LUẬT · KẾ HOẠCH MỘT LƯỢT | `docs/reports/HOP-NHAT-TONG-HOP-SKILL-VA-PHIEN-LUAT-20260823.md` | SẠCH | sha256:139f47a8 |
-| 43 | 23/08/2026 | [`LUAT-SKILL-UI-GOP-20260823.md`](LUAT-SKILL-UI-GOP-20260823.md) | báo cáo | CHUẨN HOÁ LUẬT + KỸ NĂNG + GIAO DIỆN — MỘT LƯỢT | `docs/reports/LUAT-SKILL-UI-GOP-20260823.md` | SẠCH | sha256:18adf4b0 |
-| 44 | 23/08/2026 | [`PHA-A-NGUON-GOC-2-DONG-SAI-SKILLS-YML-20260823.md`](PHA-A-NGUON-GOC-2-DONG-SAI-SKILLS-YML-20260823.md) | báo cáo | PHA A — ĐIỀU TRA NGUỒN GỐC 2 DÒNG SAI TRONG 'skills.yml' | `docs/reports/PHA-A-NGUON-GOC-2-DONG-SAI-SKILLS-YML-20260823.md` | SẠCH | sha256:6987afd0 |
-| 45 | 23/08/2026 | [`PHA-B-B2A-XONG-B2B-DUNG-20260823.md`](PHA-B-B2A-XONG-B2B-DUNG-20260823.md) | báo cáo | PHA B — B2A HOÀN TẤT · B2B DỪNG theo điều 8 | `docs/reports/PHA-B-B2A-XONG-B2B-DUNG-20260823.md` | SẠCH | sha256:4792c763 |
-| 46 | 23/08/2026 | [`PHA-B-HOAN-TAT-20260823.md`](PHA-B-HOAN-TAT-20260823.md) | báo cáo | PHA B — HOÀN TẤT · Vá gốc registry kỹ năng, tách trục hiệu lực nội dung | `docs/reports/PHA-B-HOAN-TAT-20260823.md` | SẠCH | sha256:1369953b |
-| 47 | 23/08/2026 | [`PHA-B-STOP-B1-TRUONG-THU-HAI-HUT-LICH-SU-20260823.md`](PHA-B-STOP-B1-TRUONG-THU-HAI-HUT-LICH-SU-20260823.md) | báo cáo | PHA B — DỪNG TẠI B1 · Phát hiện trường thứ hai hút dữ liệu từ mục lịch sử | `docs/reports/PHA-B-STOP-B1-TRUONG-THU-HAI-HUT-LICH-SU-20260823.md` | SẠCH | sha256:d06cd584 |
-| 48 | 20/08/2026 | [`AUDIT-FK-NGUOI-VA-CUSTOMER-OWNERSHIP-2026-08-20.md`](AUDIT-FK-NGUOI-VA-CUSTOMER-OWNERSHIP-2026-08-20.md) | báo cáo | AUDIT FK 'useraccount' & CUSTOMER OWNERSHIP — 20/08/2026 | `docs/AUDIT-FK-NGUOI-VA-CUSTOMER-OWNERSHIP-2026-08-20.md` | SẠCH | sha256:1974b9fb |
-| 49 | 20/08/2026 | [`AUDIT-TONG-LUC-DOT2-2026-08-20.md`](AUDIT-TONG-LUC-DOT2-2026-08-20.md) | báo cáo | AUDIT TỔNG LỰC ĐỢT 2 — PRODUCTION · M5 · 22 BẢNG · FLOW M3 · NAMING | `docs/AUDIT-TONG-LUC-DOT2-2026-08-20.md` | SẠCH | sha256:54881241 |
-| 50 | 20/08/2026 | [`AUDIT-VAN-HANH-SOM-DOT3-2026-08-20.md`](AUDIT-VAN-HANH-SOM-DOT3-2026-08-20.md) | báo cáo | AUDIT VẬN HÀNH SỚM — ĐỢT 3 · 6 NHÓM TÍNH NĂNG ƯU TIÊN | `docs/AUDIT-VAN-HANH-SOM-DOT3-2026-08-20.md` | SẠCH | sha256:7e539179 |
-| 51 | 20/08/2026 | [`KHOA-NO-BAO-MAT-VA-CONG-20260820.md`](KHOA-NO-BAO-MAT-VA-CONG-20260820.md) | báo cáo | KHOÁ NỢ GẤP — BẢO MẬT & CỔNG TRƯỚC COMMIT | `docs/reports/KHOA-NO-BAO-MAT-VA-CONG-20260820.md` | SẠCH | sha256:4265f061 |
-| 52 | 20/08/2026 | [`LUAT-QUYET-DINH-OWNER-TRONG-PHIEN-20260820.md`](LUAT-QUYET-DINH-OWNER-TRONG-PHIEN-20260820.md) | báo cáo | LUẬT QUYẾT ĐỊNH OWNER TRONG PHIÊN — 'GOV-SESSION-DECISION-001' (§F1b) | `docs/reports/LUAT-QUYET-DINH-OWNER-TRONG-PHIEN-20260820.md` | SẠCH | sha256:392bb7dc |
-| 53 | 19/08/2026 | [`KIEM-CONG-DEM-VA-VA-3-NO-LUAT-20260819.md`](KIEM-CONG-DEM-VA-VA-3-NO-LUAT-20260819.md) | báo cáo | KIỂM CỔNG ĐẾM + VÁ 3 NỢ LUẬT — Doc Version 2.2 → 2.3 | `docs/reports/KIEM-CONG-DEM-VA-VA-3-NO-LUAT-20260819.md` | SẠCH | sha256:3e8eaaa8 |
-| 54 | 19/08/2026 | [`NANG-CAP-LUAT-9-DIEU-VA-CHUAN-UI-20260819.md`](NANG-CAP-LUAT-9-DIEU-VA-CHUAN-UI-20260819.md) | báo cáo | NÂNG CẤP QUẢN TRỊ — 9 LUẬT MỚI + VÁ DỮ LIỆU CHUẨN GIAO DIỆN | `docs/reports/NANG-CAP-LUAT-9-DIEU-VA-CHUAN-UI-20260819.md` | SẠCH | sha256:ed158dc7 |
-| 55 | 19/08/2026 | [`VA-LUAT-VA-BO-SUNG-4-LUAT-20260819.md`](VA-LUAT-VA-BO-SUNG-4-LUAT-20260819.md) | báo cáo | VÁ LUẬT + BỔ SUNG 4 LUẬT MỚI — Doc Version 2.1 → 2.2 | `docs/reports/VA-LUAT-VA-BO-SUNG-4-LUAT-20260819.md` | SẠCH | sha256:96cf00a6 |
-| 56 | 18/08/2026 | [`TU-SOAT-LUAT-UI-20260818.md`](TU-SOAT-LUAT-UI-20260818.md) | báo cáo | TỰ SOÁT LUẬT — CA THẤT BẠI GIAO DIỆN (17–18/08/2026) | `docs/reports/TU-SOAT-LUAT-UI-20260818.md` | SẠCH | sha256:9865414f |
-| 57 | 18/07/2026 | [`UX-COMPLETENESS-REVIEW-20260718.md`](UX-COMPLETENESS-REVIEW-20260718.md) | báo cáo | Rà Soát Toàn Diện — Độ Hoàn Thiện, UI/UX & Phương Án Tối Ưu | `docs/golive/UX-COMPLETENESS-REVIEW-20260718.md` | SẠCH | sha256:3005441c |
-| 58 | 27/06/2026 | [`RBAC-DEEP-AUDIT-20260627.md`](RBAC-DEEP-AUDIT-20260627.md) | báo cáo | 📊 ERP Tân Phát — RBAC Deep Audit V0.219 (27/06/2026) | `docs/golive/RBAC-DEEP-AUDIT-20260627.md` | SẠCH | sha256:1f92f51c |
-| 59 | 15/06/2026 | [`P01-CORRECTION-REPORT-V0217.md`](P01-CORRECTION-REPORT-V0217.md) | báo cáo | 📋 P0.1 Correction Report — V0.217 | `docs/golive/P01-CORRECTION-REPORT-V0217.md` | SẠCH | sha256:5fe146f0 |
-| 60 | 15/06/2026 | [`P01-DISCOVERY-AUDIT-20260615.md`](P01-DISCOVERY-AUDIT-20260615.md) | báo cáo | 🔬 P0.1 Discovery Audit — DB Reality + Code Reality + Conflict Correction | `docs/golive/P01-DISCOVERY-AUDIT.md` | SẠCH | sha256:fefb4717 |
-| 61 | 15/06/2026 | [`P01-FINAL-REPORT-V0218.md`](P01-FINAL-REPORT-V0218.md) | báo cáo | 📋 P0.1 Final Report — V0.218 | `docs/golive/P01-FINAL-REPORT-V0218.md` | SẠCH | sha256:1d139773 |
-| 62 | 15/06/2026 | [`P01-FINAL-SMOKE-TEST-V0218.md`](P01-FINAL-SMOKE-TEST-V0218.md) | báo cáo | 📋 P0.1 Final Smoke Test — V0.218 | `docs/golive/P01-FINAL-SMOKE-TEST-V0218.md` | SẠCH | sha256:eca8ec11 |
-| 63 | 15/06/2026 | [`P01-FLEXIBLE-FOUNDATION-V0218.md`](P01-FLEXIBLE-FOUNDATION-V0218.md) | báo cáo | 📋 P0.1 Flexible Foundation — V0.218 | `docs/golive/P01-FLEXIBLE-FOUNDATION-V0218.md` | SẠCH | sha256:49dbf49a |
-| 64 | 15/06/2026 | [`P01-IMPLEMENTATION-REPORT-V0217.md`](P01-IMPLEMENTATION-REPORT-V0217.md) | báo cáo | 📋 P0.1 Implementation Report — V0.217 | `docs/golive/P01-IMPLEMENTATION-REPORT-V0217.md` | SẠCH | sha256:b117edca |
-| 65 | 15/06/2026 | [`P01-INTERNAL-MINI-PILOT-CLOSEOUT-V0218.md`](P01-INTERNAL-MINI-PILOT-CLOSEOUT-V0218.md) | báo cáo | 📋 P0.1 Internal Mini Pilot Closeout — V0.218 | `docs/golive/P01-INTERNAL-MINI-PILOT-CLOSEOUT-V0218.md` | SẠCH | sha256:e6ecf26b |
-| 66 | 15/06/2026 | [`P01-POST-V0218-PILOT-READINESS-AUDIT.md`](P01-POST-V0218-PILOT-READINESS-AUDIT.md) | báo cáo | 📋 Post V0.218 — Pilot Readiness Audit (Public Summary) | `docs/golive/P01-POST-V0218-PILOT-READINESS-AUDIT.md` | SẠCH | sha256:2c8cc566 |
-| 67 | 15/06/2026 | [`P01-RECONCILIATION-CLOSEOUT-V0218.md`](P01-RECONCILIATION-CLOSEOUT-V0218.md) | báo cáo | 📋 V0.218 Report Reconciliation + Employee Safety Closeout | `docs/golive/P01-RECONCILIATION-CLOSEOUT-V0218.md` | SẠCH | sha256:d5f77b51 |
-| 68 | 15/06/2026 | [`P01-SAFETY-VERIFICATION-V0218.md`](P01-SAFETY-VERIFICATION-V0218.md) | báo cáo | 📋 P0.1 Safety Verification — V0.218 | `docs/golive/P01-SAFETY-VERIFICATION-V0218.md` | SẠCH | sha256:f399060d |
-| 69 | 14/06/2026 | [`DB-REALITY-CHECK-20260614.md`](DB-REALITY-CHECK-20260614.md) | báo cáo | 🔬 DB Reality Check — Go-Live P0 Conflict Audit | `docs/golive/DB-REALITY-CHECK.md` | SẠCH | sha256:c0d7fc3d |
-| 70 | 14/06/2026 | [`DEEP-AUDIT-20260614.md`](DEEP-AUDIT-20260614.md) | báo cáo | 🔬 Deep Audit Report — Go-Live Stage 1 | `docs/golive/DEEP-AUDIT-20260614.md` | SẠCH | sha256:5fe57d71 |
-| 71 | 14/06/2026 | [`GOLIVE-IMPLEMENTATION-P0.md`](GOLIVE-IMPLEMENTATION-P0.md) | báo cáo | 🚀 Go-Live Foundation P0 — Implementation Plan (Public) | `docs/golive/GOLIVE-IMPLEMENTATION-P0.md` | SẠCH | sha256:e4514d63 |
+| 2 | 20/12/2026 | [`SAN-SANG-CODE-ERP-20261220.md`](SAN-SANG-CODE-ERP-20261220.md) | báo cáo | SẴN SÀNG VÀO CODE ERP — DỌN NỐT VIỆC TỒN · 20/12/2026 (đợt 3) | `docs/reports/SAN-SANG-CODE-ERP-20261220.md` | SẠCH | sha256:ea766f1e |
+| 3 | 20/12/2026 | [`SIET-LUAT-MOT-NGUON-DA-CONG-CU-20261220.md`](SIET-LUAT-MOT-NGUON-DA-CONG-CU-20261220.md) | báo cáo | SIẾT LUẬT: MỘT NGUỒN LUẬT CHO MỌI CÔNG CỤ — 20/12/2026 | `docs/reports/SIET-LUAT-MOT-NGUON-DA-CONG-CU-20261220.md` | SẠCH | sha256:5ae2b446 |
+| 4 | 23/11/2026 | [`KHOI-PHUC-MAY-VAN-HANH-VA-LICH-SU-20261123.md`](KHOI-PHUC-MAY-VAN-HANH-VA-LICH-SU-20261123.md) | báo cáo | KHÔI PHỤC MÁY VẬN HÀNH + TRUY NGUYÊN MẤT LỊCH SỬ PHIÊN — 23/11/2026 | `docs/reports/KHOI-PHUC-MAY-VAN-HANH-VA-LICH-SU-20261123.md` | SẠCH | sha256:881a0cd1 |
+| 5 | 11/09/2026 | [`BUSINESS-PILOT-M1-M3-20260911.md`](BUSINESS-PILOT-M1-M3-20260911.md) | báo cáo | GÓI BUSINESS PILOT M1→M3 — BÁO CÁO | `docs/reports/BUSINESS-PILOT-M1-M3-20260911.md` | SẠCH | sha256:95d8a813 |
+| 6 | 06/09/2026 | [`GOLIVE-PLAN.md`](GOLIVE-PLAN.md) | báo cáo | 🚀 Kế Hoạch Go-Live — Phân Quyền NV Kinh Doanh & Thiết Kế | `docs/golive/GOLIVE-PLAN.md` | SẠCH | sha256:31b26af9 |
+| 7 | 03/09/2026 | [`BAO-CAO-WP-SEP03-KHEP-M0-MO-M1-20260903.md`](BAO-CAO-WP-SEP03-KHEP-M0-MO-M1-20260903.md) | báo cáo | KHÉP M0 · MỞ M1 · PHÁT HÀNH 'V1.00.368' — 03/09/2026 | `docs/BAO-CAO-WP-SEP03-KHEP-M0-MO-M1-20260903.md` | SẠCH | sha256:1619ac6b |
+| 8 | 03/09/2026 | [`DO-TRANG-THAI-M1-20260903.md`](DO-TRANG-THAI-M1-20260903.md) | báo cáo | ĐO TRẠNG THÁI M1 — TRÌNH ANH QUYẾT ĐỊNH | `docs/DO-TRANG-THAI-M1-20260903.md` | SẠCH | sha256:95973f60 |
+| 9 | 03/09/2026 | [`GOI-BAN-GIAO-NOTION-SAU-397DDC.md`](GOI-BAN-GIAO-NOTION-SAU-397DDC.md) | báo cáo | GÓI BÀN GIAO CHO AGENT NOTION — DELTA SAU CHECKPOINT '397ddc' | `docs/GOI-BAN-GIAO-NOTION-SAU-397DDC.md` | SẠCH | sha256:2e93507c |
+| 10 | 02/09/2026 | [`BAO-CAO-DON-DU-LIEU-TEST-20260902.md`](BAO-CAO-DON-DU-LIEU-TEST-20260902.md) | báo cáo | ĐÃ DỌN DỮ LIỆU TEST TRÊN MÁY VẬN HÀNH — 02/09/2026 | `docs/BAO-CAO-DON-DU-LIEU-TEST-20260902.md` | SẠCH | sha256:5d759ba0 |
+| 11 | 02/09/2026 | [`BAO-CAO-TRIEN-KHAI-V1.00.367-20260902.md`](BAO-CAO-TRIEN-KHAI-V1.00.367-20260902.md) | báo cáo | ĐÃ TRIỂN KHAI 'V1.00.367' LÊN MÁY VẬN HÀNH — 02/09/2026 | `docs/BAO-CAO-TRIEN-KHAI-V1.00.367-20260902.md` | SẠCH | sha256:26329cae |
+| 12 | 02/09/2026 | [`DE-XUAT-XU-LY-DON-TRUNG-20260902.md`](DE-XUAT-XU-LY-DON-TRUNG-20260902.md) | báo cáo | BẢN ĐỀ XUẤT — XỬ LÝ 6 ĐƠN HÀNG TRÙNG TRÊN MÁY VẬN HÀNH | `docs/DE-XUAT-XU-LY-DON-TRUNG-20260902.md` | SẠCH | sha256:7ae08eaa |
+| 13 | 02/09/2026 | [`PHA-VI-PHAN-DINH-8-CONG-TRINH-DUYET-20260902.md`](PHA-VI-PHAN-DINH-8-CONG-TRINH-DUYET-20260902.md) | báo cáo | PHA VI — PHÂN ĐỊNH 8/8 CỔNG TRÌNH DUYỆT ('DEBT-168') | `docs/reports/PHA-VI-PHAN-DINH-8-CONG-TRINH-DUYET-20260902.md` | SẠCH | sha256:53bed397 |
+| 14 | 02/09/2026 | [`PHONG-BI-PHAT-HANH-SEP01.md`](PHONG-BI-PHAT-HANH-SEP01.md) | báo cáo | PHONG BÌ PHÁT HÀNH — 'WP-ERP-SEP01' §VIII | `docs/PHONG-BI-PHAT-HANH-SEP01.md` | SẠCH | sha256:95422902 |
+| 15 | 29/08/2026 | [`M0-UX-PHAN-QUYEN-CLOSEOUT-20260829.md`](M0-UX-PHAN-QUYEN-CLOSEOUT-20260829.md) | báo cáo | BÁO CÁO — LÀM LẠI MÀN PHÂN QUYỀN: NĂM BƯỚC THÀNH BA PHA | `docs/reports/M0-UX-PHAN-QUYEN-CLOSEOUT-20260829.md` | SẠCH | sha256:b8ff9aeb |
+| 16 | 28/08/2026 | [`DECISION-PACK-M0-D3-STABLE-ACCOUNT-OWNED-ROLE-20260828.md`](DECISION-PACK-M0-D3-STABLE-ACCOUNT-OWNED-ROLE-20260828.md) | báo cáo | GÓI QUYẾT ĐỊNH — 'D3': VAI TRÒ RIÊNG BÁM ĐỊNH DANH TÀI KHOẢN ỔN ĐỊNH | `docs/reports/DECISION-PACK-M0-D3-STABLE-ACCOUNT-OWNED-ROLE-20260828.md` | SẠCH | sha256:a28c3c0e |
+| 17 | 28/08/2026 | [`M0-D3-VAI-TRO-RIENG-DINH-DANH-ON-DINH-20260828.md`](M0-D3-VAI-TRO-RIENG-DINH-DANH-ON-DINH-20260828.md) | báo cáo | BÁO CÁO — D3: VAI TRÒ RIÊNG BÁM ĐỊNH DANH TÀI KHOẢN ỔN ĐỊNH | `docs/reports/M0-D3-VAI-TRO-RIENG-DINH-DANH-ON-DINH-20260828.md` | SẠCH | sha256:61423ba5 |
+| 18 | 28/08/2026 | [`M3-DINH-DANH-PHUONG-AN-20260828.md`](M3-DINH-DANH-PHUONG-AN-20260828.md) | báo cáo | BÁO CÁO — M3 LÁT CẮT 1: ĐỊNH DANH PHƯƠNG ÁN ỔN ĐỊNH + CHỐNG GHI ĐÈ | `docs/reports/M3-DINH-DANH-PHUONG-AN-20260828.md` | SẠCH | sha256:a126540b |
+| 19 | 28/08/2026 | [`M3-SLICE2-COHERENT-RELEASE-20260828.md`](M3-SLICE2-COHERENT-RELEASE-20260828.md) | báo cáo | BÁO CÁO — M3 GỘP: NĂM CỔNG AN TOÀN LÁT CẮT 1 + 'delivered' KHÁC 'closed' | `docs/reports/M3-SLICE2-COHERENT-RELEASE-20260828.md` | SẠCH | sha256:24fb7ae4 |
+| 20 | 27/08/2026 | [`DEBT-128-GOI-DI-TRU-20260827.md`](DEBT-128-GOI-DI-TRU-20260827.md) | báo cáo | GÓI DI TRÚ — 'DEBT-128' · ĐỊNH DANH NGƯỜI DÙNG ỔN ĐỊNH | `docs/reports/DEBT-128-GOI-DI-TRU-20260827.md` | SẠCH | sha256:8f598894 |
+| 21 | 27/08/2026 | [`DECISION-PACK-M0-D3-VAI-TRO-RIENG-20260827.md`](DECISION-PACK-M0-D3-VAI-TRO-RIENG-20260827.md) | báo cáo | GÓI QUYẾT ĐỊNH — VAI TRÒ RIÊNG CHO TỪNG NGƯỜI ('D3') | `docs/reports/DECISION-PACK-M0-D3-VAI-TRO-RIENG-20260827.md` | SẠCH | sha256:adad01f4 |
+| 22 | 27/08/2026 | [`EMERGENCY-API-HOTFIX-DEPLOY-20260827.md`](EMERGENCY-API-HOTFIX-DEPLOY-20260827.md) | báo cáo | BẢN VÁ KHẨN CẤP — TẦNG API ĐÒI ĐĂNG NHẬP | `docs/reports/EMERGENCY-API-HOTFIX-DEPLOY-20260827.md` | SẠCH | sha256:13bb7718 |
+| 23 | 27/08/2026 | [`M0-CONVERGENCE-INVENTORY-20260827.md`](M0-CONVERGENCE-INVENTORY-20260827.md) | báo cáo | KIỂM KÊ BẢN PHÁT HÀNH HỘI TỤ — 71 COMMIT VÀ MỌI BẢN DI TRÚ | `docs/reports/M0-CONVERGENCE-INVENTORY-20260827.md` | SẠCH | sha256:ad3c4bad |
+| 24 | 27/08/2026 | [`M0-CONVERGENCE-RELEASE-LIVE-20260827.md`](M0-CONVERGENCE-RELEASE-LIVE-20260827.md) | báo cáo | BÁO CÁO — BẢN PHÁT HÀNH HỘI TỤ M0 · ĐÃ LÊN MÁY VẬN HÀNH | `docs/reports/M0-CONVERGENCE-RELEASE-LIVE-20260827.md` | SẠCH | sha256:96c3871e |
+| 25 | 27/08/2026 | [`M0-HYGIENE-TO-M3-20260827.md`](M0-HYGIENE-TO-M3-20260827.md) | báo cáo | BÁO CÁO — XÁC MINH HỘI TỤ · DỌN RỦI RO TRIỂN KHAI · ĐÓNG M0 · MỞ M3 | `docs/reports/M0-HYGIENE-TO-M3-20260827.md` | SẠCH | sha256:d4aa4fb4 |
+| 26 | 27/08/2026 | [`M0-MENU-SECURITY-CONTINUE-20260827.md`](M0-MENU-SECURITY-CONTINUE-20260827.md) | báo cáo | BÁO CÁO — VÁ LỖI THANH BÊN + TẠM NGƯNG ÁP MẪU QUYỀN + RÀ SOÁT M0 | `docs/reports/M0-MENU-SECURITY-CONTINUE-20260827.md` | SẠCH | sha256:412c165a |
+| 27 | 27/08/2026 | [`M0-ROLLING-CLOSEOUT-DEPLOY-20260827.md`](M0-ROLLING-CLOSEOUT-DEPLOY-20260827.md) | báo cáo | BÁO CÁO — ĐÓNG CUỐN CHIẾU M0 · VÀ VÌ SAO VIỆC TRIỂN KHAI ĐANG MỆT MỎI | `docs/reports/M0-ROLLING-CLOSEOUT-DEPLOY-20260827.md` | SẠCH | sha256:d071c086 |
+| 28 | 27/08/2026 | [`WIREFRAME-CUOI-M0-20260827.md`](WIREFRAME-CUOI-M0-20260827.md) | báo cáo | WIREFRAME CUỐI — GOM ĐIỀU HƯỚNG TÀI CHÍNH + TRUNG TÂM PHÂN QUYỀN | `docs/reports/WIREFRAME-CUOI-M0-20260827.md` | SẠCH | sha256:c92600e3 |
+| 29 | 27/08/2026 | [`WIREFRAME-DA-SUA-M0-20260827.md`](WIREFRAME-DA-SUA-M0-20260827.md) | báo cáo | WIREFRAME ĐÃ SỬA — THANH BÊN + TRUNG TÂM PHÂN QUYỀN | `docs/reports/WIREFRAME-DA-SUA-M0-20260827.md` | SẠCH | sha256:5c6f2a6f |
+| 30 | 26/08/2026 | [`GOI-QUYET-DINH-OWNER-LUOT-SAU-20260826.md`](GOI-QUYET-DINH-OWNER-LUOT-SAU-20260826.md) | báo cáo | GÓI QUYẾT ĐỊNH CHỦ DỰ ÁN — LƯỢT SAU · 26/08/2026 | `docs/reports/OWNER-DECISION-PACK-NEXT-20260826.md` | SẠCH | sha256:1a433c85 |
+| 31 | 26/08/2026 | [`KHEP-VONG-DEBT-116-119-20260826.md`](KHEP-VONG-DEBT-116-119-20260826.md) | báo cáo | KHÉP VÒNG 'DEBT-119' + 'DEBT-116' — THI HÀNH QUYẾT ĐỊNH OWNER 26/08/2026 | `docs/reports/KHEP-VONG-DEBT-116-119-20260826.md` | SẠCH | sha256:7523fa26 |
+| 32 | 26/08/2026 | [`KHEP-VONG-LUAT-SKILL-TOOL-20260826.md`](KHEP-VONG-LUAT-SKILL-TOOL-20260826.md) | báo cáo | KHÉP VÒNG LUẬT · KỸ NĂNG · CÔNG CỤ · MẶT PHẲNG ĐIỀU KHIỂN | `docs/reports/KHEP-VONG-LUAT-SKILL-TOOL-20260826.md` | SẠCH | sha256:e7ec101a |
+| 33 | 26/08/2026 | [`PHASE1-BATCH1-M0-RBAC-MENU-20260826.md`](PHASE1-BATCH1-M0-RBAC-MENU-20260826.md) | báo cáo | PHASE 1 · BATCH 1 — M0: TRUY CẬP, PHÂN QUYỀN VÀ MENU | `docs/reports/PHASE1-BATCH1-M0-RBAC-MENU-20260826.md` | SẠCH | sha256:db4ce31e |
+| 34 | 25/08/2026 | [`BAO-CAO-TONG-LUC-VA-KE-HOACH-HOP-NHAT-20260825.md`](BAO-CAO-TONG-LUC-VA-KE-HOACH-HOP-NHAT-20260825.md) | báo cáo | BÁO CÁO TỔNG LỰC HỢP NHẤT + KẾ HOẠCH TỔNG LỰC — 25/08/2026 (bản công khai đã lọc) | `docs/reports/BAO-CAO-TONG-LUC-VA-KE-HOACH-HOP-NHAT-20260825.md` | SẠCH | sha256:cd678744 |
+| 35 | 25/08/2026 | [`GOI-BAN-GIAO-NOTION-20260825.md`](GOI-BAN-GIAO-NOTION-20260825.md) | báo cáo | GÓI BÀN GIAO NOTION — PHIÊN 25/08/2026 | `docs/GOI-BAN-GIAO-NOTION-20260825.md` | SẠCH | sha256:46dd4573 |
+| 36 | 25/08/2026 | [`GOI-QUYET-DINH-PHA4-PHA5-20260825.md`](GOI-QUYET-DINH-PHA4-PHA5-20260825.md) | báo cáo | GÓI QUYẾT ĐỊNH PHA 4 + PHA 5 — 25/08/2026 | `docs/reports/GOI-QUYET-DINH-PHA4-PHA5-20260825.md` | SẠCH | sha256:e25c426f |
+| 37 | 25/08/2026 | [`KE-HOACH-HOP-NHAT-10-PHIEN-20260825.md`](KE-HOACH-HOP-NHAT-10-PHIEN-20260825.md) | báo cáo | KẾ HOẠCH HỢP NHẤT 10 PHIÊN CLAUDE CODE — 25/08/2026 (bản công khai đã lọc) | `docs/reports/KE-HOACH-HOP-NHAT-10-PHIEN-20260825.md` | SẠCH | sha256:5fe8348f |
+| 38 | 25/08/2026 | [`KHO-TRAI-CONG-THUC-THAT-TAN-PHAT-20260825.md`](KHO-TRAI-CONG-THUC-THAT-TAN-PHAT-20260825.md) | báo cáo | CÔNG THỨC KHỔ TRẢI THẬT CỦA TÂN PHÁT — RÚT TỪ TÀI LIỆU CHỦ DỰ ÁN CHỈ | `docs/reports/KHO-TRAI-CONG-THUC-THAT-TAN-PHAT-20260825.md` | SẠCH | sha256:c0585ad9 |
+| 39 | 25/08/2026 | [`PHA-C3-1-DONG-CHUAN-NGUON-SU-THAT-20260825.md`](PHA-C3-1-DONG-CHUAN-NGUON-SU-THAT-20260825.md) | báo cáo | PHA C3.1 — ĐÓNG CHUẨN NGUỒN SỰ THẬT · CHÍNH SÁCH CSDL · 101 BẢNG · BÀN GIAO NOTION | `docs/reports/PHA-C3-1-DONG-CHUAN-NGUON-SU-THAT-20260825.md` | SẠCH | sha256:0c28133b |
+| 40 | 25/08/2026 | [`PLAN-TINH-GIA-20260825.md`](PLAN-TINH-GIA-20260825.md) | báo cáo | PLAN — HẠNG MỤC TÍNH GIÁ · 'PL-ERP-TINH-GIA-20260825' | `docs/PLAN-TINH-GIA.md` | SẠCH | sha256:c0f40998 |
+| 41 | 24/08/2026 | [`PHA-C3-AUDIT-TRANG-THAI-HIEN-HANH-20260824.md`](PHA-C3-AUDIT-TRANG-THAI-HIEN-HANH-20260824.md) | báo cáo | PHA C3 — AUDIT SỰ THẬT HIỆN HÀNH · XỬ LÝ CUỐN CHIẾU | `docs/reports/PHA-C3-CURRENT-STATE-AUDIT-20260824.md` | SẠCH | sha256:5fe97254 |
+| 42 | 23/08/2026 | [`CHUOI-LUAT-SKILL-UI-20260823.md`](CHUOI-LUAT-SKILL-UI-20260823.md) | báo cáo | CHUỖI LUẬT → SKILL → GIAO DIỆN — CHỖ ĐỨT, SỐ ĐO, KẾ HOẠCH | `docs/reports/CHUOI-LUAT-SKILL-UI-20260823.md` | SẠCH | sha256:32f03e74 |
+| 43 | 23/08/2026 | [`HOP-NHAT-TONG-HOP-SKILL-VA-PHIEN-LUAT-20260823.md`](HOP-NHAT-TONG-HOP-SKILL-VA-PHIEN-LUAT-20260823.md) | báo cáo | HỢP NHẤT NGỮ CẢNH — PHIÊN "TỔNG HỢP SKILL" ↔ PHIÊN LUẬT · KẾ HOẠCH MỘT LƯỢT | `docs/reports/HOP-NHAT-TONG-HOP-SKILL-VA-PHIEN-LUAT-20260823.md` | SẠCH | sha256:139f47a8 |
+| 44 | 23/08/2026 | [`LUAT-SKILL-UI-GOP-20260823.md`](LUAT-SKILL-UI-GOP-20260823.md) | báo cáo | CHUẨN HOÁ LUẬT + KỸ NĂNG + GIAO DIỆN — MỘT LƯỢT | `docs/reports/LUAT-SKILL-UI-GOP-20260823.md` | SẠCH | sha256:18adf4b0 |
+| 45 | 23/08/2026 | [`PHA-A-NGUON-GOC-2-DONG-SAI-SKILLS-YML-20260823.md`](PHA-A-NGUON-GOC-2-DONG-SAI-SKILLS-YML-20260823.md) | báo cáo | PHA A — ĐIỀU TRA NGUỒN GỐC 2 DÒNG SAI TRONG 'skills.yml' | `docs/reports/PHA-A-NGUON-GOC-2-DONG-SAI-SKILLS-YML-20260823.md` | SẠCH | sha256:6987afd0 |
+| 46 | 23/08/2026 | [`PHA-B-B2A-XONG-B2B-DUNG-20260823.md`](PHA-B-B2A-XONG-B2B-DUNG-20260823.md) | báo cáo | PHA B — B2A HOÀN TẤT · B2B DỪNG theo điều 8 | `docs/reports/PHA-B-B2A-XONG-B2B-DUNG-20260823.md` | SẠCH | sha256:4792c763 |
+| 47 | 23/08/2026 | [`PHA-B-HOAN-TAT-20260823.md`](PHA-B-HOAN-TAT-20260823.md) | báo cáo | PHA B — HOÀN TẤT · Vá gốc registry kỹ năng, tách trục hiệu lực nội dung | `docs/reports/PHA-B-HOAN-TAT-20260823.md` | SẠCH | sha256:1369953b |
+| 48 | 23/08/2026 | [`PHA-B-STOP-B1-TRUONG-THU-HAI-HUT-LICH-SU-20260823.md`](PHA-B-STOP-B1-TRUONG-THU-HAI-HUT-LICH-SU-20260823.md) | báo cáo | PHA B — DỪNG TẠI B1 · Phát hiện trường thứ hai hút dữ liệu từ mục lịch sử | `docs/reports/PHA-B-STOP-B1-TRUONG-THU-HAI-HUT-LICH-SU-20260823.md` | SẠCH | sha256:d06cd584 |
+| 49 | 20/08/2026 | [`AUDIT-FK-NGUOI-VA-CUSTOMER-OWNERSHIP-2026-08-20.md`](AUDIT-FK-NGUOI-VA-CUSTOMER-OWNERSHIP-2026-08-20.md) | báo cáo | AUDIT FK 'useraccount' & CUSTOMER OWNERSHIP — 20/08/2026 | `docs/AUDIT-FK-NGUOI-VA-CUSTOMER-OWNERSHIP-2026-08-20.md` | SẠCH | sha256:1974b9fb |
+| 50 | 20/08/2026 | [`AUDIT-TONG-LUC-DOT2-2026-08-20.md`](AUDIT-TONG-LUC-DOT2-2026-08-20.md) | báo cáo | AUDIT TỔNG LỰC ĐỢT 2 — PRODUCTION · M5 · 22 BẢNG · FLOW M3 · NAMING | `docs/AUDIT-TONG-LUC-DOT2-2026-08-20.md` | SẠCH | sha256:54881241 |
+| 51 | 20/08/2026 | [`AUDIT-VAN-HANH-SOM-DOT3-2026-08-20.md`](AUDIT-VAN-HANH-SOM-DOT3-2026-08-20.md) | báo cáo | AUDIT VẬN HÀNH SỚM — ĐỢT 3 · 6 NHÓM TÍNH NĂNG ƯU TIÊN | `docs/AUDIT-VAN-HANH-SOM-DOT3-2026-08-20.md` | SẠCH | sha256:7e539179 |
+| 52 | 20/08/2026 | [`KHOA-NO-BAO-MAT-VA-CONG-20260820.md`](KHOA-NO-BAO-MAT-VA-CONG-20260820.md) | báo cáo | KHOÁ NỢ GẤP — BẢO MẬT & CỔNG TRƯỚC COMMIT | `docs/reports/KHOA-NO-BAO-MAT-VA-CONG-20260820.md` | SẠCH | sha256:4265f061 |
+| 53 | 20/08/2026 | [`LUAT-QUYET-DINH-OWNER-TRONG-PHIEN-20260820.md`](LUAT-QUYET-DINH-OWNER-TRONG-PHIEN-20260820.md) | báo cáo | LUẬT QUYẾT ĐỊNH OWNER TRONG PHIÊN — 'GOV-SESSION-DECISION-001' (§F1b) | `docs/reports/LUAT-QUYET-DINH-OWNER-TRONG-PHIEN-20260820.md` | SẠCH | sha256:392bb7dc |
+| 54 | 19/08/2026 | [`KIEM-CONG-DEM-VA-VA-3-NO-LUAT-20260819.md`](KIEM-CONG-DEM-VA-VA-3-NO-LUAT-20260819.md) | báo cáo | KIỂM CỔNG ĐẾM + VÁ 3 NỢ LUẬT — Doc Version 2.2 → 2.3 | `docs/reports/KIEM-CONG-DEM-VA-VA-3-NO-LUAT-20260819.md` | SẠCH | sha256:3e8eaaa8 |
+| 55 | 19/08/2026 | [`NANG-CAP-LUAT-9-DIEU-VA-CHUAN-UI-20260819.md`](NANG-CAP-LUAT-9-DIEU-VA-CHUAN-UI-20260819.md) | báo cáo | NÂNG CẤP QUẢN TRỊ — 9 LUẬT MỚI + VÁ DỮ LIỆU CHUẨN GIAO DIỆN | `docs/reports/NANG-CAP-LUAT-9-DIEU-VA-CHUAN-UI-20260819.md` | SẠCH | sha256:ed158dc7 |
+| 56 | 19/08/2026 | [`VA-LUAT-VA-BO-SUNG-4-LUAT-20260819.md`](VA-LUAT-VA-BO-SUNG-4-LUAT-20260819.md) | báo cáo | VÁ LUẬT + BỔ SUNG 4 LUẬT MỚI — Doc Version 2.1 → 2.2 | `docs/reports/VA-LUAT-VA-BO-SUNG-4-LUAT-20260819.md` | SẠCH | sha256:96cf00a6 |
+| 57 | 18/08/2026 | [`TU-SOAT-LUAT-UI-20260818.md`](TU-SOAT-LUAT-UI-20260818.md) | báo cáo | TỰ SOÁT LUẬT — CA THẤT BẠI GIAO DIỆN (17–18/08/2026) | `docs/reports/TU-SOAT-LUAT-UI-20260818.md` | SẠCH | sha256:9865414f |
+| 58 | 18/07/2026 | [`UX-COMPLETENESS-REVIEW-20260718.md`](UX-COMPLETENESS-REVIEW-20260718.md) | báo cáo | Rà Soát Toàn Diện — Độ Hoàn Thiện, UI/UX & Phương Án Tối Ưu | `docs/golive/UX-COMPLETENESS-REVIEW-20260718.md` | SẠCH | sha256:3005441c |
+| 59 | 27/06/2026 | [`RBAC-DEEP-AUDIT-20260627.md`](RBAC-DEEP-AUDIT-20260627.md) | báo cáo | 📊 ERP Tân Phát — RBAC Deep Audit V0.219 (27/06/2026) | `docs/golive/RBAC-DEEP-AUDIT-20260627.md` | SẠCH | sha256:1f92f51c |
+| 60 | 15/06/2026 | [`P01-CORRECTION-REPORT-V0217.md`](P01-CORRECTION-REPORT-V0217.md) | báo cáo | 📋 P0.1 Correction Report — V0.217 | `docs/golive/P01-CORRECTION-REPORT-V0217.md` | SẠCH | sha256:5fe146f0 |
+| 61 | 15/06/2026 | [`P01-DISCOVERY-AUDIT-20260615.md`](P01-DISCOVERY-AUDIT-20260615.md) | báo cáo | 🔬 P0.1 Discovery Audit — DB Reality + Code Reality + Conflict Correction | `docs/golive/P01-DISCOVERY-AUDIT.md` | SẠCH | sha256:fefb4717 |
+| 62 | 15/06/2026 | [`P01-FINAL-REPORT-V0218.md`](P01-FINAL-REPORT-V0218.md) | báo cáo | 📋 P0.1 Final Report — V0.218 | `docs/golive/P01-FINAL-REPORT-V0218.md` | SẠCH | sha256:1d139773 |
+| 63 | 15/06/2026 | [`P01-FINAL-SMOKE-TEST-V0218.md`](P01-FINAL-SMOKE-TEST-V0218.md) | báo cáo | 📋 P0.1 Final Smoke Test — V0.218 | `docs/golive/P01-FINAL-SMOKE-TEST-V0218.md` | SẠCH | sha256:eca8ec11 |
+| 64 | 15/06/2026 | [`P01-FLEXIBLE-FOUNDATION-V0218.md`](P01-FLEXIBLE-FOUNDATION-V0218.md) | báo cáo | 📋 P0.1 Flexible Foundation — V0.218 | `docs/golive/P01-FLEXIBLE-FOUNDATION-V0218.md` | SẠCH | sha256:49dbf49a |
+| 65 | 15/06/2026 | [`P01-IMPLEMENTATION-REPORT-V0217.md`](P01-IMPLEMENTATION-REPORT-V0217.md) | báo cáo | 📋 P0.1 Implementation Report — V0.217 | `docs/golive/P01-IMPLEMENTATION-REPORT-V0217.md` | SẠCH | sha256:b117edca |
+| 66 | 15/06/2026 | [`P01-INTERNAL-MINI-PILOT-CLOSEOUT-V0218.md`](P01-INTERNAL-MINI-PILOT-CLOSEOUT-V0218.md) | báo cáo | 📋 P0.1 Internal Mini Pilot Closeout — V0.218 | `docs/golive/P01-INTERNAL-MINI-PILOT-CLOSEOUT-V0218.md` | SẠCH | sha256:e6ecf26b |
+| 67 | 15/06/2026 | [`P01-POST-V0218-PILOT-READINESS-AUDIT.md`](P01-POST-V0218-PILOT-READINESS-AUDIT.md) | báo cáo | 📋 Post V0.218 — Pilot Readiness Audit (Public Summary) | `docs/golive/P01-POST-V0218-PILOT-READINESS-AUDIT.md` | SẠCH | sha256:2c8cc566 |
+| 68 | 15/06/2026 | [`P01-RECONCILIATION-CLOSEOUT-V0218.md`](P01-RECONCILIATION-CLOSEOUT-V0218.md) | báo cáo | 📋 V0.218 Report Reconciliation + Employee Safety Closeout | `docs/golive/P01-RECONCILIATION-CLOSEOUT-V0218.md` | SẠCH | sha256:d5f77b51 |
+| 69 | 15/06/2026 | [`P01-SAFETY-VERIFICATION-V0218.md`](P01-SAFETY-VERIFICATION-V0218.md) | báo cáo | 📋 P0.1 Safety Verification — V0.218 | `docs/golive/P01-SAFETY-VERIFICATION-V0218.md` | SẠCH | sha256:f399060d |
+| 70 | 14/06/2026 | [`DB-REALITY-CHECK-20260614.md`](DB-REALITY-CHECK-20260614.md) | báo cáo | 🔬 DB Reality Check — Go-Live P0 Conflict Audit | `docs/golive/DB-REALITY-CHECK.md` | SẠCH | sha256:c0d7fc3d |
+| 71 | 14/06/2026 | [`DEEP-AUDIT-20260614.md`](DEEP-AUDIT-20260614.md) | báo cáo | 🔬 Deep Audit Report — Go-Live Stage 1 | `docs/golive/DEEP-AUDIT-20260614.md` | SẠCH | sha256:5fe57d71 |
+| 72 | 14/06/2026 | [`GOLIVE-IMPLEMENTATION-P0.md`](GOLIVE-IMPLEMENTATION-P0.md) | báo cáo | 🚀 Go-Live Foundation P0 — Implementation Plan (Public) | `docs/golive/GOLIVE-IMPLEMENTATION-P0.md` | SẠCH | sha256:e4514d63 |
 
-## B. CÔNG KHAI RIÊNG — viết thẳng cho kho này, không có bản trong `docs/` (122)
+## B. CÔNG KHAI RIÊNG — viết thẳng cho kho này, không có bản trong `docs/` (138)
 
 | # | Ngày | Tệp công khai | Loại | Tiêu đề | Rà máy | Dấu băm |
 |---|---|---|---|---|---|---|
-| 1 | 20/12/2026 | [`SAN-SANG-CODE-ERP-20261220.md`](SAN-SANG-CODE-ERP-20261220.md) | báo cáo | SẴN SÀNG VÀO CODE ERP — DỌN NỐT VIỆC TỒN · 20/12/2026 (đợt 3) | SẠCH | sha256:ea766f1e |
-| 2 | 11/09/2026 | [`ban-in-bao-gia-20260911/01-minh-hoa-01-dong.html`](ban-in-bao-gia-20260911/01-minh-hoa-01-dong.html) | trang in | — | SẠCH | sha256:4447c3f1 |
-| 3 | 11/09/2026 | [`ban-in-bao-gia-20260911/01-minh-hoa-01-dong.pdf`](ban-in-bao-gia-20260911/01-minh-hoa-01-dong.pdf) | PDF | — | ẢNH/PDF — RÀ TAY | sha256:4470ab36 |
-| 4 | 11/09/2026 | [`ban-in-bao-gia-20260911/01-minh-hoa-01-dong.png`](ban-in-bao-gia-20260911/01-minh-hoa-01-dong.png) | ảnh | — | ẢNH/PDF — RÀ TAY | sha256:f8c513d7 |
-| 5 | 11/09/2026 | [`ban-in-bao-gia-20260911/02-minh-hoa-05-dong.html`](ban-in-bao-gia-20260911/02-minh-hoa-05-dong.html) | trang in | — | SẠCH | sha256:bbb8a92f |
-| 6 | 11/09/2026 | [`ban-in-bao-gia-20260911/02-minh-hoa-05-dong.pdf`](ban-in-bao-gia-20260911/02-minh-hoa-05-dong.pdf) | PDF | — | ẢNH/PDF — RÀ TAY | sha256:fbc28980 |
-| 7 | 11/09/2026 | [`ban-in-bao-gia-20260911/02-minh-hoa-05-dong.png`](ban-in-bao-gia-20260911/02-minh-hoa-05-dong.png) | ảnh | — | ẢNH/PDF — RÀ TAY | sha256:14bd2e2d |
-| 8 | 11/09/2026 | [`ban-in-bao-gia-20260911/03-minh-hoa-20-dong.html`](ban-in-bao-gia-20260911/03-minh-hoa-20-dong.html) | trang in | — | SẠCH | sha256:f52cc0a2 |
-| 9 | 11/09/2026 | [`ban-in-bao-gia-20260911/03-minh-hoa-20-dong.pdf`](ban-in-bao-gia-20260911/03-minh-hoa-20-dong.pdf) | PDF | — | ẢNH/PDF — RÀ TAY | sha256:c305024b |
-| 10 | 11/09/2026 | [`ban-in-bao-gia-20260911/03-minh-hoa-20-dong.png`](ban-in-bao-gia-20260911/03-minh-hoa-20-dong.png) | ảnh | — | ẢNH/PDF — RÀ TAY | sha256:17b8f8e4 |
-| 11 | 11/09/2026 | [`ban-in-bao-gia-20260911/04-minh-hoa-30-dong.html`](ban-in-bao-gia-20260911/04-minh-hoa-30-dong.html) | trang in | — | SẠCH | sha256:8e073194 |
-| 12 | 11/09/2026 | [`ban-in-bao-gia-20260911/04-minh-hoa-30-dong.pdf`](ban-in-bao-gia-20260911/04-minh-hoa-30-dong.pdf) | PDF | — | ẢNH/PDF — RÀ TAY | sha256:b2e0f5b9 |
-| 13 | 11/09/2026 | [`ban-in-bao-gia-20260911/04-minh-hoa-30-dong.png`](ban-in-bao-gia-20260911/04-minh-hoa-30-dong.png) | ảnh | — | ẢNH/PDF — RÀ TAY | sha256:46e5d5ba |
-| 14 | 11/09/2026 | [`ban-in-bao-gia-20260911/05-minh-hoa-ban-nhap-co-dau-chim.html`](ban-in-bao-gia-20260911/05-minh-hoa-ban-nhap-co-dau-chim.html) | trang in | — | SẠCH | sha256:18a6e907 |
-| 15 | 11/09/2026 | [`ban-in-bao-gia-20260911/05-minh-hoa-ban-nhap-co-dau-chim.pdf`](ban-in-bao-gia-20260911/05-minh-hoa-ban-nhap-co-dau-chim.pdf) | PDF | — | ẢNH/PDF — RÀ TAY | sha256:0c38e608 |
-| 16 | 11/09/2026 | [`ban-in-bao-gia-20260911/05-minh-hoa-ban-nhap-co-dau-chim.png`](ban-in-bao-gia-20260911/05-minh-hoa-ban-nhap-co-dau-chim.png) | ảnh | — | ẢNH/PDF — RÀ TAY | sha256:6c68f633 |
-| 17 | 11/09/2026 | [`ban-in-bao-gia-20260911/README.md`](ban-in-bao-gia-20260911/README.md) | báo cáo | BỘ DUYỆT BỐ CỤC BẢN IN BÁO GIÁ — 11/09/2026 | SẠCH | sha256:7121dc90 |
-| 18 | 09/09/2026 | [`ERP-SKILL-CROSS-SYSTEM-ORCHESTRATION-CLOSEOUT-009-20260909.json`](ERP-SKILL-CROSS-SYSTEM-ORCHESTRATION-CLOSEOUT-009-20260909.json) | dữ liệu | — | SẠCH | sha256:ae8e7e34 |
-| 19 | 09/09/2026 | [`ERP-SKILL-CROSS-SYSTEM-ORCHESTRATION-CLOSEOUT-009-20260909.md`](ERP-SKILL-CROSS-SYSTEM-ORCHESTRATION-CLOSEOUT-009-20260909.md) | báo cáo | ĐÓNG CHUẨN HỆ ĐIỀU PHỐI KỸ NĂNG LIÊN HỆ THỐNG — 09/09/2026 | SẠCH | sha256:76474704 |
-| 20 | 09/09/2026 | [`ERP-SKILL-CROSS-SYSTEM-ORCHESTRATION-CLOSEOUT-009-20260909.sha256`](ERP-SKILL-CROSS-SYSTEM-ORCHESTRATION-CLOSEOUT-009-20260909.sha256) | dấu băm | — | SẠCH | sha256:1f44d3cf |
-| 21 | 09/09/2026 | [`ERP-SKILL-CROSS-SYSTEM-ORCHESTRATION-CLOSEOUT-009-R1-20260909.json`](ERP-SKILL-CROSS-SYSTEM-ORCHESTRATION-CLOSEOUT-009-R1-20260909.json) | dữ liệu | — | SẠCH | sha256:59aa0d09 |
-| 22 | 09/09/2026 | [`ERP-SKILL-CROSS-SYSTEM-ORCHESTRATION-CLOSEOUT-009-R1-20260909.md`](ERP-SKILL-CROSS-SYSTEM-ORCHESTRATION-CLOSEOUT-009-R1-20260909.md) | báo cáo | ĐÍNH CHÍNH VÀ THAY THẾ — ĐÓNG CHUẨN HỆ ĐIỀU PHỐI KỸ NĂNG (BẢN R1) — 09/09/2026 | SẠCH | sha256:860303b5 |
-| 23 | 09/09/2026 | [`ERP-SKILL-CROSS-SYSTEM-ORCHESTRATION-CLOSEOUT-009-R1-20260909.sha256`](ERP-SKILL-CROSS-SYSTEM-ORCHESTRATION-CLOSEOUT-009-R1-20260909.sha256) | dấu băm | — | SẠCH | sha256:1458182e |
-| 24 | 09/09/2026 | [`ERP-SKILL-CROSS-SYSTEM-ORCHESTRATION-CLOSEOUT-009-R2-20260909.json`](ERP-SKILL-CROSS-SYSTEM-ORCHESTRATION-CLOSEOUT-009-R2-20260909.json) | dữ liệu | — | SẠCH | sha256:3aba8ba2 |
-| 25 | 09/09/2026 | [`ERP-SKILL-CROSS-SYSTEM-ORCHESTRATION-CLOSEOUT-009-R2-20260909.md`](ERP-SKILL-CROSS-SYSTEM-ORCHESTRATION-CLOSEOUT-009-R2-20260909.md) | báo cáo | ĐÍNH CHÍNH VÀ THAY THẾ — VÁ NHẤT QUÁN CUỐI CÙNG (BẢN R2) — 09/09/2026 | SẠCH | sha256:8d1e0514 |
-| 26 | 09/09/2026 | [`ERP-SKILL-CROSS-SYSTEM-ORCHESTRATION-CLOSEOUT-009-R2-20260909.sha256`](ERP-SKILL-CROSS-SYSTEM-ORCHESTRATION-CLOSEOUT-009-R2-20260909.sha256) | dấu băm | — | SẠCH | sha256:b1e4f7ae |
-| 27 | 07/09/2026 | [`SIET-BO-DINH-TUYEN-KY-NANG-20260907.json`](SIET-BO-DINH-TUYEN-KY-NANG-20260907.json) | dữ liệu | — | SẠCH | sha256:60126cc1 |
-| 28 | 07/09/2026 | [`SIET-BO-DINH-TUYEN-KY-NANG-20260907.md`](SIET-BO-DINH-TUYEN-KY-NANG-20260907.md) | báo cáo | SIẾT BỘ ĐỊNH TUYẾN KỸ NĂNG — RÀ NGỮ NGHĨA TOÀN BỘ 128 KỸ NĂNG — 07/09/2026 | SẠCH | sha256:900f7591 |
-| 29 | 07/09/2026 | [`SIET-BO-DINH-TUYEN-KY-NANG-20260907.sha256`](SIET-BO-DINH-TUYEN-KY-NANG-20260907.sha256) | dấu băm | — | SẠCH | sha256:65ad0c00 |
-| 30 | 07/09/2026 | [`SKILL-ROUTER-CO-VAN-VA-KIEM-KE-20260907.md`](SKILL-ROUTER-CO-VAN-VA-KIEM-KE-20260907.md) | báo cáo | BỘ ĐỊNH TUYẾN KỸ NĂNG CỐ VẤN + KIỂM KÊ TOÀN KHO — 07/09/2026 | SẠCH | sha256:770c567c |
-| 31 | 06/09/2026 | [`BAO-CAO-HOI-TU-VA-NGHIEM-THU-M1-20260906.md`](BAO-CAO-HOI-TU-VA-NGHIEM-THU-M1-20260906.md) | báo cáo | BÁO CÁO — KIỂM HỘI TỤ BA NƠI · DỌN TÀI LIỆU LỖI THỜI · ĐO NGHIỆM THU M1 (06/09/2026) | SẠCH | sha256:33bc5190 |
-| 32 | 06/09/2026 | [`BAO-CAO-TU-SOAT-VA-THI-HANH-TIEU-CHUAN-20260906.md`](BAO-CAO-TU-SOAT-VA-THI-HANH-TIEU-CHUAN-20260906.md) | báo cáo | BÁO CÁO — TỰ SOÁT ĐỐI KHÁNG & THI HÀNH TIÊU CHUẨN ĐÃ KHOÁ (06/09/2026) | SẠCH | sha256:6ebe06f2 |
-| 33 | 06/09/2026 | [`GOVERNANCE-LOG.md`](GOVERNANCE-LOG.md) | báo cáo | 🔒 Governance Log — ERP Tân Phát | SẠCH | sha256:821dec1a |
-| 34 | 05/09/2026 | [`BAO-CAO-CHOT-LUAT-BI-MAT-VA-AUDIT-SSOT-20260905.md`](BAO-CAO-CHOT-LUAT-BI-MAT-VA-AUDIT-SSOT-20260905.md) | báo cáo | BÁO CÁO — CHỐT LUẬT BÍ MẬT & AUDIT CHUẨN GIAO DIỆN (05/09/2026) | SẠCH | sha256:51ecc676 |
-| 35 | 04/09/2026 | [`AUDIT-DEEP-SKILL-CONSOLIDATION-20260904-ERRATA.md`](AUDIT-DEEP-SKILL-CONSOLIDATION-20260904-ERRATA.md) | báo cáo | ĐÍNH CHÍNH BÁO CÁO AUDIT SÂU 13 KỸ NĂNG | SẠCH | sha256:03fc2bad |
-| 36 | 04/09/2026 | [`AUDIT-DEEP-SKILL-CONSOLIDATION-20260904.json`](AUDIT-DEEP-SKILL-CONSOLIDATION-20260904.json) | dữ liệu | — | SẠCH | sha256:928ad68d |
-| 37 | 04/09/2026 | [`AUDIT-DEEP-SKILL-CONSOLIDATION-20260904.md`](AUDIT-DEEP-SKILL-CONSOLIDATION-20260904.md) | báo cáo | AUDIT SÂU 13 KỸ NĂNG — BẢO TOÀN, NÂNG CẤP VÀ ĐỊNH TUYẾN | SẠCH | sha256:eaf72353 |
-| 38 | 04/09/2026 | [`AUDIT-DEEP-SKILL-CONSOLIDATION-20260904.sha256`](AUDIT-DEEP-SKILL-CONSOLIDATION-20260904.sha256) | dấu băm | — | SẠCH | sha256:643fbfda |
-| 39 | 04/09/2026 | [`BAO-CAO-CHUAN-HOA-DAU-BANG-TOAN-HE-20260904.md`](BAO-CAO-CHUAN-HOA-DAU-BANG-TOAN-HE-20260904.md) | báo cáo | BÁO CÁO — ĐẦU BẢNG CAM: TỪ "GHIM NHƯNG TRONG SUỐT" ĐẾN MỘT CHUẨN DUY NHẤT CHO TOÀN HỆ (04/09/2026) | SẠCH | sha256:f8f2ecab |
-| 40 | 04/09/2026 | [`ERP-SKILL-ROUTING-CANARY-005-20260904.json`](ERP-SKILL-ROUTING-CANARY-005-20260904.json) | dữ liệu | — | SẠCH | sha256:f804c37a |
-| 41 | 04/09/2026 | [`ERP-SKILL-ROUTING-CANARY-005-20260904.md`](ERP-SKILL-ROUTING-CANARY-005-20260904.md) | báo cáo | CHUẨN ĐỊNH TUYẾN KỸ NĂNG · ĐO THỬ CURSOR · KẾ HOẠCH NÂNG CẤP 11 KỸ NĂNG | SẠCH | sha256:b028b496 |
-| 42 | 04/09/2026 | [`ERP-SKILL-ROUTING-CANARY-005-20260904.sha256`](ERP-SKILL-ROUTING-CANARY-005-20260904.sha256) | dấu băm | — | SẠCH | sha256:3fa5f77f |
-| 43 | 04/09/2026 | [`FIX-M0-CAU-HINH-QUY-TRINH-KHONG-LAM-SAP-PHAN-QUYEN-20260904.md`](FIX-M0-CAU-HINH-QUY-TRINH-KHONG-LAM-SAP-PHAN-QUYEN-20260904.md) | báo cáo | VÁ LỖI — CẤU HÌNH QUY TRÌNH HỎNG KHÔNG CÒN LÀM SẬP MÀN PHÂN QUYỀN | SẠCH | sha256:20710740 |
-| 44 | 04/09/2026 | [`SKILL-CATALOG-ERP-20260904.json`](SKILL-CATALOG-ERP-20260904.json) | dữ liệu | — | SẠCH | sha256:4867cbff |
-| 45 | 04/09/2026 | [`SKILL-CATALOG-ERP-20260904.md`](SKILL-CATALOG-ERP-20260904.md) | báo cáo | DANH MỤC CHI TIẾT TOÀN BỘ KỸ NĂNG AGENT IDE — ERP TÂN PHÁT | SẠCH | sha256:85b0da73 |
-| 46 | 04/09/2026 | [`SKILL-CATALOG-ERP-20260904.sha256`](SKILL-CATALOG-ERP-20260904.sha256) | dấu băm | — | SẠCH | sha256:ca77b504 |
-| 47 | 03/09/2026 | [`AUDIT-KHA-NANG-KICH-HOAT-KY-NANG-20260903.md`](AUDIT-KHA-NANG-KICH-HOAT-KY-NANG-20260903.md) | báo cáo | AUDIT — KHẢ NĂNG VẬN DỤNG · CÁCH VẬN HÀNH · TỰ KÍCH HOẠT · TƯƠNG THÍCH CỦA THƯ VIỆN KỸ NĂNG | SẠCH | sha256:bfeb0bae |
-| 48 | 03/09/2026 | [`BAO-CAO-UI-KHACH-HANG-NAM-SUA-20260903.md`](BAO-CAO-UI-KHACH-HANG-NAM-SUA-20260903.md) | báo cáo | BÁO CÁO — NĂM YÊU CẦU GIAO DIỆN OWNER NGÀY 03/09/2026 | SẠCH | sha256:1803f927 |
-| 49 | 01/09/2026 | [`TONG-LUC-LUOT-HAI-01-09-2026-XU-LY-DUT-DIEM.md`](TONG-LUC-LUOT-HAI-01-09-2026-XU-LY-DUT-DIEM.md) | báo cáo | BÁO CÁO TỔNG LỰC — LƯỢT HAI NGÀY 01/09/2026 | SẠCH | sha256:d3ebe548 |
-| 50 | 01/09/2026 | [`TONG-LUC-PHIEN-01-09-2026-VA-GOI-BAN-GIAO-NOTION.md`](TONG-LUC-PHIEN-01-09-2026-VA-GOI-BAN-GIAO-NOTION.md) | báo cáo | BÁO CÁO TỔNG LỰC PHIÊN 01/09/2026 — VÀ GÓI BÀN GIAO CHO AGENT NOTION | SẠCH | sha256:574e713b |
-| 51 | 01/09/2026 | [`WP-SEP01-TIEN-DO-PREFLIGHT-VA-PHA-X-01-09-2026.md`](WP-SEP01-TIEN-DO-PREFLIGHT-VA-PHA-X-01-09-2026.md) | báo cáo | 'WP-ERP-SEP01' — BÁO CÁO TIẾN ĐỘ: PREFLIGHT · ĐỊNH DANH PHÁT HÀNH · PHA X | SẠCH | sha256:04a5bf8e |
-| 52 | 31/08/2026 | [`DONG-BO-HAI-MOI-TRUONG-VA-MAN-NHOM-UNIVERSAL-20260831.md`](DONG-BO-HAI-MOI-TRUONG-VA-MAN-NHOM-UNIVERSAL-20260831.md) | báo cáo | ĐỒNG BỘ HAI MÔI TRƯỜNG · VÀ LÀM LẠI MÀN DANH MỤC NHÓM | SẠCH | sha256:450c3203 |
-| 53 | 31/08/2026 | [`M0-PHAN-QUYEN-LUOT-BA-VA-VA-LO-CONG-20260831.md`](M0-PHAN-QUYEN-LUOT-BA-VA-VA-LO-CONG-20260831.md) | báo cáo | MÀN PHÂN QUYỀN — LƯỢT BA, VÀ VÁ LỖ TRONG CHÍNH CỔNG NGHIỆM THU | SẠCH | sha256:d14234ff |
-| 54 | 25/08/2026 | [`BAO-CAO-HOP-NHAT-MOT-LUONG-20260825.md`](BAO-CAO-HOP-NHAT-MOT-LUONG-20260825.md) | báo cáo | BÁO CÁO HỢP NHẤT MỘT LUỒNG — 25/08/2026 | SẠCH | sha256:a204682b |
-| 55 | 25/08/2026 | [`GOI-QUYET-DINH-CHU-DU-AN-20260825.md`](GOI-QUYET-DINH-CHU-DU-AN-20260825.md) | báo cáo | GÓI QUYẾT ĐỊNH CHO CHỦ DỰ ÁN — 25/08/2026 · BẢN CÔNG KHAI | SẠCH | sha256:56007bfd |
-| 56 | 25/08/2026 | [`PHU-CAP-LINH-HOAT-VA-BA-PHAT-HIEN-20260825.md`](PHU-CAP-LINH-HOAT-VA-BA-PHAT-HIEN-20260825.md) | báo cáo | PHỤ CẤP LINH HOẠT + BA PHÁT HIỆN LỚN VỀ TÍNH GIÁ — 25/08/2026 | SẠCH | sha256:6df74543 |
-| 57 | 25/08/2026 | [`THI-HANH-QUYET-DINH-OWNER-20260825.md`](THI-HANH-QUYET-DINH-OWNER-20260825.md) | báo cáo | THI HÀNH QUYẾT ĐỊNH CHỦ DỰ ÁN — 25/08/2026 | SẠCH | sha256:40e50e04 |
-| 58 | 24/08/2026 | [`PHA-C-DONG-SO-CONTEXT7-TRIGGER-CHONG-TRUNG-MA-20260824.md`](PHA-C-DONG-SO-CONTEXT7-TRIGGER-CHONG-TRUNG-MA-20260824.md) | báo cáo | PHA C — ĐÓNG SỔ PHA B · ĐIỀU KIỆN GỌI CONTEXT7 · CHỐNG TRÙNG MÃ SỔ | SẠCH | sha256:a4b82d0b |
-| 59 | 23/08/2026 | [`AUDIT-DO-RONG-LUAT-CONG-KHAI-20260823.md`](AUDIT-DO-RONG-LUAT-CONG-KHAI-20260823.md) | báo cáo | RÀ SOÁT ĐỘ RỖNG CỦA BỘ LUẬT QUẢN TRỊ — 23/08/2026 · BẢN CÔNG KHAI | SẠCH | sha256:964856cc |
-| 60 | 23/08/2026 | [`DOT-5-QUYEN-CHUYEN-TRANG-THAI-20260823.md`](DOT-5-QUYEN-CHUYEN-TRANG-THAI-20260823.md) | báo cáo | ĐỢT 5 — QUYỀN CHUYỂN TRẠNG THÁI THEO TỪNG BƯỚC | SẠCH | sha256:8d02e059 |
-| 61 | 23/08/2026 | [`KHAO-SAT-GOLIVE-BAN-HANG-20260823.md`](KHAO-SAT-GOLIVE-BAN-HANG-20260823.md) | báo cáo | KHẢO SÁT TRƯỚC KHI ĐƯA CHUỖI BÁN HÀNG VÀO VẬN HÀNH THẬT | SẠCH | sha256:7f18f659 |
-| 62 | 23/08/2026 | [`PHAN-QUYEN-THEO-VAI-TRO-20260823.md`](PHAN-QUYEN-THEO-VAI-TRO-20260823.md) | báo cáo | PHÂN QUYỀN THEO VAI TRÒ — KHÔNG THEO CHỨC DANH | SẠCH | sha256:75699ffb |
-| 63 | 23/08/2026 | [`PHAT-HANH-V1.00.353-VA-354-20260823.md`](PHAT-HANH-V1.00.353-VA-354-20260823.md) | báo cáo | ✅ ĐÃ PHÁT HÀNH — V1.00.353 và V1.00.354 (23/08/2026) | SẠCH | sha256:a27b3536 |
-| 64 | 23/08/2026 | [`PHAT-HANH-V1.00.355-TACH-BIEU-MAU-KHOI-HE-THONG-20260823.md`](PHAT-HANH-V1.00.355-TACH-BIEU-MAU-KHOI-HE-THONG-20260823.md) | báo cáo | ✅ ĐÃ PHÁT HÀNH V1.00.355 — TÁCH BIỂU MẪU KHỎI NHÓM HỆ THỐNG | SẠCH | sha256:62db044b |
-| 65 | 23/08/2026 | [`RA-BIEU-MAU-VA-TRANG-THAI-PHAT-HANH-20260823.md`](RA-BIEU-MAU-VA-TRANG-THAI-PHAT-HANH-20260823.md) | báo cáo | RÀ BIỂU MẪU / MẪU IN + TRẠNG THÁI PHÁT HÀNH V1.00.353 | SẠCH | sha256:1810f2ec |
-| 66 | 23/08/2026 | [`THI-CONG-GOLIVE-BAN-HANG-DOT-A-D-20260823.md`](THI-CONG-GOLIVE-BAN-HANG-DOT-A-D-20260823.md) | báo cáo | THI CÔNG GO-LIVE CHUỖI BÁN HÀNG — 4 ĐỢT A · B · C · D | SẠCH | sha256:6b92d3f5 |
-| 67 | 23/08/2026 | [`UI-AUDIT-TONG-LUC-20260823.md`](UI-AUDIT-TONG-LUC-20260823.md) | báo cáo | AUDIT TỔNG LỰC — TOÀN BỘ YÊU CẦU UI & CHUẨN GIAO DIỆN | SẠCH | sha256:36436b93 |
-| 68 | 23/08/2026 | [`UI-DOC-CHOT-CHUAN-20260823.md`](UI-DOC-CHOT-CHUAN-20260823.md) | báo cáo | CHỐT CHUẨN GIAO DIỆN — GHI 15 QUYẾT ĐỊNH OWNER VÀO TÀI LIỆU | SẠCH | sha256:b67d46e0 |
-| 69 | 22/08/2026 | [`NAP-DANH-MUC-NEN-VA-TAI-KHOAN-20260822.md`](NAP-DANH-MUC-NEN-VA-TAI-KHOAN-20260822.md) | báo cáo | NẠP 3 DANH MỤC NỀN LÊN HỆ THỐNG VẬN HÀNH + KHỞI TẠO TÀI KHOẢN | SẠCH | sha256:05f5cc94 |
-| 70 | 22/08/2026 | [`PHAT-HANH-V1.00.351-20260822.md`](PHAT-HANH-V1.00.351-20260822.md) | báo cáo | PHÁT HÀNH V1.00.351 — ẨN HỒ SƠ ĐÃ NGHỈ VIỆC KHỎI DANH SÁCH LÀM VIỆC | SẠCH | sha256:6fb0f604 |
-| 71 | 22/08/2026 | [`PHAT-HANH-V1.00.352-DOI-MAT-KHAU-20260822.md`](PHAT-HANH-V1.00.352-DOI-MAT-KHAU-20260822.md) | báo cáo | PHÁT HÀNH V1.00.352 — NGƯỜI DÙNG TỰ ĐỔI ĐƯỢC MẬT KHẨU | SẠCH | sha256:6b791adc |
-| 72 | 21/08/2026 | [`CONG-DUYET-GIA-M3-VA-STOP-TINH-GIA-20260821.md`](CONG-DUYET-GIA-M3-VA-STOP-TINH-GIA-20260821.md) | báo cáo | CỔNG DUYỆT GIÁ M3 + DỪNG NHÓM TÍNH GIÁ — 21/08/2026 | SẠCH | sha256:98fd9969 |
-| 73 | 21/08/2026 | [`IMPORT-DANH-MUC-NEN-LOCAL-20260821.md`](IMPORT-DANH-MUC-NEN-LOCAL-20260821.md) | báo cáo | 📥 NẠP 3 DANH MỤC NỀN TỪ HỆ THỐNG CŨ (AppSheet) → ERP — KẾT QUẢ TRÊN MÁY PHÁT TRIỂN · 21/08/2026 | SẠCH | sha256:2125d0ed |
-| 74 | 21/08/2026 | [`IMPORT-PLAN-V5-9-DIEM-CHO-DUYET-20260821.md`](IMPORT-PLAN-V5-9-DIEM-CHO-DUYET-20260821.md) | báo cáo | 📋 KẾ HOẠCH IMPORT DANH MỤC NỀN (v5) — 9 ĐIỂM CHỜ OWNER DUYỆT · 21/08/2026 | SẠCH | sha256:68551842 |
-| 75 | 20/08/2026 | [`LUAT-QUAN-TRI-20260820/CLAUDE.md.anh-chup.txt`](LUAT-QUAN-TRI-20260820/CLAUDE.md.anh-chup.txt) | ảnh chụp luật | — | SẠCH | sha256:34c6c3d2 |
-| 76 | 20/08/2026 | [`LUAT-QUAN-TRI-20260820/README.md`](LUAT-QUAN-TRI-20260820/README.md) | báo cáo | 📜 SNAPSHOT TÀI LIỆU QUẢN TRỊ (GOVERNANCE) — 20/08/2026 | SẠCH | sha256:5337f341 |
-| 77 | 20/08/2026 | [`LUAT-QUAN-TRI-20260820/skills.yml`](LUAT-QUAN-TRI-20260820/skills.yml) | danh mục | — | SẠCH | sha256:d0d8d392 |
-| 78 | 20/08/2026 | [`LUAT-QUAN-TRI-20260820/UI-STANDARD.md`](LUAT-QUAN-TRI-20260820/UI-STANDARD.md) | báo cáo | 🎨 UI STANDARD — ERP Tân Phát (CHUẨN DUY NHẤT, áp đại trà) | SẠCH | sha256:ff850b23 |
-| 79 | 19/08/2026 | [`LUAT-QUAN-TRI-20260819/acceptance-template.md`](LUAT-QUAN-TRI-20260819/acceptance-template.md) | báo cáo | MẪU BẢNG TIÊU CHÍ NGHIỆM THU | SẠCH | sha256:8f70df2f |
-| 80 | 19/08/2026 | [`LUAT-QUAN-TRI-20260819/CLAUDE.md.anh-chup.txt`](LUAT-QUAN-TRI-20260819/CLAUDE.md.anh-chup.txt) | ảnh chụp luật | — | SẠCH | sha256:ba74562f |
-| 81 | 19/08/2026 | [`LUAT-QUAN-TRI-20260819/README.md`](LUAT-QUAN-TRI-20260819/README.md) | báo cáo | 📜 SNAPSHOT TÀI LIỆU QUẢN TRỊ (GOVERNANCE) — 19/08/2026 | SẠCH | sha256:0990a76e |
-| 82 | 19/08/2026 | [`LUAT-QUAN-TRI-20260819/secret-exposure-status-CONG-KHAI.md`](LUAT-QUAN-TRI-20260819/secret-exposure-status-CONG-KHAI.md) | báo cáo | TRẠNG THÁI PHƠI NHIỄM THÔNG TIN NHẠY CẢM — BẢN CÔNG KHAI (đã che vị trí) | SẠCH | sha256:a23c3571 |
-| 83 | 19/08/2026 | [`LUAT-QUAN-TRI-20260819/ui-standard-sources.md`](LUAT-QUAN-TRI-20260819/ui-standard-sources.md) | báo cáo | REGISTRY — BẢNG PHÂN XỬ NGUỒN CHUẨN GIAO DIỆN (ui-standard-sources) | SẠCH | sha256:e5c0caa0 |
-| 84 | 19/08/2026 | [`LUAT-QUAN-TRI-20260819/UI-STANDARD.md`](LUAT-QUAN-TRI-20260819/UI-STANDARD.md) | báo cáo | 🎨 UI STANDARD — ERP Tân Phát (CHUẨN DUY NHẤT, áp đại trà) | SẠCH | sha256:bd5cbef4 |
-| 85 | 19/08/2026 | [`LUAT-QUAN-TRI-20260820/secret-exposure-status-CONG-KHAI.md`](LUAT-QUAN-TRI-20260820/secret-exposure-status-CONG-KHAI.md) | báo cáo | TRẠNG THÁI PHƠI NHIỄM THÔNG TIN NHẠY CẢM — BẢN CÔNG KHAI (đã che vị trí) | SẠCH | sha256:a23c3571 |
-| 86 | 18/08/2026 | [`APPSHEET-DB-REFERENCE.md`](APPSHEET-DB-REFERENCE.md) | báo cáo | 📚 THAM CHIẾU DB APPSHEET "TÂN PHÁT PACKAGING" → NỀN TẢNG CHO ERP | SẠCH | sha256:4d4492be |
-| 87 | 18/08/2026 | [`LUAT-QUAN-TRI-20260820/acceptance-template.md`](LUAT-QUAN-TRI-20260820/acceptance-template.md) | báo cáo | MẪU BẢNG TIÊU CHÍ NGHIỆM THU | SẠCH | sha256:979daa9a |
-| 88 | 18/08/2026 | [`LUAT-QUAN-TRI-20260820/ui-standard-sources.md`](LUAT-QUAN-TRI-20260820/ui-standard-sources.md) | báo cáo | REGISTRY — BẢNG PHÂN XỬ NGUỒN CHUẨN GIAO DIỆN (ui-standard-sources) | SẠCH | sha256:494ab485 |
-| 89 | 16/08/2026 | [`PROBE-CURSOR-DOC-TRUOC-MA-DANH-SACH-20260816.md`](PROBE-CURSOR-DOC-TRUOC-MA-DANH-SACH-20260816.md) | báo cáo | Báo cáo probe — Câu advisor: sửa danh sách / đọc tài liệu trước khi viết mã | SẠCH | sha256:4d80b0df |
-| 90 | 16/08/2026 | [`PROBE-CURSOR-NAP-LUAT-VA-THIEU-THONG-TIN-20260816.md`](PROBE-CURSOR-NAP-LUAT-VA-THIEU-THONG-TIN-20260816.md) | báo cáo | Báo cáo probe — Cursor nạp luật nào + khi thiếu thông tin phải làm gì | SẠCH | sha256:f23deed0 |
-| 91 | 30/07/2026 | [`AUDIT-M1-OWNER-CONTRACT-20260730.md`](AUDIT-M1-OWNER-CONTRACT-20260730.md) | báo cáo | 🔐 BÁO CÁO M1 — KHÓA HỢP ĐỒNG NGHIỆP VỤ & RÀ SOÁT PHẠM VI DỮ LIỆU | SẠCH | sha256:2e81a19d |
-| 92 | 25/07/2026 | [`AUDIT-M5-WAREHOUSE-20260725.md`](AUDIT-M5-WAREHOUSE-20260725.md) | báo cáo | 📦 BÁO CÁO TRẠNG THÁI M5 — KHO HÀNG (cập nhật 25/07/2026) | SẠCH | sha256:77dd63f9 |
-| 93 | 10/07/2026 | [`AUDIT-KHO-THANH-PHAM-ORDER-LINK-20260710.md`](AUDIT-KHO-THANH-PHAM-ORDER-LINK-20260710.md) | báo cáo | 🔍 AUDIT — khothanhpham Order Link + Giao Hàng Filter | SẠCH | sha256:29cb6a36 |
-| 94 | 10/07/2026 | [`AUDIT-S6-GIAVON-BUG-20260710.md`](AUDIT-S6-GIAVON-BUG-20260710.md) | báo cáo | 🔍 AUDIT S6 — CEO Không Xem Được Giá Vốn/Lợi Nhuận | SẠCH | sha256:b24c9003 |
-| 95 | 10/07/2026 | [`BUILD-G1-MATERIAL-TABLES-20260710.md`](BUILD-G1-MATERIAL-TABLES-20260710.md) | báo cáo | 🔍 BUILD G1 — materialsupplier + materialprice Tables | SẠCH | sha256:aaa1e7d4 |
-| 96 | 10/07/2026 | [`BUILD-KHO-THANH-PHAM-ORDER-FILTER-20260710.md`](BUILD-KHO-THANH-PHAM-ORDER-FILTER-20260710.md) | báo cáo | 🔨 BUILD — khothanhpham Order Filter (V0.239) | SẠCH | sha256:214aaeea |
-| 97 | 10/07/2026 | [`CLEANUP-PHIEU-GIAO-HANG-20260710.md`](CLEANUP-PHIEU-GIAO-HANG-20260710.md) | báo cáo | 🧹 CLEANUP — Phiếu Giao Hàng + Full System Scan (V0.238 sót) | SẠCH | sha256:7a06b250 |
-| 98 | 06/07/2026 | [`AUDIT-CHUNG-TU-KE-TOAN-20260706.md`](AUDIT-CHUNG-TU-KE-TOAN-20260706.md) | báo cáo | 🔍 Audit Report — 'chungtuketoan' Table | SẠCH | sha256:7b3901c8 |
-| 99 | 06/07/2026 | [`AUDIT-M5-WAREHOUSE-20260706.md`](AUDIT-M5-WAREHOUSE-20260706.md) | báo cáo | 🔍 AUDIT M5 — Kho Hàng (Warehouse) Discovery | SẠCH | sha256:82a89358 |
-| 100 | 06/07/2026 | [`CHANGELOG-DETAIL.md`](CHANGELOG-DETAIL.md) | báo cáo | 📜 Changelog Chi Tiết — V0.233 → V0.100 | SẠCH | sha256:92219c0c |
-| 101 | 06/07/2026 | [`CLEANUP-FINAL-V344-20260706.md`](CLEANUP-FINAL-V344-20260706.md) | báo cáo | 🧹 Cleanup Final — V3.44 Close (PLAN-20260706) | SẠCH | sha256:c027bf6e |
-| 102 | 06/07/2026 | [`FORM-MAU-RENAME-PROPOSAL-20260706.md`](FORM-MAU-RENAME-PROPOSAL-20260706.md) | báo cáo | 🏷️ Form Mẫu Rename Proposal — PLAN-20260706-form-mau-standardization | SẠCH | sha256:45bce6be |
-| 103 | 06/07/2026 | [`FORM-MAU-VERIFY-AND-APPLY-20260706.md`](FORM-MAU-VERIFY-AND-APPLY-20260706.md) | báo cáo | 🔍 Form Mẫu Verify & Apply — PLAN-20260706-form-mau-standardization | SẠCH | sha256:e567ba56 |
-| 104 | 06/07/2026 | [`IMPLEMENTATION-CHUNG-TU-KE-TOAN-20260706.md`](IMPLEMENTATION-CHUNG-TU-KE-TOAN-20260706.md) | báo cáo | 📋 Implementation Report — V0.231: 'chungtuketoan' (V3.44 Option A) | SẠCH | sha256:027270df |
-| 105 | 06/07/2026 | [`IMPLEMENTATION-V0230-NGHIEM-THU-DOI-CHIEU.md`](IMPLEMENTATION-V0230-NGHIEM-THU-DOI-CHIEU.md) | báo cáo | 📋 Implementation Report — V0.230: Nghiệm Thu & Đối Chiếu Công Nợ (V3.44) | SẠCH | sha256:0ecfc050 |
-| 106 | 06/07/2026 | [`SMOKE-TEST-V0230-AND-FORM-MAU-AUDIT.md`](SMOKE-TEST-V0230-AND-FORM-MAU-AUDIT.md) | báo cáo | 🔬 Smoke Test + Form Mẫu Audit — V0.230 | SẠCH | sha256:26c47f5d |
-| 107 | 05/07/2026 | [`AUDIT-V0227-ARCHITECTURE-AND-GAP-SCAN.md`](AUDIT-V0227-ARCHITECTURE-AND-GAP-SCAN.md) | báo cáo | 🔍 AUDIT-V0227 — Architecture Confirm + Gap Scan | SẠCH | sha256:555bc137 |
-| 108 | 05/07/2026 | [`REAL-USER-PILOT-V0226B-FINAL-GUARD.md`](REAL-USER-PILOT-V0226B-FINAL-GUARD.md) | báo cáo | 📋 V0.226B Final Guard Before Owner-Approved Apply | SẠCH | sha256:a3b99331 |
-| 109 | 05/07/2026 | [`REAL-USER-PILOT-V0227-BATCH0-VERIFY.md`](REAL-USER-PILOT-V0227-BATCH0-VERIFY.md) | báo cáo | 📋 V0.227 Batch 0 — Admin Verify Report | SẠCH | sha256:8c07d6a3 |
-| 110 | 05/07/2026 | [`REAL-USER-PILOT-V0227-BATCH1-CEO.md`](REAL-USER-PILOT-V0227-BATCH1-CEO.md) | báo cáo | 📋 V0.227 Batch 1 — CEO Apply Report | SẠCH | sha256:80864b15 |
-| 111 | 02/07/2026 | [`REAL-USER-PILOT-V0226A-APPLY-HARDENING.md`](REAL-USER-PILOT-V0226A-APPLY-HARDENING.md) | báo cáo | 📋 V0.226A Apply Hardening Report | SẠCH | sha256:63d555fa |
-| 112 | 28/06/2026 | [`REAL-USER-PILOT-MATRIX-DRYRUN-20260628.md`](REAL-USER-PILOT-MATRIX-DRYRUN-20260628.md) | báo cáo | 📋 Real User Pilot Matrix — Dry-Run Report V0.224 | SẠCH | sha256:57b17e97 |
-| 113 | 28/06/2026 | [`REAL-USER-PILOT-OWNER-CONFIRMATION-V0225.md`](REAL-USER-PILOT-OWNER-CONFIRMATION-V0225.md) | báo cáo | 📋 Real User Pilot — Owner Confirmation V0.225 | SẠCH | sha256:fc2b8998 |
-| 114 | 28/06/2026 | [`REAL-USER-PILOT-UNIQUE-EMPLOYEE-MASTER-V0225C.md`](REAL-USER-PILOT-UNIQUE-EMPLOYEE-MASTER-V0225C.md) | báo cáo | 📋 Unique Employee Master — V0.225C Report | SẠCH | sha256:05f9bdbf |
-| 115 | 28/06/2026 | [`REAL-USER-PILOT-UNIQUE-EMPLOYEE-MASTER-V0225D.md`](REAL-USER-PILOT-UNIQUE-EMPLOYEE-MASTER-V0225D.md) | báo cáo | 📋 Unique Employee Master — V0.225D Report | SẠCH | sha256:f6d2428c |
-| 116 | 28/06/2026 | [`REAL-USER-PILOT-UNIQUE-EMPLOYEE-MASTER-V0225E.md`](REAL-USER-PILOT-UNIQUE-EMPLOYEE-MASTER-V0225E.md) | báo cáo | 📋 Unique Employee Master — V0.225E Final Cleanup | SẠCH | sha256:dc2557cd |
-| 117 | 28/06/2026 | [`REAL-USER-PILOT-V0226-APPLY-PLAN.md`](REAL-USER-PILOT-V0226-APPLY-PLAN.md) | báo cáo | 📋 V0.226 Safe User Apply Plan (Hardened V0.226A) | SẠCH | sha256:1ec7fb59 |
-| 118 | 27/06/2026 | [`LOCAL-VS-VPS-DIFF-20260627.md`](LOCAL-VS-VPS-DIFF-20260627.md) | báo cáo | 📊 ERP Tân Phát — Báo Cáo Chênh Lệch Local vs VPS | SẠCH | sha256:c2aafc5b |
-| 119 | 27/06/2026 | [`RBAC-P1-GAP-CLOSEOUT-20260627.md`](RBAC-P1-GAP-CLOSEOUT-20260627.md) | báo cáo | 📊 RBAC P1 Gap Closeout — Báo Cáo Chi Tiết Toàn Diện | SẠCH | sha256:cf22d96a |
-| 120 | 27/06/2026 | [`RBAC-V0223-EARLY-STAFF-PILOT-GATE.md`](RBAC-V0223-EARLY-STAFF-PILOT-GATE.md) | báo cáo | 🔒 RBAC V0.223 — Early Real Staff Pilot Gate | SẠCH | sha256:e1efd33c |
-| 121 | 14/06/2026 | [`MODULE-PROGRESS.md`](MODULE-PROGRESS.md) | báo cáo | 📦 Module Progress — ERP Tân Phát | SẠCH | sha256:1fc2031c |
-| 122 | 08/05/2026 | [`CHANGELOG-ARCHIVE.md`](CHANGELOG-ARCHIVE.md) | báo cáo | 📜 Changelog Archive — V0.99 → V0.00 | SẠCH | sha256:e8a2c93c |
+| 1 | 20/12/2026 | [`ban-in-bao-gia-20261220/01-minh-hoa-01-dong.html`](ban-in-bao-gia-20261220/01-minh-hoa-01-dong.html) | trang in | — | SẠCH | sha256:a7683f6f |
+| 2 | 20/12/2026 | [`ban-in-bao-gia-20261220/02-minh-hoa-05-dong.html`](ban-in-bao-gia-20261220/02-minh-hoa-05-dong.html) | trang in | — | SẠCH | sha256:34e5d14a |
+| 3 | 20/12/2026 | [`ban-in-bao-gia-20261220/03-minh-hoa-20-dong.html`](ban-in-bao-gia-20261220/03-minh-hoa-20-dong.html) | trang in | — | SẠCH | sha256:b633d4df |
+| 4 | 20/12/2026 | [`ban-in-bao-gia-20261220/04-minh-hoa-30-dong.html`](ban-in-bao-gia-20261220/04-minh-hoa-30-dong.html) | trang in | — | SẠCH | sha256:d3950a3d |
+| 5 | 20/12/2026 | [`ban-in-bao-gia-20261220/05-minh-hoa-ban-nhap-co-dau-chim.html`](ban-in-bao-gia-20261220/05-minh-hoa-ban-nhap-co-dau-chim.html) | trang in | — | SẠCH | sha256:4cddbb4e |
+| 6 | 20/12/2026 | [`ban-in-bao-gia-20261220/README.md`](ban-in-bao-gia-20261220/README.md) | báo cáo | BỘ DUYỆT THÂN BẢNG BẢN IN BÁO GIÁ — 20/12/2026 (làm lại theo ý Anh) | SẠCH | sha256:8e1813b6 |
+| 7 | 20/12/2026 | [`BAN-IN-BAO-GIA-THAN-BANG-20261220.md`](BAN-IN-BAO-GIA-THAN-BANG-20261220.md) | báo cáo | BẢN IN BÁO GIÁ — LÀM LẠI THÂN BẢNG · 20/12/2026 (đợt 4) | SẠCH | sha256:1bd181a8 |
+| 8 | 11/09/2026 | [`ban-in-bao-gia-20260911/01-minh-hoa-01-dong.html`](ban-in-bao-gia-20260911/01-minh-hoa-01-dong.html) | trang in | — | SẠCH | sha256:d0669fc7 |
+| 9 | 11/09/2026 | [`ban-in-bao-gia-20260911/01-minh-hoa-01-dong.pdf`](ban-in-bao-gia-20260911/01-minh-hoa-01-dong.pdf) | PDF | — | ẢNH/PDF — RÀ TAY | sha256:b3768310 |
+| 10 | 11/09/2026 | [`ban-in-bao-gia-20260911/01-minh-hoa-01-dong.png`](ban-in-bao-gia-20260911/01-minh-hoa-01-dong.png) | ảnh | — | ẢNH/PDF — RÀ TAY | sha256:b4a6ef54 |
+| 11 | 11/09/2026 | [`ban-in-bao-gia-20260911/02-minh-hoa-05-dong.html`](ban-in-bao-gia-20260911/02-minh-hoa-05-dong.html) | trang in | — | SẠCH | sha256:268c391c |
+| 12 | 11/09/2026 | [`ban-in-bao-gia-20260911/02-minh-hoa-05-dong.pdf`](ban-in-bao-gia-20260911/02-minh-hoa-05-dong.pdf) | PDF | — | ẢNH/PDF — RÀ TAY | sha256:eb9e62e1 |
+| 13 | 11/09/2026 | [`ban-in-bao-gia-20260911/02-minh-hoa-05-dong.png`](ban-in-bao-gia-20260911/02-minh-hoa-05-dong.png) | ảnh | — | ẢNH/PDF — RÀ TAY | sha256:b237dadd |
+| 14 | 11/09/2026 | [`ban-in-bao-gia-20260911/03-minh-hoa-20-dong.html`](ban-in-bao-gia-20260911/03-minh-hoa-20-dong.html) | trang in | — | SẠCH | sha256:601a1f93 |
+| 15 | 11/09/2026 | [`ban-in-bao-gia-20260911/03-minh-hoa-20-dong.pdf`](ban-in-bao-gia-20260911/03-minh-hoa-20-dong.pdf) | PDF | — | ẢNH/PDF — RÀ TAY | sha256:f6240914 |
+| 16 | 11/09/2026 | [`ban-in-bao-gia-20260911/03-minh-hoa-20-dong.png`](ban-in-bao-gia-20260911/03-minh-hoa-20-dong.png) | ảnh | — | ẢNH/PDF — RÀ TAY | sha256:f754c6c0 |
+| 17 | 11/09/2026 | [`ban-in-bao-gia-20260911/04-minh-hoa-30-dong.html`](ban-in-bao-gia-20260911/04-minh-hoa-30-dong.html) | trang in | — | SẠCH | sha256:ed0d27d8 |
+| 18 | 11/09/2026 | [`ban-in-bao-gia-20260911/04-minh-hoa-30-dong.pdf`](ban-in-bao-gia-20260911/04-minh-hoa-30-dong.pdf) | PDF | — | ẢNH/PDF — RÀ TAY | sha256:fceeb110 |
+| 19 | 11/09/2026 | [`ban-in-bao-gia-20260911/04-minh-hoa-30-dong.png`](ban-in-bao-gia-20260911/04-minh-hoa-30-dong.png) | ảnh | — | ẢNH/PDF — RÀ TAY | sha256:8ab58804 |
+| 20 | 11/09/2026 | [`ban-in-bao-gia-20260911/05-minh-hoa-ban-nhap-co-dau-chim.html`](ban-in-bao-gia-20260911/05-minh-hoa-ban-nhap-co-dau-chim.html) | trang in | — | SẠCH | sha256:f9b657fd |
+| 21 | 11/09/2026 | [`ban-in-bao-gia-20260911/05-minh-hoa-ban-nhap-co-dau-chim.pdf`](ban-in-bao-gia-20260911/05-minh-hoa-ban-nhap-co-dau-chim.pdf) | PDF | — | ẢNH/PDF — RÀ TAY | sha256:d8fdd70b |
+| 22 | 11/09/2026 | [`ban-in-bao-gia-20260911/05-minh-hoa-ban-nhap-co-dau-chim.png`](ban-in-bao-gia-20260911/05-minh-hoa-ban-nhap-co-dau-chim.png) | ảnh | — | ẢNH/PDF — RÀ TAY | sha256:c79b5696 |
+| 23 | 11/09/2026 | [`ban-in-bao-gia-20260911/README.md`](ban-in-bao-gia-20260911/README.md) | báo cáo | BỘ DUYỆT BỐ CỤC BẢN IN BÁO GIÁ — 11/09/2026 | SẠCH | sha256:16374d94 |
+| 24 | 09/09/2026 | [`ERP-SKILL-CROSS-SYSTEM-ORCHESTRATION-CLOSEOUT-009-20260909.json`](ERP-SKILL-CROSS-SYSTEM-ORCHESTRATION-CLOSEOUT-009-20260909.json) | dữ liệu | — | SẠCH | sha256:ae8e7e34 |
+| 25 | 09/09/2026 | [`ERP-SKILL-CROSS-SYSTEM-ORCHESTRATION-CLOSEOUT-009-20260909.md`](ERP-SKILL-CROSS-SYSTEM-ORCHESTRATION-CLOSEOUT-009-20260909.md) | báo cáo | ĐÓNG CHUẨN HỆ ĐIỀU PHỐI KỸ NĂNG LIÊN HỆ THỐNG — 09/09/2026 | SẠCH | sha256:76474704 |
+| 26 | 09/09/2026 | [`ERP-SKILL-CROSS-SYSTEM-ORCHESTRATION-CLOSEOUT-009-20260909.sha256`](ERP-SKILL-CROSS-SYSTEM-ORCHESTRATION-CLOSEOUT-009-20260909.sha256) | dấu băm | — | SẠCH | sha256:1f44d3cf |
+| 27 | 09/09/2026 | [`ERP-SKILL-CROSS-SYSTEM-ORCHESTRATION-CLOSEOUT-009-R1-20260909.json`](ERP-SKILL-CROSS-SYSTEM-ORCHESTRATION-CLOSEOUT-009-R1-20260909.json) | dữ liệu | — | SẠCH | sha256:59aa0d09 |
+| 28 | 09/09/2026 | [`ERP-SKILL-CROSS-SYSTEM-ORCHESTRATION-CLOSEOUT-009-R1-20260909.md`](ERP-SKILL-CROSS-SYSTEM-ORCHESTRATION-CLOSEOUT-009-R1-20260909.md) | báo cáo | ĐÍNH CHÍNH VÀ THAY THẾ — ĐÓNG CHUẨN HỆ ĐIỀU PHỐI KỸ NĂNG (BẢN R1) — 09/09/2026 | SẠCH | sha256:860303b5 |
+| 29 | 09/09/2026 | [`ERP-SKILL-CROSS-SYSTEM-ORCHESTRATION-CLOSEOUT-009-R1-20260909.sha256`](ERP-SKILL-CROSS-SYSTEM-ORCHESTRATION-CLOSEOUT-009-R1-20260909.sha256) | dấu băm | — | SẠCH | sha256:1458182e |
+| 30 | 09/09/2026 | [`ERP-SKILL-CROSS-SYSTEM-ORCHESTRATION-CLOSEOUT-009-R2-20260909.json`](ERP-SKILL-CROSS-SYSTEM-ORCHESTRATION-CLOSEOUT-009-R2-20260909.json) | dữ liệu | — | SẠCH | sha256:3aba8ba2 |
+| 31 | 09/09/2026 | [`ERP-SKILL-CROSS-SYSTEM-ORCHESTRATION-CLOSEOUT-009-R2-20260909.md`](ERP-SKILL-CROSS-SYSTEM-ORCHESTRATION-CLOSEOUT-009-R2-20260909.md) | báo cáo | ĐÍNH CHÍNH VÀ THAY THẾ — VÁ NHẤT QUÁN CUỐI CÙNG (BẢN R2) — 09/09/2026 | SẠCH | sha256:8d1e0514 |
+| 32 | 09/09/2026 | [`ERP-SKILL-CROSS-SYSTEM-ORCHESTRATION-CLOSEOUT-009-R2-20260909.sha256`](ERP-SKILL-CROSS-SYSTEM-ORCHESTRATION-CLOSEOUT-009-R2-20260909.sha256) | dấu băm | — | SẠCH | sha256:b1e4f7ae |
+| 33 | 07/09/2026 | [`SIET-BO-DINH-TUYEN-KY-NANG-20260907.json`](SIET-BO-DINH-TUYEN-KY-NANG-20260907.json) | dữ liệu | — | SẠCH | sha256:60126cc1 |
+| 34 | 07/09/2026 | [`SIET-BO-DINH-TUYEN-KY-NANG-20260907.md`](SIET-BO-DINH-TUYEN-KY-NANG-20260907.md) | báo cáo | SIẾT BỘ ĐỊNH TUYẾN KỸ NĂNG — RÀ NGỮ NGHĨA TOÀN BỘ 128 KỸ NĂNG — 07/09/2026 | SẠCH | sha256:900f7591 |
+| 35 | 07/09/2026 | [`SIET-BO-DINH-TUYEN-KY-NANG-20260907.sha256`](SIET-BO-DINH-TUYEN-KY-NANG-20260907.sha256) | dấu băm | — | SẠCH | sha256:65ad0c00 |
+| 36 | 07/09/2026 | [`SKILL-ROUTER-CO-VAN-VA-KIEM-KE-20260907.md`](SKILL-ROUTER-CO-VAN-VA-KIEM-KE-20260907.md) | báo cáo | BỘ ĐỊNH TUYẾN KỸ NĂNG CỐ VẤN + KIỂM KÊ TOÀN KHO — 07/09/2026 | SẠCH | sha256:770c567c |
+| 37 | 06/09/2026 | [`BAO-CAO-HOI-TU-VA-NGHIEM-THU-M1-20260906.md`](BAO-CAO-HOI-TU-VA-NGHIEM-THU-M1-20260906.md) | báo cáo | BÁO CÁO — KIỂM HỘI TỤ BA NƠI · DỌN TÀI LIỆU LỖI THỜI · ĐO NGHIỆM THU M1 (06/09/2026) | SẠCH | sha256:33bc5190 |
+| 38 | 06/09/2026 | [`BAO-CAO-TU-SOAT-VA-THI-HANH-TIEU-CHUAN-20260906.md`](BAO-CAO-TU-SOAT-VA-THI-HANH-TIEU-CHUAN-20260906.md) | báo cáo | BÁO CÁO — TỰ SOÁT ĐỐI KHÁNG & THI HÀNH TIÊU CHUẨN ĐÃ KHOÁ (06/09/2026) | SẠCH | sha256:6ebe06f2 |
+| 39 | 06/09/2026 | [`GOVERNANCE-LOG.md`](GOVERNANCE-LOG.md) | báo cáo | 🔒 Governance Log — ERP Tân Phát | SẠCH | sha256:821dec1a |
+| 40 | 05/09/2026 | [`BAO-CAO-CHOT-LUAT-BI-MAT-VA-AUDIT-SSOT-20260905.md`](BAO-CAO-CHOT-LUAT-BI-MAT-VA-AUDIT-SSOT-20260905.md) | báo cáo | BÁO CÁO — CHỐT LUẬT BÍ MẬT & AUDIT CHUẨN GIAO DIỆN (05/09/2026) | SẠCH | sha256:51ecc676 |
+| 41 | 04/09/2026 | [`AUDIT-DEEP-SKILL-CONSOLIDATION-20260904-ERRATA.md`](AUDIT-DEEP-SKILL-CONSOLIDATION-20260904-ERRATA.md) | báo cáo | ĐÍNH CHÍNH BÁO CÁO AUDIT SÂU 13 KỸ NĂNG | SẠCH | sha256:03fc2bad |
+| 42 | 04/09/2026 | [`AUDIT-DEEP-SKILL-CONSOLIDATION-20260904.json`](AUDIT-DEEP-SKILL-CONSOLIDATION-20260904.json) | dữ liệu | — | SẠCH | sha256:928ad68d |
+| 43 | 04/09/2026 | [`AUDIT-DEEP-SKILL-CONSOLIDATION-20260904.md`](AUDIT-DEEP-SKILL-CONSOLIDATION-20260904.md) | báo cáo | AUDIT SÂU 13 KỸ NĂNG — BẢO TOÀN, NÂNG CẤP VÀ ĐỊNH TUYẾN | SẠCH | sha256:eaf72353 |
+| 44 | 04/09/2026 | [`AUDIT-DEEP-SKILL-CONSOLIDATION-20260904.sha256`](AUDIT-DEEP-SKILL-CONSOLIDATION-20260904.sha256) | dấu băm | — | SẠCH | sha256:643fbfda |
+| 45 | 04/09/2026 | [`BAO-CAO-CHUAN-HOA-DAU-BANG-TOAN-HE-20260904.md`](BAO-CAO-CHUAN-HOA-DAU-BANG-TOAN-HE-20260904.md) | báo cáo | BÁO CÁO — ĐẦU BẢNG CAM: TỪ "GHIM NHƯNG TRONG SUỐT" ĐẾN MỘT CHUẨN DUY NHẤT CHO TOÀN HỆ (04/09/2026) | SẠCH | sha256:f8f2ecab |
+| 46 | 04/09/2026 | [`ERP-SKILL-ROUTING-CANARY-005-20260904.json`](ERP-SKILL-ROUTING-CANARY-005-20260904.json) | dữ liệu | — | SẠCH | sha256:f804c37a |
+| 47 | 04/09/2026 | [`ERP-SKILL-ROUTING-CANARY-005-20260904.md`](ERP-SKILL-ROUTING-CANARY-005-20260904.md) | báo cáo | CHUẨN ĐỊNH TUYẾN KỸ NĂNG · ĐO THỬ CURSOR · KẾ HOẠCH NÂNG CẤP 11 KỸ NĂNG | SẠCH | sha256:b028b496 |
+| 48 | 04/09/2026 | [`ERP-SKILL-ROUTING-CANARY-005-20260904.sha256`](ERP-SKILL-ROUTING-CANARY-005-20260904.sha256) | dấu băm | — | SẠCH | sha256:3fa5f77f |
+| 49 | 04/09/2026 | [`FIX-M0-CAU-HINH-QUY-TRINH-KHONG-LAM-SAP-PHAN-QUYEN-20260904.md`](FIX-M0-CAU-HINH-QUY-TRINH-KHONG-LAM-SAP-PHAN-QUYEN-20260904.md) | báo cáo | VÁ LỖI — CẤU HÌNH QUY TRÌNH HỎNG KHÔNG CÒN LÀM SẬP MÀN PHÂN QUYỀN | SẠCH | sha256:20710740 |
+| 50 | 04/09/2026 | [`SKILL-CATALOG-ERP-20260904.json`](SKILL-CATALOG-ERP-20260904.json) | dữ liệu | — | SẠCH | sha256:4867cbff |
+| 51 | 04/09/2026 | [`SKILL-CATALOG-ERP-20260904.md`](SKILL-CATALOG-ERP-20260904.md) | báo cáo | DANH MỤC CHI TIẾT TOÀN BỘ KỸ NĂNG AGENT IDE — ERP TÂN PHÁT | SẠCH | sha256:85b0da73 |
+| 52 | 04/09/2026 | [`SKILL-CATALOG-ERP-20260904.sha256`](SKILL-CATALOG-ERP-20260904.sha256) | dấu băm | — | SẠCH | sha256:ca77b504 |
+| 53 | 03/09/2026 | [`AUDIT-KHA-NANG-KICH-HOAT-KY-NANG-20260903.md`](AUDIT-KHA-NANG-KICH-HOAT-KY-NANG-20260903.md) | báo cáo | AUDIT — KHẢ NĂNG VẬN DỤNG · CÁCH VẬN HÀNH · TỰ KÍCH HOẠT · TƯƠNG THÍCH CỦA THƯ VIỆN KỸ NĂNG | SẠCH | sha256:bfeb0bae |
+| 54 | 03/09/2026 | [`BAO-CAO-UI-KHACH-HANG-NAM-SUA-20260903.md`](BAO-CAO-UI-KHACH-HANG-NAM-SUA-20260903.md) | báo cáo | BÁO CÁO — NĂM YÊU CẦU GIAO DIỆN OWNER NGÀY 03/09/2026 | SẠCH | sha256:1803f927 |
+| 55 | 01/09/2026 | [`TONG-LUC-LUOT-HAI-01-09-2026-XU-LY-DUT-DIEM.md`](TONG-LUC-LUOT-HAI-01-09-2026-XU-LY-DUT-DIEM.md) | báo cáo | BÁO CÁO TỔNG LỰC — LƯỢT HAI NGÀY 01/09/2026 | SẠCH | sha256:d3ebe548 |
+| 56 | 01/09/2026 | [`TONG-LUC-PHIEN-01-09-2026-VA-GOI-BAN-GIAO-NOTION.md`](TONG-LUC-PHIEN-01-09-2026-VA-GOI-BAN-GIAO-NOTION.md) | báo cáo | BÁO CÁO TỔNG LỰC PHIÊN 01/09/2026 — VÀ GÓI BÀN GIAO CHO AGENT NOTION | SẠCH | sha256:574e713b |
+| 57 | 01/09/2026 | [`WP-SEP01-TIEN-DO-PREFLIGHT-VA-PHA-X-01-09-2026.md`](WP-SEP01-TIEN-DO-PREFLIGHT-VA-PHA-X-01-09-2026.md) | báo cáo | 'WP-ERP-SEP01' — BÁO CÁO TIẾN ĐỘ: PREFLIGHT · ĐỊNH DANH PHÁT HÀNH · PHA X | SẠCH | sha256:04a5bf8e |
+| 58 | 31/08/2026 | [`DONG-BO-HAI-MOI-TRUONG-VA-MAN-NHOM-UNIVERSAL-20260831.md`](DONG-BO-HAI-MOI-TRUONG-VA-MAN-NHOM-UNIVERSAL-20260831.md) | báo cáo | ĐỒNG BỘ HAI MÔI TRƯỜNG · VÀ LÀM LẠI MÀN DANH MỤC NHÓM | SẠCH | sha256:450c3203 |
+| 59 | 31/08/2026 | [`M0-PHAN-QUYEN-LUOT-BA-VA-VA-LO-CONG-20260831.md`](M0-PHAN-QUYEN-LUOT-BA-VA-VA-LO-CONG-20260831.md) | báo cáo | MÀN PHÂN QUYỀN — LƯỢT BA, VÀ VÁ LỖ TRONG CHÍNH CỔNG NGHIỆM THU | SẠCH | sha256:d14234ff |
+| 60 | 25/08/2026 | [`BAO-CAO-HOP-NHAT-MOT-LUONG-20260825.md`](BAO-CAO-HOP-NHAT-MOT-LUONG-20260825.md) | báo cáo | BÁO CÁO HỢP NHẤT MỘT LUỒNG — 25/08/2026 | SẠCH | sha256:a204682b |
+| 61 | 25/08/2026 | [`GOI-QUYET-DINH-CHU-DU-AN-20260825.md`](GOI-QUYET-DINH-CHU-DU-AN-20260825.md) | báo cáo | GÓI QUYẾT ĐỊNH CHO CHỦ DỰ ÁN — 25/08/2026 · BẢN CÔNG KHAI | SẠCH | sha256:56007bfd |
+| 62 | 25/08/2026 | [`PHU-CAP-LINH-HOAT-VA-BA-PHAT-HIEN-20260825.md`](PHU-CAP-LINH-HOAT-VA-BA-PHAT-HIEN-20260825.md) | báo cáo | PHỤ CẤP LINH HOẠT + BA PHÁT HIỆN LỚN VỀ TÍNH GIÁ — 25/08/2026 | SẠCH | sha256:6df74543 |
+| 63 | 25/08/2026 | [`THI-HANH-QUYET-DINH-OWNER-20260825.md`](THI-HANH-QUYET-DINH-OWNER-20260825.md) | báo cáo | THI HÀNH QUYẾT ĐỊNH CHỦ DỰ ÁN — 25/08/2026 | SẠCH | sha256:40e50e04 |
+| 64 | 24/08/2026 | [`PHA-C-DONG-SO-CONTEXT7-TRIGGER-CHONG-TRUNG-MA-20260824.md`](PHA-C-DONG-SO-CONTEXT7-TRIGGER-CHONG-TRUNG-MA-20260824.md) | báo cáo | PHA C — ĐÓNG SỔ PHA B · ĐIỀU KIỆN GỌI CONTEXT7 · CHỐNG TRÙNG MÃ SỔ | SẠCH | sha256:a4b82d0b |
+| 65 | 23/08/2026 | [`AUDIT-DO-RONG-LUAT-CONG-KHAI-20260823.md`](AUDIT-DO-RONG-LUAT-CONG-KHAI-20260823.md) | báo cáo | RÀ SOÁT ĐỘ RỖNG CỦA BỘ LUẬT QUẢN TRỊ — 23/08/2026 · BẢN CÔNG KHAI | SẠCH | sha256:964856cc |
+| 66 | 23/08/2026 | [`DOT-5-QUYEN-CHUYEN-TRANG-THAI-20260823.md`](DOT-5-QUYEN-CHUYEN-TRANG-THAI-20260823.md) | báo cáo | ĐỢT 5 — QUYỀN CHUYỂN TRẠNG THÁI THEO TỪNG BƯỚC | SẠCH | sha256:8d02e059 |
+| 67 | 23/08/2026 | [`KHAO-SAT-GOLIVE-BAN-HANG-20260823.md`](KHAO-SAT-GOLIVE-BAN-HANG-20260823.md) | báo cáo | KHẢO SÁT TRƯỚC KHI ĐƯA CHUỖI BÁN HÀNG VÀO VẬN HÀNH THẬT | SẠCH | sha256:7f18f659 |
+| 68 | 23/08/2026 | [`PHAN-QUYEN-THEO-VAI-TRO-20260823.md`](PHAN-QUYEN-THEO-VAI-TRO-20260823.md) | báo cáo | PHÂN QUYỀN THEO VAI TRÒ — KHÔNG THEO CHỨC DANH | SẠCH | sha256:75699ffb |
+| 69 | 23/08/2026 | [`PHAT-HANH-V1.00.353-VA-354-20260823.md`](PHAT-HANH-V1.00.353-VA-354-20260823.md) | báo cáo | ✅ ĐÃ PHÁT HÀNH — V1.00.353 và V1.00.354 (23/08/2026) | SẠCH | sha256:a27b3536 |
+| 70 | 23/08/2026 | [`PHAT-HANH-V1.00.355-TACH-BIEU-MAU-KHOI-HE-THONG-20260823.md`](PHAT-HANH-V1.00.355-TACH-BIEU-MAU-KHOI-HE-THONG-20260823.md) | báo cáo | ✅ ĐÃ PHÁT HÀNH V1.00.355 — TÁCH BIỂU MẪU KHỎI NHÓM HỆ THỐNG | SẠCH | sha256:62db044b |
+| 71 | 23/08/2026 | [`RA-BIEU-MAU-VA-TRANG-THAI-PHAT-HANH-20260823.md`](RA-BIEU-MAU-VA-TRANG-THAI-PHAT-HANH-20260823.md) | báo cáo | RÀ BIỂU MẪU / MẪU IN + TRẠNG THÁI PHÁT HÀNH V1.00.353 | SẠCH | sha256:1810f2ec |
+| 72 | 23/08/2026 | [`THI-CONG-GOLIVE-BAN-HANG-DOT-A-D-20260823.md`](THI-CONG-GOLIVE-BAN-HANG-DOT-A-D-20260823.md) | báo cáo | THI CÔNG GO-LIVE CHUỖI BÁN HÀNG — 4 ĐỢT A · B · C · D | SẠCH | sha256:6b92d3f5 |
+| 73 | 23/08/2026 | [`UI-AUDIT-TONG-LUC-20260823.md`](UI-AUDIT-TONG-LUC-20260823.md) | báo cáo | AUDIT TỔNG LỰC — TOÀN BỘ YÊU CẦU UI & CHUẨN GIAO DIỆN | SẠCH | sha256:36436b93 |
+| 74 | 23/08/2026 | [`UI-DOC-CHOT-CHUAN-20260823.md`](UI-DOC-CHOT-CHUAN-20260823.md) | báo cáo | CHỐT CHUẨN GIAO DIỆN — GHI 15 QUYẾT ĐỊNH OWNER VÀO TÀI LIỆU | SẠCH | sha256:b67d46e0 |
+| 75 | 22/08/2026 | [`NAP-DANH-MUC-NEN-VA-TAI-KHOAN-20260822.md`](NAP-DANH-MUC-NEN-VA-TAI-KHOAN-20260822.md) | báo cáo | NẠP 3 DANH MỤC NỀN LÊN HỆ THỐNG VẬN HÀNH + KHỞI TẠO TÀI KHOẢN | SẠCH | sha256:05f5cc94 |
+| 76 | 22/08/2026 | [`PHAT-HANH-V1.00.351-20260822.md`](PHAT-HANH-V1.00.351-20260822.md) | báo cáo | PHÁT HÀNH V1.00.351 — ẨN HỒ SƠ ĐÃ NGHỈ VIỆC KHỎI DANH SÁCH LÀM VIỆC | SẠCH | sha256:6fb0f604 |
+| 77 | 22/08/2026 | [`PHAT-HANH-V1.00.352-DOI-MAT-KHAU-20260822.md`](PHAT-HANH-V1.00.352-DOI-MAT-KHAU-20260822.md) | báo cáo | PHÁT HÀNH V1.00.352 — NGƯỜI DÙNG TỰ ĐỔI ĐƯỢC MẬT KHẨU | SẠCH | sha256:6b791adc |
+| 78 | 21/08/2026 | [`CONG-DUYET-GIA-M3-VA-STOP-TINH-GIA-20260821.md`](CONG-DUYET-GIA-M3-VA-STOP-TINH-GIA-20260821.md) | báo cáo | CỔNG DUYỆT GIÁ M3 + DỪNG NHÓM TÍNH GIÁ — 21/08/2026 | SẠCH | sha256:98fd9969 |
+| 79 | 21/08/2026 | [`IMPORT-DANH-MUC-NEN-LOCAL-20260821.md`](IMPORT-DANH-MUC-NEN-LOCAL-20260821.md) | báo cáo | 📥 NẠP 3 DANH MỤC NỀN TỪ HỆ THỐNG CŨ (AppSheet) → ERP — KẾT QUẢ TRÊN MÁY PHÁT TRIỂN · 21/08/2026 | SẠCH | sha256:2125d0ed |
+| 80 | 21/08/2026 | [`IMPORT-PLAN-V5-9-DIEM-CHO-DUYET-20260821.md`](IMPORT-PLAN-V5-9-DIEM-CHO-DUYET-20260821.md) | báo cáo | 📋 KẾ HOẠCH IMPORT DANH MỤC NỀN (v5) — 9 ĐIỂM CHỜ OWNER DUYỆT · 21/08/2026 | SẠCH | sha256:68551842 |
+| 81 | 20/08/2026 | [`LUAT-QUAN-TRI-20260820/CLAUDE.md.anh-chup.txt`](LUAT-QUAN-TRI-20260820/CLAUDE.md.anh-chup.txt) | ảnh chụp luật | — | SẠCH | sha256:34c6c3d2 |
+| 82 | 20/08/2026 | [`LUAT-QUAN-TRI-20260820/README.md`](LUAT-QUAN-TRI-20260820/README.md) | báo cáo | 📜 SNAPSHOT TÀI LIỆU QUẢN TRỊ (GOVERNANCE) — 20/08/2026 | SẠCH | sha256:5337f341 |
+| 83 | 20/08/2026 | [`LUAT-QUAN-TRI-20260820/skills.yml`](LUAT-QUAN-TRI-20260820/skills.yml) | danh mục | — | SẠCH | sha256:d0d8d392 |
+| 84 | 20/08/2026 | [`LUAT-QUAN-TRI-20260820/UI-STANDARD.md`](LUAT-QUAN-TRI-20260820/UI-STANDARD.md) | báo cáo | 🎨 UI STANDARD — ERP Tân Phát (CHUẨN DUY NHẤT, áp đại trà) | SẠCH | sha256:ff850b23 |
+| 85 | 19/08/2026 | [`LUAT-QUAN-TRI-20260819/acceptance-template.md`](LUAT-QUAN-TRI-20260819/acceptance-template.md) | báo cáo | MẪU BẢNG TIÊU CHÍ NGHIỆM THU | SẠCH | sha256:8f70df2f |
+| 86 | 19/08/2026 | [`LUAT-QUAN-TRI-20260819/CLAUDE.md.anh-chup.txt`](LUAT-QUAN-TRI-20260819/CLAUDE.md.anh-chup.txt) | ảnh chụp luật | — | SẠCH | sha256:ba74562f |
+| 87 | 19/08/2026 | [`LUAT-QUAN-TRI-20260819/README.md`](LUAT-QUAN-TRI-20260819/README.md) | báo cáo | 📜 SNAPSHOT TÀI LIỆU QUẢN TRỊ (GOVERNANCE) — 19/08/2026 | SẠCH | sha256:0990a76e |
+| 88 | 19/08/2026 | [`LUAT-QUAN-TRI-20260819/secret-exposure-status-CONG-KHAI.md`](LUAT-QUAN-TRI-20260819/secret-exposure-status-CONG-KHAI.md) | báo cáo | TRẠNG THÁI PHƠI NHIỄM THÔNG TIN NHẠY CẢM — BẢN CÔNG KHAI (đã che vị trí) | SẠCH | sha256:a23c3571 |
+| 89 | 19/08/2026 | [`LUAT-QUAN-TRI-20260819/ui-standard-sources.md`](LUAT-QUAN-TRI-20260819/ui-standard-sources.md) | báo cáo | REGISTRY — BẢNG PHÂN XỬ NGUỒN CHUẨN GIAO DIỆN (ui-standard-sources) | SẠCH | sha256:e5c0caa0 |
+| 90 | 19/08/2026 | [`LUAT-QUAN-TRI-20260819/UI-STANDARD.md`](LUAT-QUAN-TRI-20260819/UI-STANDARD.md) | báo cáo | 🎨 UI STANDARD — ERP Tân Phát (CHUẨN DUY NHẤT, áp đại trà) | SẠCH | sha256:bd5cbef4 |
+| 91 | 19/08/2026 | [`LUAT-QUAN-TRI-20260820/secret-exposure-status-CONG-KHAI.md`](LUAT-QUAN-TRI-20260820/secret-exposure-status-CONG-KHAI.md) | báo cáo | TRẠNG THÁI PHƠI NHIỄM THÔNG TIN NHẠY CẢM — BẢN CÔNG KHAI (đã che vị trí) | SẠCH | sha256:a23c3571 |
+| 92 | 18/08/2026 | [`APPSHEET-DB-REFERENCE.md`](APPSHEET-DB-REFERENCE.md) | báo cáo | 📚 THAM CHIẾU DB APPSHEET "TÂN PHÁT PACKAGING" → NỀN TẢNG CHO ERP | SẠCH | sha256:4d4492be |
+| 93 | 18/08/2026 | [`LUAT-QUAN-TRI-20260820/acceptance-template.md`](LUAT-QUAN-TRI-20260820/acceptance-template.md) | báo cáo | MẪU BẢNG TIÊU CHÍ NGHIỆM THU | SẠCH | sha256:979daa9a |
+| 94 | 18/08/2026 | [`LUAT-QUAN-TRI-20260820/ui-standard-sources.md`](LUAT-QUAN-TRI-20260820/ui-standard-sources.md) | báo cáo | REGISTRY — BẢNG PHÂN XỬ NGUỒN CHUẨN GIAO DIỆN (ui-standard-sources) | SẠCH | sha256:494ab485 |
+| 95 | 16/08/2026 | [`PROBE-CURSOR-DOC-TRUOC-MA-DANH-SACH-20260816.md`](PROBE-CURSOR-DOC-TRUOC-MA-DANH-SACH-20260816.md) | báo cáo | Báo cáo probe — Câu advisor: sửa danh sách / đọc tài liệu trước khi viết mã | SẠCH | sha256:4d80b0df |
+| 96 | 16/08/2026 | [`PROBE-CURSOR-NAP-LUAT-VA-THIEU-THONG-TIN-20260816.md`](PROBE-CURSOR-NAP-LUAT-VA-THIEU-THONG-TIN-20260816.md) | báo cáo | Báo cáo probe — Cursor nạp luật nào + khi thiếu thông tin phải làm gì | SẠCH | sha256:f23deed0 |
+| 97 | 30/07/2026 | [`AUDIT-M1-OWNER-CONTRACT-20260730.md`](AUDIT-M1-OWNER-CONTRACT-20260730.md) | báo cáo | 🔐 BÁO CÁO M1 — KHÓA HỢP ĐỒNG NGHIỆP VỤ & RÀ SOÁT PHẠM VI DỮ LIỆU | SẠCH | sha256:2e81a19d |
+| 98 | 25/07/2026 | [`AUDIT-M5-WAREHOUSE-20260725.md`](AUDIT-M5-WAREHOUSE-20260725.md) | báo cáo | 📦 BÁO CÁO TRẠNG THÁI M5 — KHO HÀNG (cập nhật 25/07/2026) | SẠCH | sha256:77dd63f9 |
+| 99 | 10/07/2026 | [`AUDIT-KHO-THANH-PHAM-ORDER-LINK-20260710.md`](AUDIT-KHO-THANH-PHAM-ORDER-LINK-20260710.md) | báo cáo | 🔍 AUDIT — khothanhpham Order Link + Giao Hàng Filter | SẠCH | sha256:29cb6a36 |
+| 100 | 10/07/2026 | [`AUDIT-S6-GIAVON-BUG-20260710.md`](AUDIT-S6-GIAVON-BUG-20260710.md) | báo cáo | 🔍 AUDIT S6 — CEO Không Xem Được Giá Vốn/Lợi Nhuận | SẠCH | sha256:b24c9003 |
+| 101 | 10/07/2026 | [`BUILD-G1-MATERIAL-TABLES-20260710.md`](BUILD-G1-MATERIAL-TABLES-20260710.md) | báo cáo | 🔍 BUILD G1 — materialsupplier + materialprice Tables | SẠCH | sha256:aaa1e7d4 |
+| 102 | 10/07/2026 | [`BUILD-KHO-THANH-PHAM-ORDER-FILTER-20260710.md`](BUILD-KHO-THANH-PHAM-ORDER-FILTER-20260710.md) | báo cáo | 🔨 BUILD — khothanhpham Order Filter (V0.239) | SẠCH | sha256:214aaeea |
+| 103 | 10/07/2026 | [`CLEANUP-PHIEU-GIAO-HANG-20260710.md`](CLEANUP-PHIEU-GIAO-HANG-20260710.md) | báo cáo | 🧹 CLEANUP — Phiếu Giao Hàng + Full System Scan (V0.238 sót) | SẠCH | sha256:7a06b250 |
+| 104 | 06/07/2026 | [`AUDIT-CHUNG-TU-KE-TOAN-20260706.md`](AUDIT-CHUNG-TU-KE-TOAN-20260706.md) | báo cáo | 🔍 Audit Report — 'chungtuketoan' Table | SẠCH | sha256:7b3901c8 |
+| 105 | 06/07/2026 | [`AUDIT-M5-WAREHOUSE-20260706.md`](AUDIT-M5-WAREHOUSE-20260706.md) | báo cáo | 🔍 AUDIT M5 — Kho Hàng (Warehouse) Discovery | SẠCH | sha256:82a89358 |
+| 106 | 06/07/2026 | [`CHANGELOG-DETAIL.md`](CHANGELOG-DETAIL.md) | báo cáo | 📜 Changelog Chi Tiết — V0.233 → V0.100 | SẠCH | sha256:92219c0c |
+| 107 | 06/07/2026 | [`CLEANUP-FINAL-V344-20260706.md`](CLEANUP-FINAL-V344-20260706.md) | báo cáo | 🧹 Cleanup Final — V3.44 Close (PLAN-20260706) | SẠCH | sha256:c027bf6e |
+| 108 | 06/07/2026 | [`FORM-MAU-RENAME-PROPOSAL-20260706.md`](FORM-MAU-RENAME-PROPOSAL-20260706.md) | báo cáo | 🏷️ Form Mẫu Rename Proposal — PLAN-20260706-form-mau-standardization | SẠCH | sha256:45bce6be |
+| 109 | 06/07/2026 | [`FORM-MAU-VERIFY-AND-APPLY-20260706.md`](FORM-MAU-VERIFY-AND-APPLY-20260706.md) | báo cáo | 🔍 Form Mẫu Verify & Apply — PLAN-20260706-form-mau-standardization | SẠCH | sha256:e567ba56 |
+| 110 | 06/07/2026 | [`IMPLEMENTATION-CHUNG-TU-KE-TOAN-20260706.md`](IMPLEMENTATION-CHUNG-TU-KE-TOAN-20260706.md) | báo cáo | 📋 Implementation Report — V0.231: 'chungtuketoan' (V3.44 Option A) | SẠCH | sha256:027270df |
+| 111 | 06/07/2026 | [`IMPLEMENTATION-V0230-NGHIEM-THU-DOI-CHIEU.md`](IMPLEMENTATION-V0230-NGHIEM-THU-DOI-CHIEU.md) | báo cáo | 📋 Implementation Report — V0.230: Nghiệm Thu & Đối Chiếu Công Nợ (V3.44) | SẠCH | sha256:0ecfc050 |
+| 112 | 06/07/2026 | [`SMOKE-TEST-V0230-AND-FORM-MAU-AUDIT.md`](SMOKE-TEST-V0230-AND-FORM-MAU-AUDIT.md) | báo cáo | 🔬 Smoke Test + Form Mẫu Audit — V0.230 | SẠCH | sha256:26c47f5d |
+| 113 | 05/07/2026 | [`AUDIT-V0227-ARCHITECTURE-AND-GAP-SCAN.md`](AUDIT-V0227-ARCHITECTURE-AND-GAP-SCAN.md) | báo cáo | 🔍 AUDIT-V0227 — Architecture Confirm + Gap Scan | SẠCH | sha256:555bc137 |
+| 114 | 05/07/2026 | [`REAL-USER-PILOT-V0226B-FINAL-GUARD.md`](REAL-USER-PILOT-V0226B-FINAL-GUARD.md) | báo cáo | 📋 V0.226B Final Guard Before Owner-Approved Apply | SẠCH | sha256:a3b99331 |
+| 115 | 05/07/2026 | [`REAL-USER-PILOT-V0227-BATCH0-VERIFY.md`](REAL-USER-PILOT-V0227-BATCH0-VERIFY.md) | báo cáo | 📋 V0.227 Batch 0 — Admin Verify Report | SẠCH | sha256:8c07d6a3 |
+| 116 | 05/07/2026 | [`REAL-USER-PILOT-V0227-BATCH1-CEO.md`](REAL-USER-PILOT-V0227-BATCH1-CEO.md) | báo cáo | 📋 V0.227 Batch 1 — CEO Apply Report | SẠCH | sha256:80864b15 |
+| 117 | 02/07/2026 | [`REAL-USER-PILOT-V0226A-APPLY-HARDENING.md`](REAL-USER-PILOT-V0226A-APPLY-HARDENING.md) | báo cáo | 📋 V0.226A Apply Hardening Report | SẠCH | sha256:63d555fa |
+| 118 | 28/06/2026 | [`REAL-USER-PILOT-MATRIX-DRYRUN-20260628.md`](REAL-USER-PILOT-MATRIX-DRYRUN-20260628.md) | báo cáo | 📋 Real User Pilot Matrix — Dry-Run Report V0.224 | SẠCH | sha256:57b17e97 |
+| 119 | 28/06/2026 | [`REAL-USER-PILOT-OWNER-CONFIRMATION-V0225.md`](REAL-USER-PILOT-OWNER-CONFIRMATION-V0225.md) | báo cáo | 📋 Real User Pilot — Owner Confirmation V0.225 | SẠCH | sha256:fc2b8998 |
+| 120 | 28/06/2026 | [`REAL-USER-PILOT-UNIQUE-EMPLOYEE-MASTER-V0225C.md`](REAL-USER-PILOT-UNIQUE-EMPLOYEE-MASTER-V0225C.md) | báo cáo | 📋 Unique Employee Master — V0.225C Report | SẠCH | sha256:05f9bdbf |
+| 121 | 28/06/2026 | [`REAL-USER-PILOT-UNIQUE-EMPLOYEE-MASTER-V0225D.md`](REAL-USER-PILOT-UNIQUE-EMPLOYEE-MASTER-V0225D.md) | báo cáo | 📋 Unique Employee Master — V0.225D Report | SẠCH | sha256:f6d2428c |
+| 122 | 28/06/2026 | [`REAL-USER-PILOT-UNIQUE-EMPLOYEE-MASTER-V0225E.md`](REAL-USER-PILOT-UNIQUE-EMPLOYEE-MASTER-V0225E.md) | báo cáo | 📋 Unique Employee Master — V0.225E Final Cleanup | SẠCH | sha256:dc2557cd |
+| 123 | 28/06/2026 | [`REAL-USER-PILOT-V0226-APPLY-PLAN.md`](REAL-USER-PILOT-V0226-APPLY-PLAN.md) | báo cáo | 📋 V0.226 Safe User Apply Plan (Hardened V0.226A) | SẠCH | sha256:1ec7fb59 |
+| 124 | 27/06/2026 | [`LOCAL-VS-VPS-DIFF-20260627.md`](LOCAL-VS-VPS-DIFF-20260627.md) | báo cáo | 📊 ERP Tân Phát — Báo Cáo Chênh Lệch Local vs VPS | SẠCH | sha256:c2aafc5b |
+| 125 | 27/06/2026 | [`RBAC-P1-GAP-CLOSEOUT-20260627.md`](RBAC-P1-GAP-CLOSEOUT-20260627.md) | báo cáo | 📊 RBAC P1 Gap Closeout — Báo Cáo Chi Tiết Toàn Diện | SẠCH | sha256:cf22d96a |
+| 126 | 27/06/2026 | [`RBAC-V0223-EARLY-STAFF-PILOT-GATE.md`](RBAC-V0223-EARLY-STAFF-PILOT-GATE.md) | báo cáo | 🔒 RBAC V0.223 — Early Real Staff Pilot Gate | SẠCH | sha256:e1efd33c |
+| 127 | 14/06/2026 | [`MODULE-PROGRESS.md`](MODULE-PROGRESS.md) | báo cáo | 📦 Module Progress — ERP Tân Phát | SẠCH | sha256:1fc2031c |
+| 128 | 08/05/2026 | [`CHANGELOG-ARCHIVE.md`](CHANGELOG-ARCHIVE.md) | báo cáo | 📜 Changelog Archive — V0.99 → V0.00 | SẠCH | sha256:e8a2c93c |
+| 129 | — | [`ban-in-bao-gia-20261220/01-minh-hoa-01-dong.pdf`](ban-in-bao-gia-20261220/01-minh-hoa-01-dong.pdf) | PDF | — | ẢNH/PDF — RÀ TAY | sha256:79232a07 |
+| 130 | — | [`ban-in-bao-gia-20261220/01-minh-hoa-01-dong.png`](ban-in-bao-gia-20261220/01-minh-hoa-01-dong.png) | ảnh | — | ẢNH/PDF — RÀ TAY | sha256:ec1c2852 |
+| 131 | — | [`ban-in-bao-gia-20261220/02-minh-hoa-05-dong.pdf`](ban-in-bao-gia-20261220/02-minh-hoa-05-dong.pdf) | PDF | — | ẢNH/PDF — RÀ TAY | sha256:53b8bfce |
+| 132 | — | [`ban-in-bao-gia-20261220/02-minh-hoa-05-dong.png`](ban-in-bao-gia-20261220/02-minh-hoa-05-dong.png) | ảnh | — | ẢNH/PDF — RÀ TAY | sha256:b799afa7 |
+| 133 | — | [`ban-in-bao-gia-20261220/03-minh-hoa-20-dong.pdf`](ban-in-bao-gia-20261220/03-minh-hoa-20-dong.pdf) | PDF | — | ẢNH/PDF — RÀ TAY | sha256:a3bcfa4e |
+| 134 | — | [`ban-in-bao-gia-20261220/03-minh-hoa-20-dong.png`](ban-in-bao-gia-20261220/03-minh-hoa-20-dong.png) | ảnh | — | ẢNH/PDF — RÀ TAY | sha256:ec921e16 |
+| 135 | — | [`ban-in-bao-gia-20261220/04-minh-hoa-30-dong.pdf`](ban-in-bao-gia-20261220/04-minh-hoa-30-dong.pdf) | PDF | — | ẢNH/PDF — RÀ TAY | sha256:4da54996 |
+| 136 | — | [`ban-in-bao-gia-20261220/04-minh-hoa-30-dong.png`](ban-in-bao-gia-20261220/04-minh-hoa-30-dong.png) | ảnh | — | ẢNH/PDF — RÀ TAY | sha256:1a54ceca |
+| 137 | — | [`ban-in-bao-gia-20261220/05-minh-hoa-ban-nhap-co-dau-chim.pdf`](ban-in-bao-gia-20261220/05-minh-hoa-ban-nhap-co-dau-chim.pdf) | PDF | — | ẢNH/PDF — RÀ TAY | sha256:56fc56eb |
+| 138 | — | [`ban-in-bao-gia-20261220/05-minh-hoa-ban-nhap-co-dau-chim.png`](ban-in-bao-gia-20261220/05-minh-hoa-ban-nhap-co-dau-chim.png) | ảnh | — | ẢNH/PDF — RÀ TAY | sha256:0f754d5d |
 
-## C. CHỈ NỘI BỘ — báo cáo trong `docs/` chưa công khai (129)
+## C. CHỈ NỘI BỘ — báo cáo trong `docs/` chưa công khai (131)
 
 | # | Ngày | Tiêu đề | Tệp nội bộ | Lý do giữ nội bộ |
 |---|---|---|---|---|
-| 1 | 20/12/2026 | QUY HOẠCH GỐC DỰ ÁN + PHƯƠNG ÁN PHÂN TẦNG LUẬT — 20/12/2026 | `docs/reports/QUY-HOACH-GOC-VA-PHAN-TANG-LUAT-20261220.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
-| 2 | 06/09/2026 | GÓI BÀN GIAO NOTION — mục sổ #221 → #242 (02/09 → 06/09/2026) | `docs/GOI-BAN-GIAO-NOTION-20260906.md` | NB-MA-NGUON |
-| 3 | 06/09/2026 | BỘ TIÊU CHÍ NGHIỆM THU — VÁ RÒ KHOÁ NỘI BỘ (§19.1) + DỌN ĐẦU BẢNG CÒN SÓT (§8/§9) | `docs/reports/UI-CHECKLIST-ro-id-va-dau-bang-20260906.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
-| 4 | 03/09/2026 | GHI CHÚ PHƠI NHIỄM CÒN LẠI — KHO BÁO CÁO CÔNG KHAI | `docs/GHI-CHU-PHOI-NHIEM-CON-LAI-20260903.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
-| 5 | 03/09/2026 | BẢNG TIÊU CHÍ NGHIỆM THU — '/m1/khach-hang' · 03/09/2026 | `docs/reports/UI-CHECKLIST-khach-hang-20260903.md` | NB-MA-NGUON |
-| 6 | 29/08/2026 | MÀN PHÂN QUYỀN — BẢN ĐỒ HIỆN TRẠNG · WIREFRAME · TIÊU CHÍ NGHIỆM THU | `docs/reports/UX-PHAN-QUYEN-BAN-DO-VA-WIREFRAME-20260829.md` | NB-MA-NGUON |
-| 7 | 28/08/2026 | BẢN SAO NGHIỆM THU — MÀN '/m0/security', PHẦN D3 (VAI TRÒ RIÊNG) — 28/08/2026 | `docs/reports/UI-CHECKLIST-m0-security-d3-20260828.md` | NB-MA-NGUON |
-| 8 | 27/08/2026 | WIREFRAME — TRUNG TÂM PHÂN QUYỀN (SECURITY CENTER) | `docs/reports/WIREFRAME-SECURITY-CENTER-20260827.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
-| 9 | 27/08/2026 | WIREFRAME — GOM BIỂU MẪU VÀ HỢP ĐỒNG VÀO THANH BÊN TÀI CHÍNH | `docs/reports/WIREFRAME-SIDEBAR-GOM-TAI-CHINH-20260827.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
-| 10 | 26/08/2026 | LỆCH CƠ SỞ DỮ LIỆU — LOCAL ↔ MÁY VẬN HÀNH (BẢN RIÊNG) | `docs/reports/PHASE1-DB-DRIFT-PRIVATE-20260826.md` | NB-MA-NGUON |
-| 11 | 26/08/2026 | SỔ THI HÀNH — PHASE 1 · MODULE & MENU PHỤC VỤ KINH DOANH (BẢN RIÊNG) | `docs/reports/PHASE1-EXECUTION-LEDGER-PRIVATE-20260826.md` | NB-MA-NGUON |
-| 12 | 26/08/2026 | WIREFRAME — MÀN "TÀI KHOẢN ĐANG CHỜ PHÂN QUYỀN" | `docs/reports/PHASE1-WIREFRAME-MAN-CHO-PHAN-QUYEN-20260826.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
-| 13 | 25/08/2026 | GÓI QUYẾT ĐỊNH OWNER — 25/08/2026 · XỬ LÝ MỘT LƯỢT | `docs/reports/GOI-QUYET-DINH-OWNER-20260825.md` | NB-DU-LIEU-KD · NB-MA-NGUON |
-| 14 | 25/08/2026 | TIÊU CHÍ NGHIỆM THU — MÀN CẤU HÌNH PHỤ CẤP KHỔ TRẢI | `docs/reports/UI-CHECKLIST-cau-hinh-phu-cap-kho-trai-20260825.md` | NB-MA-NGUON |
-| 15 | 23/08/2026 | AUDIT ĐỘ RỖNG CỦA LUẬT — 23/08/2026 | `docs/reports/AUDIT-DO-RONG-LUAT-20260823.md` | NB-DU-LIEU-KD · NB-MA-NGUON |
-| 16 | 23/08/2026 | KẾ HOẠCH BÀI BẢN — PHÂN QUYỀN LINH HOẠT TOÀN HỆ THỐNG + MẪU ĐƠN HÀNG | `docs/reports/KE-HOACH-PHAN-QUYEN-LINH-HOAT-VA-MAU-DON-HANG-20260823.md` | NB-MA-NGUON |
-| 17 | 23/08/2026 | 🔄 KẾ HOẠCH QUAY LUI — ĐỢT PHÁT HÀNH V1.00.353 | `docs/reports/KE-HOACH-QUAY-LUI-V1.00.353.md` | NB-MA-NGUON |
-| 18 | 23/08/2026 | KHẢO SÁT GO-LIVE CHUỖI KHÁCH HÀNG → BÁO GIÁ → ĐƠN HÀNG | `docs/reports/KHAO-SAT-GOLIVE-CHUOI-BAN-HANG-20260823.md` | NB-DU-LIEU-KD · NB-MA-NGUON |
-| 19 | 23/08/2026 | TIÊU CHÍ NGHIỆM THU — ĐỢT 5: QUYỀN CHUYỂN TRẠNG THÁI THEO TỪNG BƯỚC | `docs/reports/TIEU-CHI-NGHIEM-THU-DOT-5-20260823.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
-| 20 | 23/08/2026 | ✅ NGHIỆM THU GIAO DIỆN — '/m0/security' · MỤC "QUYỀN HÀNH ĐỘNG THEO VAI TRÒ" (ĐỢT D) | `docs/reports/UI-CHECKLIST-m0-security-ma-tran-quyen-20260823.md` | NB-MA-NGUON |
-| 21 | 22/08/2026 | KẾ HOẠCH LÙI — PHÁT HÀNH V1.00.351 (22/08/2026) | `docs/reports/KE-HOACH-LUI-V1.00.351.md` | NB-HA-TANG · NB-MA-NGUON |
-| 22 | 20/08/2026 | ĐÓNG CHỦ ĐỀ THƯ VIỆN SKILL — THI CÔNG S1–S10 · 20/08/2026 | `docs/reports/DONG-CHU-DE-SKILL-S1-S10-20260820.md` | NB-MA-NGUON |
-| 23 | 20/08/2026 | RÀ KỸ CHỐNG SAI SÓT & TRÙNG LẶP — 20/08/2026 | `docs/reports/RA-KY-CHONG-SAI-SOT-20260820.md` | NB-MA-NGUON |
-| 24 | 19/08/2026 | 📋 KẾ HOẠCH IMPORT 3 DANH MỤC NỀN TỪ APPSHEET → ERP — v5 (PLAN-ONLY) | `docs/PLAN-IMPORT-APPSHEET-DANHMUC-NEN.md` | NB-MA-NGUON |
-| 25 | 19/08/2026 | KẾ HOẠCH NÂNG CẤP THƯ VIỆN SKILL — PLAN ONLY | `docs/SKILL_UPGRADE_PLAN_20260819.md` | NB-MA-NGUON |
-| 26 | 17/08/2026 | BÁO CÁO — M5 LÁT C: Giao thiếu / cộng dồn không vượt tổng đặt — nội bộ (private) | `docs/BAO-CAO-M5-LATC-GIAO-THIEU-2026-08-17.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
-| 27 | 16/08/2026 | BÁO CÁO KHÉP VÒNG NÂNG CẤP 5 FILE QUẢN TRỊ (16/08/2026) — nội bộ (private) | `docs/BAO-CAO-CLOSEOUT-5FILE-2026-08-16.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
-| 28 | 16/08/2026 | BÁO CÁO — DỌN KHO BÁO CÁO + LỚP BẢO VỆ MÁY CHỦ #2 (16/08/2026) — nội bộ (private) | `docs/BAO-CAO-DON-KHO-VA-LOP-BAO-VE-2-2026-08-16.md` | NB-HA-TANG · NB-MA-NGUON |
-| 29 | 16/08/2026 | BÁO CÁO — PHẦN L (trường 11) + PHẦN M (M5 khảo sát + thiết kế) 16/08/2026 — nội bộ (private) | `docs/BAO-CAO-L-FIELD11-M-M5-KHAO-SAT-2026-08-16.md` | NB-MA-NGUON |
-| 30 | 16/08/2026 | BÁO CÁO — M5 LÁT 1: Giao hàng xác nhận → tự trừ tồn thành phẩm + ghi sổ — 16/08/2026 — nội bộ (private) | `docs/BAO-CAO-M5-LAT1-GIAO-HANG-TRU-TON-2026-08-16.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
-| 31 | 16/08/2026 | BÁO CÁO — M5 mở rộng: Trả trước NCC (A) · Upload chứng từ (B) · Giao thiếu/đóng đơn thiếu (C) — V0 + thiết kế  | `docs/BAO-CAO-M5-V0-MO-RONG-ABC-2026-08-16.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
-| 32 | 16/08/2026 | BÁO CÁO — M5 KHO HÀNG, KHẢO SÁT VÒNG 2 (workflow Owner ↔ code thật) — 16/08/2026 — nội bộ (private) | `docs/BAO-CAO-M5-VONG2-WORKFLOW-OWNER-2026-08-16.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
-| 33 | 16/08/2026 | BÁO CÁO ĐỢT TOOLING DỨT ĐIỂM SAU KHÉP VÒNG 5 FILE (16/08/2026) — nội bộ (private) | `docs/BAO-CAO-TOOLING-CLOSEOUT-2026-08-16.md` | NB-MA-NGUON |
-| 34 | 16/08/2026 | BÁO CÁO NÂNG CẤP 5 FILE QUẢN TRỊ → VNEXT (16/08/2026) — nội bộ (private) | `docs/BAO-CAO-VNEXT-GOVERNANCE-2026-08-16.md` | NB-BI-MAT · NB-HA-TANG · NB-MA-NGUON |
-| 35 | 15/08/2026 | 📋 RULES-INVENTORY — 5 FILE QUẢN TRỊ (rà ngày 15/08/2026) | `docs/RULES-INVENTORY-2026-08-15.md` | NB-MA-NGUON |
-| 36 | 11/08/2026 | KẾ HOẠCH PHÁT HÀNH — V1.00.337 (ĐỢT BÁN HÀNG M3) | `docs/RELEASE-PLAN-V1.00.337.md` | NB-MA-NGUON |
-| 37 | 10/08/2026 | BÁO CÁO: ĐỘ SẴN SÀNG BÀN GIAO VẬN HÀNH + TỒN ĐỌNG TOÀN DỰ ÁN | `docs/BAO-CAO-BAN-GIAO-VAN-HANH-VA-TON-DONG-2026-08-10.md` | NB-MA-NGUON |
-| 38 | 10/08/2026 | LÀM RÕ WORKFLOW: CÔNG VIỆC (M8) ↔ CRM ↔ THIẾT KẾ — VÀ HƯỚNG GOM GỌN | `docs/WORKFLOW-M8-CRM-THIETKE-LAM-RO-2026-08-10.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
-| 39 | 09/08/2026 | 🤝 BÀN GIAO — CHUYỂN SANG LÀM VIỆC BẰNG CURSOR | `docs/BAN-GIAO-SANG-CURSOR-2026-08-09.md` | NB-MA-NGUON |
-| 40 | 09/08/2026 | BÁO CÁO ĐIỀU TRA D1 · D2 · D3 — 3 MỤC CHỜ OWNER DUYỆT | `docs/BAO-CAO-DIEU-TRA-D1-D2-D3-2026-08-09.md` | NB-MA-NGUON |
-| 41 | 09/08/2026 | ‹tiêu đề đã che — chứa chi tiết hạ tầng/cá nhân› | ‹tên tệp đã che› | NB-HA-TANG |
-| 42 | 09/08/2026 | BÁO CÁO F1–F4 — QUAY LUI VỀ CHUẨN VPS + DECISION GATE MỚI | `docs/BAO-CAO-F1-F4-ROLLBACK-VE-CHUAN-VPS-2026-08-09.md` | NB-MA-NGUON |
-| 43 | 09/08/2026 | BÁO CÁO — PHỤC HỒI FILE TỪ THÙNG RÁC + CHẠY ĐỦ 8 BỘ TEST CÒN LẠI | `docs/BAO-CAO-PHUC-HOI-THUNG-RAC-VA-TEST-2026-08-09.md` | NB-MA-NGUON |
-| 44 | 09/08/2026 | BÁO CÁO RÀ SOÁT TỔNG LỰC TÍNH TOÀN VẸN — SAU SỰ CỐ MẤT FILE 02/08 | `docs/BAO-CAO-RA-SOAT-TONG-LUC-TOAN-VEN-2026-08-09.md` | NB-MA-NGUON |
-| 45 | 09/08/2026 | 🛑 STOP — ĐỢT 2 DỪNG: SCHEMA LOCAL ↔ VPS LỆCH 4 CỘT | `docs/STOP-DOT-2-SCHEMA-LECH-MUA-HANG-2026-08-09.md` | NB-MA-NGUON |
-| 46 | 08/08/2026 | BÁO CÁO RÀ SOÁT TỔNG LỰC SAU SỰ CỐ MẤT FILE | `docs/BAO-CAO-RA-SOAT-TONG-LUC-SAU-SU-CO-MAT-FILE-2026-08-08.md` | NB-MA-NGUON |
-| 47 | 08/08/2026 | BÁO CÁO TỔNG QUAN 11 MODULE ERP + ĐỀ XUẤT MODULE TIẾP THEO | `docs/BAO-CAO-TONG-QUAN-11-MODULE-VA-DE-XUAT-TIEP-THEO-2026-08-08.md` | NB-MA-NGUON |
-| 48 | 08/08/2026 | BÁO CÁO TỔNG HỢP CUỐI CÙNG — RÀ SOÁT SAU SỰ CỐ MẤT FILE 02/08/2026 | `docs/PHU-LUC-RA-SOAT-TONG-LUC-2026-08-08-toan-van.md` | NB-HA-TANG · NB-MA-NGUON |
-| 49 | 01/08/2026 | BÁO CÁO — M1 MASTER DATA: DETAILED CLOSEOUT | `docs/BAO-CAO-M1-DETAILED-CLOSEOUT-2026-08-01.md` | NB-MA-NGUON |
-| 50 | 01/08/2026 | BÁO CÁO — M1 CHỐT QUYẾT ĐỊNH OWNER CUỐI CÙNG | `docs/BAO-CAO-M1-FINAL-OWNER-DECISIONS-CLOSEOUT-2026-08-01.md` | NB-HA-TANG · NB-MA-NGUON |
-| 51 | 01/08/2026 | BÁO CÁO — NỀN PHÂN QUYỀN LINH HOẠT M1 (CLOSEOUT) | `docs/BAO-CAO-M1-FLEXIBLE-RBAC-FOUNDATION-CLOSEOUT-2026-08-01.md` | NB-CA-NHAN · NB-MA-NGUON |
-| 52 | 01/08/2026 | BÁO CÁO — M1 MENU UAT CLOSEOUT | `docs/BAO-CAO-M1-MENU-UAT-CLOSEOUT-2026-08-01.md` | NB-CA-NHAN · NB-MA-NGUON |
-| 53 | 31/07/2026 | BÁO CÁO M1 — CODE CLOSEOUT + 4 QUYẾT ĐỊNH GATE A2 | `docs/BAO-CAO-M1-CODE-AND-A2-DECISION-CLOSEOUT-2026-07-31.md` | NB-HA-TANG · NB-MA-NGUON |
-| 54 | 31/07/2026 | BÁO CÁO M1 — GỠ CỔNG LOCAL + AN TOÀN GIÁ (31/07/2026) | `docs/BAO-CAO-M1-LOCAL-GATE-RESOLUTION-DYNAMIC-PRICING-2026-07-31.md` | NB-MA-NGUON |
-| 55 | 30/07/2026 | BÁO CÁO RÀ SOÁT HỆ THỐNG HƯỚNG DẪN & CÔNG CỤ AI — ERP TÂN PHÁT | `docs/BAO-CAO-AI-TOOLING-GOVERNANCE-INDEPENDENT-REVIEW-2026-07-30.md` | NB-MA-NGUON |
-| 56 | 30/07/2026 | BÁO CÁO CHỐT AI TOOLING & GOVERNANCE — ERP TÂN PHÁT | `docs/BAO-CAO-CHOT-AI-TOOLING-GOVERNANCE-2026-07-30.md` | NB-MA-NGUON |
-| 57 | 25/07/2026 | 📋 BÁO CÁO M1 OWNER-CONTRACT DEEP-DIVE (2026-07-25) | `docs/BAO-CAO-M1-OWNER-CONTRACT-DEEP-DIVE-2026-07-25.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
-| 58 | 25/07/2026 | 📋 BÁO CÁO M1 OWNER-CONTRACT — CODE REMEDIATION + TOOL GOVERNANCE (2026-07-25) | `docs/BAO-CAO-M1-OWNER-CONTRACT-FINAL-CODE-REMEDIATION-2026-07-25.md` | NB-CA-NHAN · NB-DU-LIEU-KD · NB-MA-NGUON |
-| 59 | 25/07/2026 | 📋 BÁO CÁO M1 OWNER-CONTRACT REMEDIATION (2026-07-25) | `docs/BAO-CAO-M1-OWNER-CONTRACT-REMEDIATION-2026-07-25.md` | NB-MA-NGUON |
-| 60 | 25/07/2026 | 📋 BÁO CÁO CHI TIẾT — MODULE MF (TÀI CHÍNH): HIỆN TRẠNG, LỆCH SSOT & PHƯƠNG ÁN ĐÀO SÂU | `docs/BAO-CAO-MF-DAO-SAU-2026-07-25.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
-| 61 | 25/07/2026 | 🔍 BÁO CÁO RÀ SOÁT M1 (MASTER DATA) — ĐỐI CHIẾU 3 TẦNG (DB ↔ SPEC ↔ CODE) | `docs/BAO-CAO-RA-SOAT-M1-3TANG-2026-07-25.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
-| 62 | 25/07/2026 | 🏛️ BÁO CÁO RÀ SOÁT TOÀN HỆ — ĐỐI CHIẾU 3 TẦNG (DB ↔ SPEC NOTION ↔ CODE) | `docs/BAO-CAO-RA-SOAT-TOAN-HE-3TANG-2026-07-25.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
-| 63 | 25/07/2026 | FINAL DOC V3.43.11 CLOSEOUT — 25/07/2026 | `docs/reports/FINAL-DOC-V34311-CLOSEOUT-20260725.md` | NB-CA-NHAN · NB-MA-NGUON |
-| 64 | 23/07/2026 | HỒ SƠ TRIỂN KHAI V0.303 — 23/07/2026 | `docs/golive/DEPLOY-V0303-20260723-FULL-REPORT.md` | NB-MA-NGUON |
-| 65 | 23/07/2026 | PL4 — SỔ QUYẾT ĐỊNH CỦA OWNER (chốt rồi, KHÔNG hỏi lại) | `docs/golive/PL4-hr-org-rbac/OWNER-DECISIONS-LOG.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
-| 66 | 23/07/2026 | PL4 — PHASE 2: KHẮC PHỤC F1/F1B/F2 (Authorization Remediation) | `docs/golive/PL4-hr-org-rbac/PHASE-2-F1F2-REMEDIATION.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
-| 67 | 23/07/2026 | BẢN NHÁP ĐÍNH CHÍNH BÁO CÁO CÔNG KHAI — CHỜ OWNER DUYỆT | `docs/golive/PUBLIC-REPORT-CORRECTION-R11-DRAFT.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
-| 68 | 22/07/2026 | PL4 — KNOWN GAPS, BLOCKERS & DEFERRED | `docs/golive/PL4-hr-org-rbac/BLOCKERS-DEFERRED.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
-| 69 | 22/07/2026 | PL4 — FINAL TRACE PACK (Evidence Closure) | `docs/golive/PL4-hr-org-rbac/FINAL-TRACE-PACK.md` | NB-MA-NGUON |
-| 70 | 22/07/2026 | PL4 — SECTION 9: UI "Tài khoản đăng nhập" + "Chuyển nghỉ việc" | `docs/golive/PL4-hr-org-rbac/PHASE-1-UI-SECTION.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
-| 71 | 22/07/2026 | PL4 — PHASE 1A IMPLEMENTATION REPORT | `docs/golive/PL4-hr-org-rbac/PHASE-1A-IMPLEMENTATION.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
-| 72 | 22/07/2026 | PL4 — PHASE 1B: ACCOUNT PROVISIONING (INACTIVE) + LINKAGE | `docs/golive/PL4-hr-org-rbac/PHASE-1B-LINKAGE.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
-| 73 | 22/07/2026 | PL4 — PHASE 1C: ADMIN SECURITY COMPLETION (activate + password + role) | `docs/golive/PL4-hr-org-rbac/PHASE-1C-SECURITY-BOUNDARY.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
-| 74 | 22/07/2026 | PL4 — PHASE 1D: EMPLOYEE TERMINATION + ACCESS OFFBOARDING | `docs/golive/PL4-hr-org-rbac/PHASE-1D-OFFBOARDING.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
-| 75 | 22/07/2026 | PL4 — TEST & EVIDENCE (Phase 1A–1D + UI) | `docs/golive/PL4-hr-org-rbac/TEST-EVIDENCE.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
-| 76 | 21/07/2026 | 🔬 DEEP ANALYSIS — Chuỗi Quotation → Receivable (M3 → MF) | `docs/golive/DEEP-ANALYSIS-FLOW-M3-MF-20260721.md` | NB-MA-NGUON |
-| 77 | 21/07/2026 | DEEP FOLLOWUP — 21/07/2026 (V0.259) | `docs/golive/DEEP-FOLLOWUP-20260721.md` | NB-MA-NGUON |
-| 78 | 21/07/2026 | FIX F-SEC-01 — LSX → KTP Transaction (V0.257) | `docs/golive/FIX-F-SEC-01-LSX-KTP-TRANSACTION-V0257.md` | NB-MA-NGUON |
-| 79 | 21/07/2026 | FSEC01 MERGE + NEXT STEPS — 21/07/2026 (V0.258) | `docs/golive/FSEC01-MERGE-AND-NEXT-20260721.md` | NB-MA-NGUON |
-| 80 | 21/07/2026 | MERGE-GATE RECONCILIATION REPORT — 21/07/2026 | `docs/golive/MERGE-GATE-RECONCILIATION-20260721.md` | NB-MA-NGUON |
-| 81 | 21/07/2026 | PLAN F-SEC-02 & F-SEC-03 (V0.258) — PLAN-ONLY, CHƯA IMPLEMENT | `docs/golive/PLAN-F-SEC-02-03-V0258.md` | NB-MA-NGUON |
-| 82 | 18/07/2026 | MERGE-GATE REPORT — 18/07/2026 | `docs/golive/MERGE-GATE-20260718.md` | NB-MA-NGUON |
-| 83 | 18/07/2026 | TP-ERP CONTROL AUDIT — 18/07/2026 | `docs/golive/TP-ERP-CONTROL-AUDIT-20260718.md` | NB-MA-NGUON |
-| 84 | 18/07/2026 | WORKTREE-PRESERVE REPORT — 18/07/2026 | `docs/golive/WORKTREE-PRESERVE-20260718.md` | NB-BI-MAT · NB-MA-NGUON |
-| 85 | 14/06/2026 | PLAN-20260614-GOLIVE-FOUNDATION-P0.1 — Full Audit + Implementation Plan | `docs/golive/IMPLEMENTATION-PLAN-P01.md` | NB-BI-MAT |
-| 86 | 30/04/2026 | BÁO CÁO RÀ SOÁT - TỔNG THỂ DỰ ÁN ("TOÀN BỘ DỰ ÁN") | `docs/reports/PROJECT_AUDIT_REPORT.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
-| 87 | 06/03/2026 | MC Implementation Status | `docs/MC-Implementation-Status.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
-| 88 | 06/03/2026 | GitHub + VPS Cleanup And Runtime Report | `docs/reports/GITHUB_VPS_CLEANUP_AND_RUNTIME__2026-03-06.md` | NB-HA-TANG · NB-MA-NGUON |
-| 89 | 06/03/2026 | MC Production Readiness Report (2026-03-06) | `docs/reports/MC_PRODUCTION_READINESS__2026-03-06.md` | NB-HA-TANG |
-| 90 | 04/03/2026 | M1 SHOW CREATE TABLE - Full Evidence | `docs/AUDIT-M1-SCHEMA-SHOW-CREATE-TABLES.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
-| 91 | 04/03/2026 | 🔍 AUDIT: M1.4 - Công Đoạn Sản Xuất - Schema Comparison | `docs/AUDIT-M1.4-CONG-DOAN-SCHEMA-COMPARISON.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
-| 92 | 04/03/2026 | 🔍 AUDIT: M1.4 - Đơn Vị Tính (UOM) - Schema Comparison | `docs/AUDIT-M1.4-UOM-SCHEMA-COMPARISON.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
-| 93 | 04/03/2026 | ✅ M1.2 - SẢN PHẨM & VẬT TƯ - IMPLEMENTATION COMPLETE | `docs/M1.2-IMPLEMENTATION-SUMMARY.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
-| 94 | 04/03/2026 | 🧪 TEST CHECKLIST - M1.2 SẢN PHẨM & VẬT TƯ | `docs/M1.2-TEST-CHECKLIST.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
-| 95 | 04/03/2026 | Gap Audit: M1.3 + M6 (Notion vs Code/Schema) | `docs/M1.3-M6-GAP-AUDIT.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
-| 96 | 04/03/2026 | M3 - Completion Audit & Plan | `docs/M3-COMPLETION-AUDIT.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
-| 97 | 04/03/2026 | M3 - Progress Update | `docs/M3-PROGRESS-UPDATE.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
-| 98 | 04/03/2026 | AUDIT REPORT: Pre-Hotfix Facts Check | `docs/reports/AUDIT_REPORT_PRE_HOTFIX.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
-| 99 | 04/03/2026 | AUDIT REPORT: Tinh Gia Manual (Code First) | `docs/reports/AUDIT_TINH_GIA_MANUAL_CODE_FIRST.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
-| 100 | 04/03/2026 | REVIEW REPORT: Tinh Gia Manual Production Readiness | `docs/reports/REVIEW__TINH_GIA_MANUAL__PRODUCTION_READINESS.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
-| 101 | 04/03/2026 | RESTORE AUDIT - ROOT vs tanphat-erp-frontend (POST SYNC) | `docs/RESTORE-AUDIT-ROOT-vs-tanphat-erp-frontend-POSTSYNC.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
-| 102 | 04/03/2026 | RESTORE AUDIT - ROOT vs tanphat-erp-frontend | `docs/RESTORE-AUDIT-ROOT-vs-tanphat-erp-frontend.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
-| 103 | 04/03/2026 | VERIFICATION STATUS — V0.58 → V0.69 | `docs/verification-v060-close.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
-| 104 | 07/02/2026 | M3 P1/P2 ONE-SHOT FIX TRACE PACK (TEXT-FIRST) | `docs/M3_P1P2_CLOSEOUT_20260207.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
-| 105 | 07/02/2026 | M3 P1/P2 EXECUTION REPORT | `docs/M3_P1P2_EXECUTION_REPORT_20260207.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
-| 106 | 07/02/2026 | M3 P1/P2 POST-EXECUTION VERIFICATION TRACE PACK | `docs/M3_P1P2_TRACE_PACK_20260207.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
-| 107 | 06/02/2026 | M3 COMPREHENSIVE AUDIT REPORT | `docs/M3_AUDIT_REPORT_20260206.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
-| 108 | 22/01/2026 | AUDIT REPORT: Preflight Manual Pricing Code Audit | `docs/reports/AUDIT_PREFLIGHT_MANUAL_PRICING_2026-01-22.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
-| 109 | 22/01/2026 | DATABASE AUDIT REPORT: dmvattu & materialitem | `docs/reports/DB_AUDIT__dm_vat_tu__material_item__2026-01-22.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
-| 110 | 22/01/2026 | DOCS AUDIT REPORT: PHASE 0 CONSISTENCY | `docs/reports/DOCS_AUDIT__PHASE0_CONSISTENCY__2026-01-22.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
-| 111 | 22/01/2026 | IMPLEMENTATION REPORT: Master-SKU Link & Demo Seed | `docs/reports/IMPLEMENT__master_sku_link__material_item_seed__2026-01-22.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
-| 112 | 22/01/2026 | IMPLEMENTATION REPORT: Master-SKU Link by ID & Demo Seed | `docs/reports/IMPLEMENT__master_sku_link_by_id__material_item_reset_seed__2026-01-22.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
-| 113 | 22/01/2026 | PHASE 0: MASTER-SKU READY | `docs/reports/PHASE0__MASTER_SKU_READY__2026-01-22.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
-| 114 | 22/01/2026 | PHASE 0 CLOSE: NOT NULL Enforcement & Code Minimal Fix | `docs/reports/PHASE0_CLOSE__NOT_NULL__CODE_MIN_FIX__2026-01-22.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
-| 115 | 14/01/2026 | Báo Cáo Khôi Phục Code - 09/1/2026 đến 14/1/2026 | `docs/RESTORE-REPORT-20260114.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
-| 116 | 06/01/2026 | Checklist Khôi Phục Code - 06/1/2026 đến 14/1/2026 | `docs/RESTORE-CHECKLIST-06-14-JAN.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
-| 117 | 06/01/2026 | ✅ TÓM TẮT KHÔI PHỤC CODE - 06/1/2026 đến 14/1/2026 | `docs/RESTORE-COMPLETE-SUMMARY.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
-| 118 | 06/01/2026 | Báo Cáo Khôi Phục Code Cuối Cùng - 06/1/2026 đến 14/1/2026 | `docs/RESTORE-FINAL-REPORT-06-14-JAN.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
-| 119 | 06/01/2026 | Tóm Tắt Khôi Phục Code - 06/1/2026 đến 14/1/2026 | `docs/RESTORE-SUMMARY-06-14-JAN.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
-| 120 | 30/12/2025 | ✅ G2 ROLLOUT - PROGRESS REPORT | `docs/AUDIT-G2-ROLLOUT-PROGRESS.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
-| 121 | 30/12/2025 | ✅ CHECKPOINT G1 - GLOBAL UX STANDARD (CORE LAYER) | `docs/AUDIT-GLOBAL-UX-STANDARD-G1-CORE.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
-| 122 | 30/12/2025 | ✅ CHECKPOINT G2 - GLOBAL UX STANDARD (ROLLOUT) | `docs/AUDIT-GLOBAL-UX-STANDARD-G2-ROLLOUT.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
-| 123 | 30/12/2025 | ✅ AUDIT - M0.1 dmnhomuniversal SEQUENCE GENERATION | `docs/AUDIT-M0.1-dm_nhom_universal-SEQUENCE.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
-| 124 | 30/12/2025 | ✅ CHECKPOINT A - M1.1 KHÁCH HÀNG | `docs/AUDIT-M1.1-Checkpoint-A.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
-| 125 | 30/12/2025 | ✅ CHECKPOINT B - M1.1 WIZARD UI (COMPLETE) | `docs/AUDIT-M1.1-Checkpoint-B-Wizard-UI.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
-| 126 | 30/12/2025 | ✅ CHECKPOINT C1 - M1.1 SAVE IN-MEMORY | `docs/AUDIT-M1.1-Checkpoint-C1-SAVE-INMEMORY.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
-| 127 | 30/12/2025 | ✅ CHECKPOINT C2 - M1.1 HARDENING UX (DIRTY GUARD) | `docs/AUDIT-M1.1-Checkpoint-C2-HARDENING.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
-| 128 | 30/12/2025 | ✅ AUDIT - M1.2 dmsanpham SCHEMA LOCKED | `docs/AUDIT-M1.2-dm_san_pham-SCHEMA-LOCKED.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
-| 129 | 30/12/2025 | ✅ AUDIT - M1.2 dmvattu SEQ4 + BACKEND COMPUTE | `docs/AUDIT-M1.2-dm_vat_tu-SEQ4-BACKEND-COMPUTE.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
+| 1 | 20/12/2026 | BẢN IN BÁO GIÁ LÀM LẠI THÂN BẢNG + HƯỚNG DẪN ANH TỰ XỬ LÝ KHO GITHUB — 20/12/2026 | `docs/reports/BAN-IN-BAO-GIA-THAN-BANG-VA-GITHUB-20261220.md` | NB-MA-NGUON |
+| 2 | 20/12/2026 | QUY HOẠCH GỐC DỰ ÁN + PHƯƠNG ÁN PHÂN TẦNG LUẬT — 20/12/2026 | `docs/reports/QUY-HOACH-GOC-VA-PHAN-TANG-LUAT-20261220.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
+| 3 | 20/12/2026 | TIÊU CHÍ NGHIỆM THU — THÂN BẢNG BẢN IN BÁO GIÁ · 20/12/2026 | `docs/reports/UI-CHECKLIST-ban-in-bao-gia-20261220.md` | NB-DU-LIEU-KD |
+| 4 | 06/09/2026 | GÓI BÀN GIAO NOTION — mục sổ #221 → #242 (02/09 → 06/09/2026) | `docs/GOI-BAN-GIAO-NOTION-20260906.md` | NB-MA-NGUON |
+| 5 | 06/09/2026 | BỘ TIÊU CHÍ NGHIỆM THU — VÁ RÒ KHOÁ NỘI BỘ (§19.1) + DỌN ĐẦU BẢNG CÒN SÓT (§8/§9) | `docs/reports/UI-CHECKLIST-ro-id-va-dau-bang-20260906.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
+| 6 | 03/09/2026 | GHI CHÚ PHƠI NHIỄM CÒN LẠI — KHO BÁO CÁO CÔNG KHAI | `docs/GHI-CHU-PHOI-NHIEM-CON-LAI-20260903.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
+| 7 | 03/09/2026 | BẢNG TIÊU CHÍ NGHIỆM THU — '/m1/khach-hang' · 03/09/2026 | `docs/reports/UI-CHECKLIST-khach-hang-20260903.md` | NB-MA-NGUON |
+| 8 | 29/08/2026 | MÀN PHÂN QUYỀN — BẢN ĐỒ HIỆN TRẠNG · WIREFRAME · TIÊU CHÍ NGHIỆM THU | `docs/reports/UX-PHAN-QUYEN-BAN-DO-VA-WIREFRAME-20260829.md` | NB-MA-NGUON |
+| 9 | 28/08/2026 | BẢN SAO NGHIỆM THU — MÀN '/m0/security', PHẦN D3 (VAI TRÒ RIÊNG) — 28/08/2026 | `docs/reports/UI-CHECKLIST-m0-security-d3-20260828.md` | NB-MA-NGUON |
+| 10 | 27/08/2026 | WIREFRAME — TRUNG TÂM PHÂN QUYỀN (SECURITY CENTER) | `docs/reports/WIREFRAME-SECURITY-CENTER-20260827.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
+| 11 | 27/08/2026 | WIREFRAME — GOM BIỂU MẪU VÀ HỢP ĐỒNG VÀO THANH BÊN TÀI CHÍNH | `docs/reports/WIREFRAME-SIDEBAR-GOM-TAI-CHINH-20260827.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
+| 12 | 26/08/2026 | LỆCH CƠ SỞ DỮ LIỆU — LOCAL ↔ MÁY VẬN HÀNH (BẢN RIÊNG) | `docs/reports/PHASE1-DB-DRIFT-PRIVATE-20260826.md` | NB-MA-NGUON |
+| 13 | 26/08/2026 | SỔ THI HÀNH — PHASE 1 · MODULE & MENU PHỤC VỤ KINH DOANH (BẢN RIÊNG) | `docs/reports/PHASE1-EXECUTION-LEDGER-PRIVATE-20260826.md` | NB-MA-NGUON |
+| 14 | 26/08/2026 | WIREFRAME — MÀN "TÀI KHOẢN ĐANG CHỜ PHÂN QUYỀN" | `docs/reports/PHASE1-WIREFRAME-MAN-CHO-PHAN-QUYEN-20260826.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
+| 15 | 25/08/2026 | GÓI QUYẾT ĐỊNH OWNER — 25/08/2026 · XỬ LÝ MỘT LƯỢT | `docs/reports/GOI-QUYET-DINH-OWNER-20260825.md` | NB-DU-LIEU-KD · NB-MA-NGUON |
+| 16 | 25/08/2026 | TIÊU CHÍ NGHIỆM THU — MÀN CẤU HÌNH PHỤ CẤP KHỔ TRẢI | `docs/reports/UI-CHECKLIST-cau-hinh-phu-cap-kho-trai-20260825.md` | NB-MA-NGUON |
+| 17 | 23/08/2026 | AUDIT ĐỘ RỖNG CỦA LUẬT — 23/08/2026 | `docs/reports/AUDIT-DO-RONG-LUAT-20260823.md` | NB-DU-LIEU-KD · NB-MA-NGUON |
+| 18 | 23/08/2026 | KẾ HOẠCH BÀI BẢN — PHÂN QUYỀN LINH HOẠT TOÀN HỆ THỐNG + MẪU ĐƠN HÀNG | `docs/reports/KE-HOACH-PHAN-QUYEN-LINH-HOAT-VA-MAU-DON-HANG-20260823.md` | NB-MA-NGUON |
+| 19 | 23/08/2026 | 🔄 KẾ HOẠCH QUAY LUI — ĐỢT PHÁT HÀNH V1.00.353 | `docs/reports/KE-HOACH-QUAY-LUI-V1.00.353.md` | NB-MA-NGUON |
+| 20 | 23/08/2026 | KHẢO SÁT GO-LIVE CHUỖI KHÁCH HÀNG → BÁO GIÁ → ĐƠN HÀNG | `docs/reports/KHAO-SAT-GOLIVE-CHUOI-BAN-HANG-20260823.md` | NB-DU-LIEU-KD · NB-MA-NGUON |
+| 21 | 23/08/2026 | TIÊU CHÍ NGHIỆM THU — ĐỢT 5: QUYỀN CHUYỂN TRẠNG THÁI THEO TỪNG BƯỚC | `docs/reports/TIEU-CHI-NGHIEM-THU-DOT-5-20260823.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
+| 22 | 23/08/2026 | ✅ NGHIỆM THU GIAO DIỆN — '/m0/security' · MỤC "QUYỀN HÀNH ĐỘNG THEO VAI TRÒ" (ĐỢT D) | `docs/reports/UI-CHECKLIST-m0-security-ma-tran-quyen-20260823.md` | NB-MA-NGUON |
+| 23 | 22/08/2026 | KẾ HOẠCH LÙI — PHÁT HÀNH V1.00.351 (22/08/2026) | `docs/reports/KE-HOACH-LUI-V1.00.351.md` | NB-HA-TANG · NB-MA-NGUON |
+| 24 | 20/08/2026 | ĐÓNG CHỦ ĐỀ THƯ VIỆN SKILL — THI CÔNG S1–S10 · 20/08/2026 | `docs/reports/DONG-CHU-DE-SKILL-S1-S10-20260820.md` | NB-MA-NGUON |
+| 25 | 20/08/2026 | RÀ KỸ CHỐNG SAI SÓT & TRÙNG LẶP — 20/08/2026 | `docs/reports/RA-KY-CHONG-SAI-SOT-20260820.md` | NB-MA-NGUON |
+| 26 | 19/08/2026 | 📋 KẾ HOẠCH IMPORT 3 DANH MỤC NỀN TỪ APPSHEET → ERP — v5 (PLAN-ONLY) | `docs/PLAN-IMPORT-APPSHEET-DANHMUC-NEN.md` | NB-MA-NGUON |
+| 27 | 19/08/2026 | KẾ HOẠCH NÂNG CẤP THƯ VIỆN SKILL — PLAN ONLY | `docs/SKILL_UPGRADE_PLAN_20260819.md` | NB-MA-NGUON |
+| 28 | 17/08/2026 | BÁO CÁO — M5 LÁT C: Giao thiếu / cộng dồn không vượt tổng đặt — nội bộ (private) | `docs/BAO-CAO-M5-LATC-GIAO-THIEU-2026-08-17.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
+| 29 | 16/08/2026 | BÁO CÁO KHÉP VÒNG NÂNG CẤP 5 FILE QUẢN TRỊ (16/08/2026) — nội bộ (private) | `docs/BAO-CAO-CLOSEOUT-5FILE-2026-08-16.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
+| 30 | 16/08/2026 | BÁO CÁO — DỌN KHO BÁO CÁO + LỚP BẢO VỆ MÁY CHỦ #2 (16/08/2026) — nội bộ (private) | `docs/BAO-CAO-DON-KHO-VA-LOP-BAO-VE-2-2026-08-16.md` | NB-HA-TANG · NB-MA-NGUON |
+| 31 | 16/08/2026 | BÁO CÁO — PHẦN L (trường 11) + PHẦN M (M5 khảo sát + thiết kế) 16/08/2026 — nội bộ (private) | `docs/BAO-CAO-L-FIELD11-M-M5-KHAO-SAT-2026-08-16.md` | NB-MA-NGUON |
+| 32 | 16/08/2026 | BÁO CÁO — M5 LÁT 1: Giao hàng xác nhận → tự trừ tồn thành phẩm + ghi sổ — 16/08/2026 — nội bộ (private) | `docs/BAO-CAO-M5-LAT1-GIAO-HANG-TRU-TON-2026-08-16.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
+| 33 | 16/08/2026 | BÁO CÁO — M5 mở rộng: Trả trước NCC (A) · Upload chứng từ (B) · Giao thiếu/đóng đơn thiếu (C) — V0 + thiết kế  | `docs/BAO-CAO-M5-V0-MO-RONG-ABC-2026-08-16.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
+| 34 | 16/08/2026 | BÁO CÁO — M5 KHO HÀNG, KHẢO SÁT VÒNG 2 (workflow Owner ↔ code thật) — 16/08/2026 — nội bộ (private) | `docs/BAO-CAO-M5-VONG2-WORKFLOW-OWNER-2026-08-16.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
+| 35 | 16/08/2026 | BÁO CÁO ĐỢT TOOLING DỨT ĐIỂM SAU KHÉP VÒNG 5 FILE (16/08/2026) — nội bộ (private) | `docs/BAO-CAO-TOOLING-CLOSEOUT-2026-08-16.md` | NB-MA-NGUON |
+| 36 | 16/08/2026 | BÁO CÁO NÂNG CẤP 5 FILE QUẢN TRỊ → VNEXT (16/08/2026) — nội bộ (private) | `docs/BAO-CAO-VNEXT-GOVERNANCE-2026-08-16.md` | NB-BI-MAT · NB-HA-TANG · NB-MA-NGUON |
+| 37 | 15/08/2026 | 📋 RULES-INVENTORY — 5 FILE QUẢN TRỊ (rà ngày 15/08/2026) | `docs/RULES-INVENTORY-2026-08-15.md` | NB-MA-NGUON |
+| 38 | 11/08/2026 | KẾ HOẠCH PHÁT HÀNH — V1.00.337 (ĐỢT BÁN HÀNG M3) | `docs/RELEASE-PLAN-V1.00.337.md` | NB-MA-NGUON |
+| 39 | 10/08/2026 | BÁO CÁO: ĐỘ SẴN SÀNG BÀN GIAO VẬN HÀNH + TỒN ĐỌNG TOÀN DỰ ÁN | `docs/BAO-CAO-BAN-GIAO-VAN-HANH-VA-TON-DONG-2026-08-10.md` | NB-MA-NGUON |
+| 40 | 10/08/2026 | LÀM RÕ WORKFLOW: CÔNG VIỆC (M8) ↔ CRM ↔ THIẾT KẾ — VÀ HƯỚNG GOM GỌN | `docs/WORKFLOW-M8-CRM-THIETKE-LAM-RO-2026-08-10.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
+| 41 | 09/08/2026 | 🤝 BÀN GIAO — CHUYỂN SANG LÀM VIỆC BẰNG CURSOR | `docs/BAN-GIAO-SANG-CURSOR-2026-08-09.md` | NB-MA-NGUON |
+| 42 | 09/08/2026 | BÁO CÁO ĐIỀU TRA D1 · D2 · D3 — 3 MỤC CHỜ OWNER DUYỆT | `docs/BAO-CAO-DIEU-TRA-D1-D2-D3-2026-08-09.md` | NB-MA-NGUON |
+| 43 | 09/08/2026 | ‹tiêu đề đã che — chứa chi tiết hạ tầng/cá nhân› | ‹tên tệp đã che› | NB-HA-TANG |
+| 44 | 09/08/2026 | BÁO CÁO F1–F4 — QUAY LUI VỀ CHUẨN VPS + DECISION GATE MỚI | `docs/BAO-CAO-F1-F4-ROLLBACK-VE-CHUAN-VPS-2026-08-09.md` | NB-MA-NGUON |
+| 45 | 09/08/2026 | BÁO CÁO — PHỤC HỒI FILE TỪ THÙNG RÁC + CHẠY ĐỦ 8 BỘ TEST CÒN LẠI | `docs/BAO-CAO-PHUC-HOI-THUNG-RAC-VA-TEST-2026-08-09.md` | NB-MA-NGUON |
+| 46 | 09/08/2026 | BÁO CÁO RÀ SOÁT TỔNG LỰC TÍNH TOÀN VẸN — SAU SỰ CỐ MẤT FILE 02/08 | `docs/BAO-CAO-RA-SOAT-TONG-LUC-TOAN-VEN-2026-08-09.md` | NB-MA-NGUON |
+| 47 | 09/08/2026 | 🛑 STOP — ĐỢT 2 DỪNG: SCHEMA LOCAL ↔ VPS LỆCH 4 CỘT | `docs/STOP-DOT-2-SCHEMA-LECH-MUA-HANG-2026-08-09.md` | NB-MA-NGUON |
+| 48 | 08/08/2026 | BÁO CÁO RÀ SOÁT TỔNG LỰC SAU SỰ CỐ MẤT FILE | `docs/BAO-CAO-RA-SOAT-TONG-LUC-SAU-SU-CO-MAT-FILE-2026-08-08.md` | NB-MA-NGUON |
+| 49 | 08/08/2026 | BÁO CÁO TỔNG QUAN 11 MODULE ERP + ĐỀ XUẤT MODULE TIẾP THEO | `docs/BAO-CAO-TONG-QUAN-11-MODULE-VA-DE-XUAT-TIEP-THEO-2026-08-08.md` | NB-MA-NGUON |
+| 50 | 08/08/2026 | BÁO CÁO TỔNG HỢP CUỐI CÙNG — RÀ SOÁT SAU SỰ CỐ MẤT FILE 02/08/2026 | `docs/PHU-LUC-RA-SOAT-TONG-LUC-2026-08-08-toan-van.md` | NB-HA-TANG · NB-MA-NGUON |
+| 51 | 01/08/2026 | BÁO CÁO — M1 MASTER DATA: DETAILED CLOSEOUT | `docs/BAO-CAO-M1-DETAILED-CLOSEOUT-2026-08-01.md` | NB-MA-NGUON |
+| 52 | 01/08/2026 | BÁO CÁO — M1 CHỐT QUYẾT ĐỊNH OWNER CUỐI CÙNG | `docs/BAO-CAO-M1-FINAL-OWNER-DECISIONS-CLOSEOUT-2026-08-01.md` | NB-HA-TANG · NB-MA-NGUON |
+| 53 | 01/08/2026 | BÁO CÁO — NỀN PHÂN QUYỀN LINH HOẠT M1 (CLOSEOUT) | `docs/BAO-CAO-M1-FLEXIBLE-RBAC-FOUNDATION-CLOSEOUT-2026-08-01.md` | NB-CA-NHAN · NB-MA-NGUON |
+| 54 | 01/08/2026 | BÁO CÁO — M1 MENU UAT CLOSEOUT | `docs/BAO-CAO-M1-MENU-UAT-CLOSEOUT-2026-08-01.md` | NB-CA-NHAN · NB-MA-NGUON |
+| 55 | 31/07/2026 | BÁO CÁO M1 — CODE CLOSEOUT + 4 QUYẾT ĐỊNH GATE A2 | `docs/BAO-CAO-M1-CODE-AND-A2-DECISION-CLOSEOUT-2026-07-31.md` | NB-HA-TANG · NB-MA-NGUON |
+| 56 | 31/07/2026 | BÁO CÁO M1 — GỠ CỔNG LOCAL + AN TOÀN GIÁ (31/07/2026) | `docs/BAO-CAO-M1-LOCAL-GATE-RESOLUTION-DYNAMIC-PRICING-2026-07-31.md` | NB-MA-NGUON |
+| 57 | 30/07/2026 | BÁO CÁO RÀ SOÁT HỆ THỐNG HƯỚNG DẪN & CÔNG CỤ AI — ERP TÂN PHÁT | `docs/BAO-CAO-AI-TOOLING-GOVERNANCE-INDEPENDENT-REVIEW-2026-07-30.md` | NB-MA-NGUON |
+| 58 | 30/07/2026 | BÁO CÁO CHỐT AI TOOLING & GOVERNANCE — ERP TÂN PHÁT | `docs/BAO-CAO-CHOT-AI-TOOLING-GOVERNANCE-2026-07-30.md` | NB-MA-NGUON |
+| 59 | 25/07/2026 | 📋 BÁO CÁO M1 OWNER-CONTRACT DEEP-DIVE (2026-07-25) | `docs/BAO-CAO-M1-OWNER-CONTRACT-DEEP-DIVE-2026-07-25.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
+| 60 | 25/07/2026 | 📋 BÁO CÁO M1 OWNER-CONTRACT — CODE REMEDIATION + TOOL GOVERNANCE (2026-07-25) | `docs/BAO-CAO-M1-OWNER-CONTRACT-FINAL-CODE-REMEDIATION-2026-07-25.md` | NB-CA-NHAN · NB-DU-LIEU-KD · NB-MA-NGUON |
+| 61 | 25/07/2026 | 📋 BÁO CÁO M1 OWNER-CONTRACT REMEDIATION (2026-07-25) | `docs/BAO-CAO-M1-OWNER-CONTRACT-REMEDIATION-2026-07-25.md` | NB-MA-NGUON |
+| 62 | 25/07/2026 | 📋 BÁO CÁO CHI TIẾT — MODULE MF (TÀI CHÍNH): HIỆN TRẠNG, LỆCH SSOT & PHƯƠNG ÁN ĐÀO SÂU | `docs/BAO-CAO-MF-DAO-SAU-2026-07-25.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
+| 63 | 25/07/2026 | 🔍 BÁO CÁO RÀ SOÁT M1 (MASTER DATA) — ĐỐI CHIẾU 3 TẦNG (DB ↔ SPEC ↔ CODE) | `docs/BAO-CAO-RA-SOAT-M1-3TANG-2026-07-25.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
+| 64 | 25/07/2026 | 🏛️ BÁO CÁO RÀ SOÁT TOÀN HỆ — ĐỐI CHIẾU 3 TẦNG (DB ↔ SPEC NOTION ↔ CODE) | `docs/BAO-CAO-RA-SOAT-TOAN-HE-3TANG-2026-07-25.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
+| 65 | 25/07/2026 | FINAL DOC V3.43.11 CLOSEOUT — 25/07/2026 | `docs/reports/FINAL-DOC-V34311-CLOSEOUT-20260725.md` | NB-CA-NHAN · NB-MA-NGUON |
+| 66 | 23/07/2026 | HỒ SƠ TRIỂN KHAI V0.303 — 23/07/2026 | `docs/golive/DEPLOY-V0303-20260723-FULL-REPORT.md` | NB-MA-NGUON |
+| 67 | 23/07/2026 | PL4 — SỔ QUYẾT ĐỊNH CỦA OWNER (chốt rồi, KHÔNG hỏi lại) | `docs/golive/PL4-hr-org-rbac/OWNER-DECISIONS-LOG.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
+| 68 | 23/07/2026 | PL4 — PHASE 2: KHẮC PHỤC F1/F1B/F2 (Authorization Remediation) | `docs/golive/PL4-hr-org-rbac/PHASE-2-F1F2-REMEDIATION.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
+| 69 | 23/07/2026 | BẢN NHÁP ĐÍNH CHÍNH BÁO CÁO CÔNG KHAI — CHỜ OWNER DUYỆT | `docs/golive/PUBLIC-REPORT-CORRECTION-R11-DRAFT.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
+| 70 | 22/07/2026 | PL4 — KNOWN GAPS, BLOCKERS & DEFERRED | `docs/golive/PL4-hr-org-rbac/BLOCKERS-DEFERRED.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
+| 71 | 22/07/2026 | PL4 — FINAL TRACE PACK (Evidence Closure) | `docs/golive/PL4-hr-org-rbac/FINAL-TRACE-PACK.md` | NB-MA-NGUON |
+| 72 | 22/07/2026 | PL4 — SECTION 9: UI "Tài khoản đăng nhập" + "Chuyển nghỉ việc" | `docs/golive/PL4-hr-org-rbac/PHASE-1-UI-SECTION.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
+| 73 | 22/07/2026 | PL4 — PHASE 1A IMPLEMENTATION REPORT | `docs/golive/PL4-hr-org-rbac/PHASE-1A-IMPLEMENTATION.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
+| 74 | 22/07/2026 | PL4 — PHASE 1B: ACCOUNT PROVISIONING (INACTIVE) + LINKAGE | `docs/golive/PL4-hr-org-rbac/PHASE-1B-LINKAGE.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
+| 75 | 22/07/2026 | PL4 — PHASE 1C: ADMIN SECURITY COMPLETION (activate + password + role) | `docs/golive/PL4-hr-org-rbac/PHASE-1C-SECURITY-BOUNDARY.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
+| 76 | 22/07/2026 | PL4 — PHASE 1D: EMPLOYEE TERMINATION + ACCESS OFFBOARDING | `docs/golive/PL4-hr-org-rbac/PHASE-1D-OFFBOARDING.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
+| 77 | 22/07/2026 | PL4 — TEST & EVIDENCE (Phase 1A–1D + UI) | `docs/golive/PL4-hr-org-rbac/TEST-EVIDENCE.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
+| 78 | 21/07/2026 | 🔬 DEEP ANALYSIS — Chuỗi Quotation → Receivable (M3 → MF) | `docs/golive/DEEP-ANALYSIS-FLOW-M3-MF-20260721.md` | NB-MA-NGUON |
+| 79 | 21/07/2026 | DEEP FOLLOWUP — 21/07/2026 (V0.259) | `docs/golive/DEEP-FOLLOWUP-20260721.md` | NB-MA-NGUON |
+| 80 | 21/07/2026 | FIX F-SEC-01 — LSX → KTP Transaction (V0.257) | `docs/golive/FIX-F-SEC-01-LSX-KTP-TRANSACTION-V0257.md` | NB-MA-NGUON |
+| 81 | 21/07/2026 | FSEC01 MERGE + NEXT STEPS — 21/07/2026 (V0.258) | `docs/golive/FSEC01-MERGE-AND-NEXT-20260721.md` | NB-MA-NGUON |
+| 82 | 21/07/2026 | MERGE-GATE RECONCILIATION REPORT — 21/07/2026 | `docs/golive/MERGE-GATE-RECONCILIATION-20260721.md` | NB-MA-NGUON |
+| 83 | 21/07/2026 | PLAN F-SEC-02 & F-SEC-03 (V0.258) — PLAN-ONLY, CHƯA IMPLEMENT | `docs/golive/PLAN-F-SEC-02-03-V0258.md` | NB-MA-NGUON |
+| 84 | 18/07/2026 | MERGE-GATE REPORT — 18/07/2026 | `docs/golive/MERGE-GATE-20260718.md` | NB-MA-NGUON |
+| 85 | 18/07/2026 | TP-ERP CONTROL AUDIT — 18/07/2026 | `docs/golive/TP-ERP-CONTROL-AUDIT-20260718.md` | NB-MA-NGUON |
+| 86 | 18/07/2026 | WORKTREE-PRESERVE REPORT — 18/07/2026 | `docs/golive/WORKTREE-PRESERVE-20260718.md` | NB-BI-MAT · NB-MA-NGUON |
+| 87 | 14/06/2026 | PLAN-20260614-GOLIVE-FOUNDATION-P0.1 — Full Audit + Implementation Plan | `docs/golive/IMPLEMENTATION-PLAN-P01.md` | NB-BI-MAT |
+| 88 | 30/04/2026 | BÁO CÁO RÀ SOÁT - TỔNG THỂ DỰ ÁN ("TOÀN BỘ DỰ ÁN") | `docs/reports/PROJECT_AUDIT_REPORT.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
+| 89 | 06/03/2026 | MC Implementation Status | `docs/MC-Implementation-Status.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
+| 90 | 06/03/2026 | GitHub + VPS Cleanup And Runtime Report | `docs/reports/GITHUB_VPS_CLEANUP_AND_RUNTIME__2026-03-06.md` | NB-HA-TANG · NB-MA-NGUON |
+| 91 | 06/03/2026 | MC Production Readiness Report (2026-03-06) | `docs/reports/MC_PRODUCTION_READINESS__2026-03-06.md` | NB-HA-TANG |
+| 92 | 04/03/2026 | M1 SHOW CREATE TABLE - Full Evidence | `docs/AUDIT-M1-SCHEMA-SHOW-CREATE-TABLES.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
+| 93 | 04/03/2026 | 🔍 AUDIT: M1.4 - Công Đoạn Sản Xuất - Schema Comparison | `docs/AUDIT-M1.4-CONG-DOAN-SCHEMA-COMPARISON.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
+| 94 | 04/03/2026 | 🔍 AUDIT: M1.4 - Đơn Vị Tính (UOM) - Schema Comparison | `docs/AUDIT-M1.4-UOM-SCHEMA-COMPARISON.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
+| 95 | 04/03/2026 | ✅ M1.2 - SẢN PHẨM & VẬT TƯ - IMPLEMENTATION COMPLETE | `docs/M1.2-IMPLEMENTATION-SUMMARY.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
+| 96 | 04/03/2026 | 🧪 TEST CHECKLIST - M1.2 SẢN PHẨM & VẬT TƯ | `docs/M1.2-TEST-CHECKLIST.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
+| 97 | 04/03/2026 | Gap Audit: M1.3 + M6 (Notion vs Code/Schema) | `docs/M1.3-M6-GAP-AUDIT.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
+| 98 | 04/03/2026 | M3 - Completion Audit & Plan | `docs/M3-COMPLETION-AUDIT.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
+| 99 | 04/03/2026 | M3 - Progress Update | `docs/M3-PROGRESS-UPDATE.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
+| 100 | 04/03/2026 | AUDIT REPORT: Pre-Hotfix Facts Check | `docs/reports/AUDIT_REPORT_PRE_HOTFIX.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
+| 101 | 04/03/2026 | AUDIT REPORT: Tinh Gia Manual (Code First) | `docs/reports/AUDIT_TINH_GIA_MANUAL_CODE_FIRST.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
+| 102 | 04/03/2026 | REVIEW REPORT: Tinh Gia Manual Production Readiness | `docs/reports/REVIEW__TINH_GIA_MANUAL__PRODUCTION_READINESS.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
+| 103 | 04/03/2026 | RESTORE AUDIT - ROOT vs tanphat-erp-frontend (POST SYNC) | `docs/RESTORE-AUDIT-ROOT-vs-tanphat-erp-frontend-POSTSYNC.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
+| 104 | 04/03/2026 | RESTORE AUDIT - ROOT vs tanphat-erp-frontend | `docs/RESTORE-AUDIT-ROOT-vs-tanphat-erp-frontend.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
+| 105 | 04/03/2026 | VERIFICATION STATUS — V0.58 → V0.69 | `docs/verification-v060-close.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
+| 106 | 07/02/2026 | M3 P1/P2 ONE-SHOT FIX TRACE PACK (TEXT-FIRST) | `docs/M3_P1P2_CLOSEOUT_20260207.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
+| 107 | 07/02/2026 | M3 P1/P2 EXECUTION REPORT | `docs/M3_P1P2_EXECUTION_REPORT_20260207.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
+| 108 | 07/02/2026 | M3 P1/P2 POST-EXECUTION VERIFICATION TRACE PACK | `docs/M3_P1P2_TRACE_PACK_20260207.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
+| 109 | 06/02/2026 | M3 COMPREHENSIVE AUDIT REPORT | `docs/M3_AUDIT_REPORT_20260206.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
+| 110 | 22/01/2026 | AUDIT REPORT: Preflight Manual Pricing Code Audit | `docs/reports/AUDIT_PREFLIGHT_MANUAL_PRICING_2026-01-22.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
+| 111 | 22/01/2026 | DATABASE AUDIT REPORT: dmvattu & materialitem | `docs/reports/DB_AUDIT__dm_vat_tu__material_item__2026-01-22.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
+| 112 | 22/01/2026 | DOCS AUDIT REPORT: PHASE 0 CONSISTENCY | `docs/reports/DOCS_AUDIT__PHASE0_CONSISTENCY__2026-01-22.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
+| 113 | 22/01/2026 | IMPLEMENTATION REPORT: Master-SKU Link & Demo Seed | `docs/reports/IMPLEMENT__master_sku_link__material_item_seed__2026-01-22.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
+| 114 | 22/01/2026 | IMPLEMENTATION REPORT: Master-SKU Link by ID & Demo Seed | `docs/reports/IMPLEMENT__master_sku_link_by_id__material_item_reset_seed__2026-01-22.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
+| 115 | 22/01/2026 | PHASE 0: MASTER-SKU READY | `docs/reports/PHASE0__MASTER_SKU_READY__2026-01-22.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
+| 116 | 22/01/2026 | PHASE 0 CLOSE: NOT NULL Enforcement & Code Minimal Fix | `docs/reports/PHASE0_CLOSE__NOT_NULL__CODE_MIN_FIX__2026-01-22.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
+| 117 | 14/01/2026 | Báo Cáo Khôi Phục Code - 09/1/2026 đến 14/1/2026 | `docs/RESTORE-REPORT-20260114.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
+| 118 | 06/01/2026 | Checklist Khôi Phục Code - 06/1/2026 đến 14/1/2026 | `docs/RESTORE-CHECKLIST-06-14-JAN.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
+| 119 | 06/01/2026 | ✅ TÓM TẮT KHÔI PHỤC CODE - 06/1/2026 đến 14/1/2026 | `docs/RESTORE-COMPLETE-SUMMARY.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
+| 120 | 06/01/2026 | Báo Cáo Khôi Phục Code Cuối Cùng - 06/1/2026 đến 14/1/2026 | `docs/RESTORE-FINAL-REPORT-06-14-JAN.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
+| 121 | 06/01/2026 | Tóm Tắt Khôi Phục Code - 06/1/2026 đến 14/1/2026 | `docs/RESTORE-SUMMARY-06-14-JAN.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
+| 122 | 30/12/2025 | ✅ G2 ROLLOUT - PROGRESS REPORT | `docs/AUDIT-G2-ROLLOUT-PROGRESS.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
+| 123 | 30/12/2025 | ✅ CHECKPOINT G1 - GLOBAL UX STANDARD (CORE LAYER) | `docs/AUDIT-GLOBAL-UX-STANDARD-G1-CORE.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
+| 124 | 30/12/2025 | ✅ CHECKPOINT G2 - GLOBAL UX STANDARD (ROLLOUT) | `docs/AUDIT-GLOBAL-UX-STANDARD-G2-ROLLOUT.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
+| 125 | 30/12/2025 | ✅ AUDIT - M0.1 dmnhomuniversal SEQUENCE GENERATION | `docs/AUDIT-M0.1-dm_nhom_universal-SEQUENCE.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
+| 126 | 30/12/2025 | ✅ CHECKPOINT A - M1.1 KHÁCH HÀNG | `docs/AUDIT-M1.1-Checkpoint-A.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
+| 127 | 30/12/2025 | ✅ CHECKPOINT B - M1.1 WIZARD UI (COMPLETE) | `docs/AUDIT-M1.1-Checkpoint-B-Wizard-UI.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
+| 128 | 30/12/2025 | ✅ CHECKPOINT C1 - M1.1 SAVE IN-MEMORY | `docs/AUDIT-M1.1-Checkpoint-C1-SAVE-INMEMORY.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
+| 129 | 30/12/2025 | ✅ CHECKPOINT C2 - M1.1 HARDENING UX (DIRTY GUARD) | `docs/AUDIT-M1.1-Checkpoint-C2-HARDENING.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
+| 130 | 30/12/2025 | ✅ AUDIT - M1.2 dmsanpham SCHEMA LOCKED | `docs/AUDIT-M1.2-dm_san_pham-SCHEMA-LOCKED.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
+| 131 | 30/12/2025 | ✅ AUDIT - M1.2 dmvattu SEQ4 + BACKEND COMPUTE | `docs/AUDIT-M1.2-dm_vat_tu-SEQ4-BACKEND-COMPUTE.md` | CHƯA ĐẨY — máy quét SẠCH, cần rà tay trước khi công khai |
