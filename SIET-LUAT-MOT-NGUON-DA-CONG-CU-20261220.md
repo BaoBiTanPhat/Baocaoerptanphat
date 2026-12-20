@@ -137,8 +137,9 @@ Nguyên văn: *«dự án sử dụng nhiều công cụ antigravity, cursos, vs
    [x] ĐÃ GHI — mục #262
 
 5. PUSH BÁO CÁO CÔNG KHAI
-   [ ] CHƯA PUSH — lý do: chính báo cáo này nằm trong commit sắp đẩy; mã commit thật
-       điền ở lượt chốt ngay sau. CẤM ghi ĐÃ PUSH khi chưa có mã thật (§G5).
+   [x] ĐÃ PUSH — kho Baocaoerptanphat · commit d255bee · file
+       SIET-LUAT-MOT-NGUON-DA-CONG-CU-20261220.md
+       Kho riêng: đã đẩy (mã commit kho riêng chỉ ghi ở bản nội bộ — cổng an toàn công khai cấm lộ).
 
 6. CÒN SÓT / CHƯA LÀM
    - DEBT-202: 12 bản sao luật cũ lồng trong thư mục ảnh chụp — chờ Owner chọn A/B/C.
